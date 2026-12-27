@@ -1,0 +1,182 @@
+{
+  "marienplatz": {
+    "short": "The main square since 1158, with the neo-Gothic town hall and its glockenspiel.",
+    "story": "You are standing in Marienplatz, Munich's main square since 1158: everything here revolves around this space. The palace dominating the north side is the Neues Rathaus, the New Town Hall, built in neo-Gothic style: the city council moved in in 1874, leaving the old town hall at the other end of the square. On its tower is the Glockenspiel, the famous carillon with mechanical figures that move at set times: if you see people stop and look up, that is the moment. In the middle of the square stands the Mariensäule, the column topped by the gilded statue of the Virgin Mary, from which the square takes its name.",
+    "look": "Look at the town hall façade: it is a history book in stone, full of statues of Bavarian dukes and kings."
+  },
+  "frauenkirche": {
+    "short": "The cathedral with the two onion domes, symbol of the city.",
+    "story": "In front of you is the Frauenkirche, Munich's cathedral and the symbol of the city: its two towers with onion domes can be recognised from kilometres away. It is the largest hall church in the world and the seat of the Archbishop of Munich and Freising. One detail locals take seriously: the city enforces a height limit on buildings, so the cathedral towers remain visible from almost everywhere. If you step inside, notice how bare and bright the interior is compared with the bulk outside: it is a Gothic brick cathedral, designed to hold the whole city.",
+    "look": "Step back a few paces and look at the two domes: they are the skyline you will find on every Munich postcard."
+  },
+  "alter-peter": {
+    "short": "The city's oldest church, with its 91-metre tower.",
+    "story": "This is St Peter's Church, which Munich locals simply call Alter Peter, Old Peter. Its tower, 91 metres high, is one of the symbols of the city. It is Munich's oldest documented parish church and, according to tradition, the very spot where the city itself began. Before Munich even existed, there was already a settlement around this church. If you have the breath for it, climbing the tower is the classic way to see the old town from above, with the domes of the Frauenkirche right opposite you.",
+    "look": "Look at the tower clock: it has only one hand, as was the custom in the old days."
+  },
+  "viktualienmarkt": {
+    "short": "The food market since 1807: 140 stalls and the central beer garden.",
+    "story": "Welcome to the Viktualienmarkt, Munich's best-loved food market. It has been held here since 1807, every day except Sundays and public holidays, and it began as a farmers' market before becoming a paradise for food lovers: around 140 stalls and shops selling flowers, exotic fruit, game, poultry, spices, cheese, fish and juices. In the middle you will also find a beer garden, where locals stop for a beer between errands. The maypole, the Maibaum, tells the story of the city's trades and traditions through its painted figures.",
+    "look": "Look for the Maibaum, the decorated pole in the centre of the market: each figure represents a traditional trade."
+  },
+  "hofbraeuhaus": {
+    "short": "The most famous beer hall in the world, founded in 1589.",
+    "story": "Here it is: the Hofbräuhaus am Platzl, the most famous beer hall in the world. It was built in 1589 by Duke Maximilian I as the court brewery, and only in 1828 did King Ludwig I open it to the public. The building was rebuilt in 1897 and, after the destruction of the Second World War, reopened in 1958. Inside, the great historic hall called the Schwemme is the heart of the place: long tables, one-litre steins, music and a buzz that never stops. Even if you do not drink beer, step in for five minutes: it is a piece of Bavarian theatre.",
+    "look": "Once inside, look up at the painted ceiling of the main hall and spot the tables reserved for regulars."
+  },
+  "alter-hof": {
+    "short": "The ancient imperial residence of Louis the Bavarian.",
+    "story": "You are in the Alter Hof, the Old Court: it was the imperial residence of Louis IV, known as the Bavarian, Holy Roman Emperor. The complex has five wings, each with its own name: Burgstock, Zwingerstock, Lorenzistock, Pfisterstock and Brunnenstock. Like much of the old town, it was destroyed in the Second World War and later rebuilt. Today it is a quiet courtyard just steps from Marienplatz, one of those places where medieval Munich can still be sensed, among vaulted passageways and a clock tower.",
+    "look": "Look for the little tower with the monkey: the legend of young Louis kidnapped by a monkey is carved here."
+  },
+  "residenz": {
+    "short": "Germany's largest city palace: 130 rooms of the Wittelsbachs.",
+    "story": "In front of you is the Residenz, the former royal palace of the Wittelsbachs, the dynasty that ruled Bavaria for centuries. It is the largest city palace in Germany: ten courtyards and 130 rooms open to visitors, filled with architecture, decoration and the royal collections. Its three main parts are the Königsbau facing Max-Joseph-Platz, the Old Residenz on Residenzstraße and the Festsaalbau facing the Hofgarten, which also houses the Cuvilliés Theatre. If time is short, at least walk through one of the courtyards: you will grasp the scale of Bavarian power at once.",
+    "look": "In front of the entrance, touch the muzzles of the bronze lions: locals say it brings good luck."
+  },
+  "odeonsplatz": {
+    "short": "The Feldherrnhalle loggia and the square of Ludwig I.",
+    "story": "You are at Odeonsplatz, the great square developed at the beginning of the nineteenth century by Leo von Klenze, at the southern end of Ludwigstraße. The loggia in front of you is the Feldherrnhalle, modelled on the Loggia dei Lanzi in Florence and commissioned in 1841 by King Ludwig I in honour of the Bavarian army. But this is also a place of difficult memory: in 1923 Hitler's Beer Hall Putsch ended here in a shootout. The square holds together the two faces of Munich: the art capital of kings and the darkest twentieth century.",
+    "look": "Look at the two lion statues flanking the loggia: one seems to gaze towards the Residenz, the other towards the church."
+  },
+  "theatinerkirche": {
+    "short": "Ochre-yellow Italian Baroque, a vow for the heir to the throne.",
+    "story": "The ochre-yellow church dominating Odeonsplatz is the Theatinerkirche, dedicated to St Cajetan and St Adelaide. It was built between 1663 and 1690 at the wish of Elector Ferdinand Maria and his wife Henriette Adelaide of Savoy, in thanksgiving for the birth of the long-awaited heir to the Bavarian throne, the future Maximilian Emanuel. It is pure Italian Baroque, inspired by Sant'Andrea della Valle in Rome and designed by the Bolognese architect Agostino Barelli. A Savoyard princess brought Italy to Munich: it shows.",
+    "look": "Compare the yellow of the façade with the grey of the Feldherrnhalle beside it: it is Munich's most photographed contrast."
+  },
+  "hofgarten": {
+    "short": "The court garden between the Residenz and the Englischer Garten.",
+    "story": "You are in the Hofgarten, the court garden, nestled between the Residenz and the Englischer Garten. It is the green drawing room of the city centre: geometric lawns, avenues and, in the middle, the octagonal temple dedicated to Diana. Munich locals use it for their lunch break, to play boules along the paths and to sunbathe at the first hint of sun. From here, in just a few minutes, you pass from the royal palace to the great city park: it is the perfect hinge between the Munich of kings and the Munich of outdoor life.",
+    "look": "Make your way to the little Temple of Diana in the centre: from there the avenues fan out in every direction."
+  },
+  "viscardigasse": {
+    "short": "The alley used to avoid the Nazi salute: a strip of gold marks it.",
+    "story": "This narrow alley, just over fifty metres long and paved with cobblestones, is officially called Viscardigasse, after the architect Giovanni Antonio Viscardi. But Munich locals call it Drückebergergasse, Shirkers' Alley. In the 1930s, at the Feldherrnhalle next door, there was a guarded Nazi memorial where passers-by had to give the Hitler salute. Those who did not want to would turn into this alley and slip around it. A thin strip of golden cobblestones in the pavement now marks that small everyday act of resistance.",
+    "look": "Look down at the ground: follow the golden line among the cobblestones, the path of those who avoided the salute."
+  },
+  "max-joseph-platz": {
+    "short": "The Bavarian State Opera, Germany's largest opera house.",
+    "story": "You are in Max-Joseph-Platz, the square of the Residenz and the Nationaltheater. The theatre is home to the Bavarian State Opera, the State Orchestra and the State Ballet: with its 2,101 seats it is the largest opera house in Germany. Its neoclassical colonnaded façade faces the seated statue of King Maximilian Joseph in the middle of the square. In the evening, when the audience comes out in evening dress, this is one of the most elegant corners of the city.",
+    "look": "Look at the statue of the king in the centre: he sits enthroned, facing the Residenz."
+  },
+  "asamkirche": {
+    "short": "The Asam brothers' little Baroque church: a jewel in miniature.",
+    "story": "Stop here: among the houses of Sendlinger Straße stands a façade that looks like an open-air altar. This is the Asamkirche, the Church of St John of Nepomuk, built between 1733 and 1746 by the Asam brothers — Egid Quirin the sculptor, Cosmas Damian the painter — as their private church. It is considered one of the most important works of the late South German Baroque. Inside, within just a few metres, an incredible wealth of stucco, gilding and frescoes is concentrated: the two brothers wanted to show what they were capable of, and they succeeded.",
+    "look": "Step inside and look up: the ceiling fresco and the indirect light make the space seem far larger."
+  },
+  "st-michael": {
+    "short": "The largest Renaissance church north of the Alps.",
+    "story": "This is St Michael's Church, Munich's Jesuit church. It is the largest Renaissance church north of the Alps, and its style deeply influenced the early Baroque of southern Germany. The façade, among the shop windows of the pedestrian zone, is almost a manifesto of the Counter-Reformation: statues of the Wittelsbach dukes and the Archangel Michael defeating evil. Inside, the enormous, luminous barrel vault always surprises visitors expecting a dark Gothic church.",
+    "look": "On the façade, look for the bronze Archangel Michael above the main portal."
+  },
+  "karlstor": {
+    "short": "The medieval western gate and the square everyone calls Stachus.",
+    "story": "In front of you is the Karlstor, the medieval western gate of the city: it was a fortification and checkpoint at the end of Neuhauser Straße, along the old salt road that crossed the old town from east to west. The square beyond the gate has officially been called Karlsplatz since 1797, but no Munich local calls it that: to everyone it is the Stachus, after an old inn, Beim Stachus. Even the underground announcements use the popular name. Passing through the gate, you enter the pedestrian zone of the city centre.",
+    "look": "Pass under the arch and notice the change of atmosphere: from here begins pedestrian, shopping Munich."
+  },
+  "sendlinger-tor": {
+    "short": "The southern Gothic gate, towards Italy.",
+    "story": "You are at the Sendlinger Tor, the gate at the southern end of the old town. It is one of the three surviving Gothic gates of the medieval walls, along with the Karlstor and the Isartor. From here the road descended towards Sendling and continued south, in the direction of Italy: for centuries it was the gate of merchants and travellers arriving from beyond the Alps. Today traffic and the underground swirl around it, but the two side towers still tell the story of fortified Munich.",
+    "look": "Look at the two round towers on either side: they are the gate's oldest and most recognisable feature."
+  },
+  "isartor": {
+    "short": "The eastern gate towards the River Isar.",
+    "story": "This is the Isartor, the easternmost of the three surviving Gothic gates of Munich's medieval walls. It takes its name from the River Isar, which flows just beyond, and it served as a fortification defending the city. From here people left towards the river bridge and the roads to the east. Today the gate houses a small museum and marks the boundary between the old town and the districts across the river: pass through it and you are on your way to the Deutsches Museum and the islands of the Isar.",
+    "look": "On the façade, look for the fresco showing the triumphal entry of Emperor Louis the Bavarian."
+  },
+  "biermuseum": {
+    "short": "Beer history in a house from 1327, near the Isartor.",
+    "story": "In this little street near the Isartor is the Beer and Oktoberfest Museum, opened in 2005. The building itself is an exhibit: a townhouse from 1327, among the oldest surviving in the old town, with a staircase almost five hundred years old, 43 steps and four floors. Inside, it tells the story of Munich beer and of the world's most famous festival, the Oktoberfest. It is the right place to understand why in Munich beer is not a drink: it is an institution, complete with a purity law and rituals.",
+    "look": "Look at the narrow, tall façade: it is a medieval house that has survived among modern buildings."
+  },
+  "deutsches-museum": {
+    "short": "The world's largest museum of science and technology, on an island in the Isar.",
+    "story": "You are on Museumsinsel, the island in the Isar that houses the Deutsches Museum: it is the largest museum of science and technology in the world, with around 125,000 exhibits across fifty departments and one and a half million visitors a year. It was founded in 1903 on the initiative of the engineer Oskar von Miller. Inside there are aircraft, ships, a reconstructed mine and the history of every technology. Even without going in, the walk around the island, between the two branches of the river, is one of the loveliest in the city centre.",
+    "look": "From the bridge, look at the two branches of the Isar embracing the island: in summer the banks fill with people."
+  },
+  "gaertnerplatz": {
+    "short": "The round square of the theatre and cafés in the Isarvorstadt.",
+    "story": "Welcome to Gärtnerplatz, the round square of the Isarvorstadt, the district just outside the southern walls. In the middle stands the Gärtnerplatztheater, opened in 1865 as a private popular theatre and today one of the Bavarian state theatres, the city's second opera stage after the State Opera. Around the fountain and the flowerbeds, the district's young people gather in the evening with a beer in hand: it is one of Munich's liveliest open-air living rooms, among cafés, bars and clubs.",
+    "look": "Walk around the central fountain: the square is a perfect circle of nineteenth-century façades."
+  },
+  "glockenbach": {
+    "short": "The creative scene's district, among canals and bars.",
+    "story": "You are in the Glockenbachviertel, the district named after the Glockenbach, the stream that once flowed uncovered between the houses. Today it is considered the district of Munich's creative scene: small boutiques, cafés, bars and a nightlife that is calm yet lively. This is the Munich of residents rather than tourists, a few minutes from the centre but with a rhythm all its own. If you are looking for somewhere to stop for an aperitif or dinner without the Marienplatz crowds, you are in the right place.",
+    "look": "Look for the stretches where the city's streams still flow in the open between the streets."
+  },
+  "volksbad": {
+    "short": "The Art Nouveau swimming baths of 1901, once the most modern in the world.",
+    "story": "This palace on the river is the Müllersches Volksbad, the people's swimming baths donated to the city by the engineer Karl Müller, on condition that they serve people without means. Designed by Carl Hocheder in Art Nouveau style, when it was completed in 1901 it was the largest and most modern swimming baths in the world, with a sauna and steam baths. Swimming here, among decorated vaults and period tiles, is like taking a bath in a museum. Even from outside, the façade on the Isar is worth the detour.",
+    "look": "Look at the façade from the bridge: it looks like a noble palace, not a public swimming pool."
+  },
+  "praterinsel": {
+    "short": "The green island in the Isar, among bridges and meadows.",
+    "story": "You are on Praterinsel, one of the two islands in the Isar in the city centre: the other is Museumsinsel, home to the Deutsches Museum. Here the river divides and the city slows down: meadows, trees and paths along the water, just minutes from the traffic. The island is a favourite crossing point for people running, cycling or simply walking through Munich along the river. Stop on the bridge and look at the Isar: it is an Alpine river, cold and deep green, which locals treat like a city beach.",
+    "look": "From the bridge looking north, you can see the Maximilianeum closing the view along the river."
+  },
+  "maximilianeum": {
+    "short": "The palace on the river, seat of the Bavarian parliament since 1949.",
+    "story": "The monumental palace dominating the high bank of the Isar is the Maximilianeum. It began as the seat of a foundation for particularly gifted students, established by King Maximilian II, and since 1949 it has also housed the parliament of the State of Bavaria. Its long, solemn façade closes Maximilianstraße in theatrical fashion, one of Munich's four great royal avenues. In the evening, lit up, it is one of the most beautiful silhouettes to admire from the bridges over the river.",
+    "look": "Stand on the bridge and take in the whole façade: it is designed as a theatrical backdrop to the street."
+  },
+  "friedensengel": {
+    "short": "The gilded Nike, 38 metres high, above Prinzregentenstraße.",
+    "story": "Above you, on the terrace overlooking Prinzregentenstraße, stands the Friedensengel, the Angel of Peace. The monument, 38 metres high in total, was erected between 1896 and 1899 at the wish of Prince Regent Luitpold, twenty-five years after the Peace of Frankfurt that ended the Franco-Prussian War. A Corinthian column supports a gilded Nike, within a Greek temple. The terrace is one of the finest viewpoints over the city and the river, especially at sunset.",
+    "look": "From the terrace, look west: Prinzregentenstraße points straight towards the old town."
+  },
+  "eisbachwelle": {
+    "short": "The artificial wave on the Eisbach where people surf all year round.",
+    "story": "Can you hear the sound of the water? You are at the Eisbachwelle, the artificial wave on the Eisbach, the canal that flows through the Englischer Garten. Here, just metres from Prinzregentenstraße and the Haus der Kunst, surfers ride a standing wave in the middle of the city, all year round, even in deep winter in wetsuits. It is one of Munich's most surreal and beloved sights: from the bridge and the banks you can watch the queue of surfers taking turns on the wave, one after another.",
+    "look": "Stand on the bridge: it is the best spot to watch the surfers enter and leave the wave."
+  },
+  "haus-der-kunst": {
+    "short": "The contemporary art museum in a building from 1937.",
+    "story": "This monumental building on the southern edge of the Englischer Garten is the Haus der Kunst, a museum of modern and contemporary art. It was built between 1933 and 1937 at Hitler's wish, to a monumental neoclassical design by Paul Troost, as the regime's house of German art. Today it hosts contemporary exhibitions of international standing: the contrast between the architecture of power and the free art it contains is part of its history, and the city does not hide it. In front, the terrace looks out towards the Eisbach and the surfers.",
+    "look": "Observe the colonnaded façade: it is the unmistakable monumental architecture of the 1930s."
+  },
+  "chinesischer-turm": {
+    "short": "The wooden pagoda of 1790 in the heart of the great park.",
+    "story": "You are in the heart of the Englischer Garten, one of the largest city parks in the world: 3.75 square kilometres created from 1789 onwards, among the first continental parks open to everyone. The wooden pagoda-style tower in front of you is the Chinesischer Turm, 25 metres high, built in 1789-1790 and rebuilt in 1952 after the wartime fire. At its foot is one of the city's best-loved beer gardens: on fine days, thousands of Munich locals gather here at tables beneath the trees.",
+    "look": "If a band is playing from the pagoda balcony, stop and listen: it is a beer garden tradition."
+  },
+  "koenigsplatz": {
+    "short": "Ludwig I's neoclassical square, among temple-museums.",
+    "story": "Welcome to Königsplatz, the King's Square: it is the neoclassical manifesto of Ludwig I, built in the nineteenth century in classical European style. On one side stand the Propyläen, the monumental gateway; on the sides, facing each other, the Glyptothek with its Greek and Roman sculptures and the Staatliche Antikensammlungen. The Glyptothek, designed by Leo von Klenze and built between 1816 and 1830, housed the king's collection of ancient sculpture. All around stretches the Kunstareal, Munich's museum quarter. On sunny days, the square's steps and lawns become an urban beach.",
+    "look": "Stand in the middle of the square and turn around: three Greek temples in a single view."
+  },
+  "alte-pinakothek": {
+    "short": "One of the oldest galleries in the world: the great masters.",
+    "story": "In front of you is the Alte Pinakothek, one of the oldest art galleries in the world, in the Kunstareal museum quarter. It holds a hugely important collection of early painting, from the fourteenth to the eighteenth century: the name Alte, old, refers precisely to the period of the works. It is part of the Bavarian State Painting Collections, together with the Neue Pinakothek and the Pinakothek der Moderne. If you love painting, inside are some of Europe's most famous pictures; if time is short, even just the building and the gardens around it are worth the walk.",
+    "look": "Look at the long façade with its great arched windows: it was designed to give the paintings natural light."
+  },
+  "pinakothek-moderne": {
+    "short": "The museum of modern art, opened in 2002.",
+    "story": "This is the Pinakothek der Moderne, Munich's museum of modern art, opened in 2002 in the heart of the Kunstareal. It completes the trio of pinakotheks: old, new and modern, three centuries of painting within a few blocks. The building, with its great central rotunda, also houses design, architecture and graphic art. The lawns around it, on fine days, are full of students and people enjoying the sun: the museum quarter is also a quarter to live in.",
+    "look": "Step into the central rotunda and look up: the glass dome lights the whole building."
+  },
+  "ns-doku": {
+    "short": "The documentation centre on National Socialism, where the Braunes Haus stood.",
+    "story": "This white cube is Munich's Documentation Centre for the History of National Socialism, a place of learning and remembrance about the history of the Nazi regime. It stands exactly where the Braunes Haus stood, the Nazi Party's headquarters: Munich was the capital of the movement, and the city chose to tell that story without softening it, right on the symbolic site. The centre is run by the city together with the State of Bavaria and the federal government, and deals with the history and consequences of the regime, as well as historical and political education. A sober and important stop.",
+    "look": "Notice the deliberate contrast: a transparent, luminous building where the party headquarters once stood."
+  },
+  "siegestor": {
+    "short": "The triumphal arch that became a monument to peace.",
+    "story": "In front of you is the Siegestor, the three-arched gateway topped by the statue of Bavaria on a quadriga drawn by lions. 21 metres high, it was originally dedicated to the glory of the Bavarian army; after its reconstruction following the Second World War, it became a monument to peace, as the inscription on the north side declares. Here Ludwigstraße ends, Ludwig I's grand royal avenue, and Leopoldstraße begins towards Schwabing: you are on the border between the museum quarter and the district of students and cafés.",
+    "look": "Pass under the arch and read the inscriptions on both sides: they tell how the monument's meaning changed."
+  },
+  "augustiner-keller": {
+    "short": "One of the best-loved beer gardens, with Augustiner beer since 1328.",
+    "story": "You are at the Augustiner-Keller, on Arnulfstraße: a traditional restaurant with a beer garden, opened in the first half of the nineteenth century and among the city's best loved. Here they serve beer from the Augustiner-Bräu, founded in 1328: it is Munich's oldest independent brewery, and many locals consider it the best. Beneath the great horse chestnut trees, with long tables and beer drawn from wooden barrels, this is the beer garden as locals understand it, far from the city-centre crowds.",
+    "look": "Look for the counter where beer is drawn from wooden barrels: it is the Augustiner ritual."
+  },
+  "heilig-geist": {
+    "short": "The Gothic church of the old Holy Spirit hospice.",
+    "story": "Just steps from the Viktualienmarkt stands the Heilig-Geist-Kirche, the Church of the Holy Spirit: a Gothic hall church that originally belonged to the Holy Spirit hospice, founded in the fourteenth century to take in the poor and the sick. It is one of the oldest churches in the centre, although the interior was reworked in the Baroque and Rococo eras. Its position, between the market and the old city gate, tells the story of medieval Munich, of its guilds and organised charity.",
+    "look": "Look at the tower with its onion dome: it overlooks the market stalls directly."
+  },
+  "altes-rathaus": {
+    "short": "The old Gothic town hall, at the eastern end of Marienplatz.",
+    "story": "At the eastern end of Marienplatz stands the Altes Rathaus, Munich's old town hall. Before the council moved to the new neo-Gothic palace in 1874, the city's government was based here for centuries, in this Gothic building with its tower and vaulted passageway that was once a city gate. Today it houses a toy museum in the tower. The contrast between the two town halls, at opposite ends of the same square, is the history of Munich in a single view.",
+    "look": "Walk through the vaulted passageway beneath the tower: it was one of the city's ancient eastern gates."
+  }
+}

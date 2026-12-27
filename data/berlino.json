@@ -1,0 +1,813 @@
+{
+  "center": {
+    "lat": 52.52,
+    "lng": 13.405
+  },
+  "city": "berlino",
+  "cityLabel": "Berlino",
+  "heardIds": [],
+  "radiusM": 20000,
+  "sights": [
+    {
+      "city": "berlino",
+      "cluster": "Mitte",
+      "id": "brandenburger-tor",
+      "lat": 52.5163,
+      "lng": 13.3777,
+      "look": "Attraversa la porta a piedi, lentamente: per una generazione di berlinesi era il gesto impossibile.",
+      "name": "Porta di Brandeburgo",
+      "priority": 5,
+      "radiusM": 130,
+      "short": "Il simbolo di Berlino: neoclassica, con la Quadriga, già terra di nessuno.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brandenburg_Gate",
+      "story": "Sei davanti alla Porta di Brandeburgo, il simbolo di Berlino. Fu costruita tra il 1788 e il 1791 su progetto di Carl Gotthard Langhans, in stile neoclassico, e in cima corre la Quadriga, la dea della vittoria su un carro a quattro cavalli. Napoleone la fece smontare e portare a Parigi nel 1806; tornò a Berlino nel 1814. Nel Novecento la porta finì nella terra di nessuno tra Est e Ovest, irraggiungibile per quasi trent'anni: riaprì la sera del 22 dicembre 1989, poche settimane dopo la caduta del Muro. Da una parte Pariser Platz, dall'altra la Straße des 17. Juni che punta verso il Tiergarten.",
+      "themes": [
+        "classici",
+        "storia"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Mitte",
+      "id": "holocaust-mahnmal",
+      "lat": 52.51389,
+      "lng": 13.37889,
+      "look": "Entra da solo tra le stele e cammina finché non vedi più l'uscita: è l'esperienza che il monumento chiede.",
+      "name": "Memoriale dell'Olocausto",
+      "priority": 5,
+      "radiusM": 120,
+      "short": "2.711 stele di cemento per gli ebrei assassinati d'Europa.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Memorial_to_the_Murdered_Jews_of_Europe",
+      "story": "Questo campo di stele grigie è il Memoriale per gli ebrei assassinati d'Europa, inaugurato nel 2005 a due passi dalla Porta di Brandeburgo. L'architetto Peter Eisenman ha disposto 2.711 blocchi di cemento di altezze diverse su un terreno ondulato: entrando, il rumore della città si spegne e le stele ti sovrastano, come in un labirinto senza centro. Sotto c'è un centro di informazione con nomi e storie delle vittime. Poco lontano, sotto un anonimo parcheggio, si trovava il bunker di Hitler: la città ha scelto di ricordare le vittime, non il carnefice.",
+      "themes": [
+        "storia",
+        "classici"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Mitte",
+      "id": "bebelplatz",
+      "lat": 52.51639,
+      "lng": 13.39389,
+      "look": "Cerca la lastra di vetro al centro della piazza e guarda giù, negli scaffali bianchi e vuoti.",
+      "name": "Bebelplatz, il rogo dei libri",
+      "priority": 4,
+      "radiusM": 100,
+      "short": "Dove nel 1933 bruciarono ventimila libri: sotto il vetro, scaffali vuoti.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bebelplatz",
+      "story": "Sei in Bebelplatz, lungo Unter den Linden: intorno hai la Staatsoper, l'università Humboldt e la cattedrale cattolica di Sant'Edvige. Ma il cuore della piazza è sotto i tuoi piedi. La sera del 10 maggio 1933, qui, studenti e professori nazisti bruciarono circa ventimila libri di autori ebrei, marxisti e pacifisti. Oggi una lastra di vetro nel selciato mostra una biblioteca sotterranea con gli scaffali vuoti: spazio per quei ventimila volumi. Accanto, una targa cita Heine, che un secolo prima aveva scritto: dove si bruciano libri, si finisce per bruciare anche le persone.",
+      "themes": [
+        "storia",
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Mitte",
+      "id": "gendarmenmarkt",
+      "lat": 52.51361,
+      "lng": 13.39278,
+      "look": "Mettiti dietro la statua di Schiller e inquadra le tre cupole in una sola foto.",
+      "name": "Gendarmenmarkt",
+      "priority": 5,
+      "radiusM": 120,
+      "short": "La piazza più bella di Berlino: due cattedrali gemelle e la Konzerthaus.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gendarmenmarkt",
+      "story": "Benvenuto in Gendarmenmarkt, per molti la piazza più bella di Berlino. Al centro c'è la Konzerthaus di Schinkel, del 1821, con la statua di Schiller davanti alla scalinata. Ai lati, quasi gemelle, la Cattedrale francese e la Cattedrale tedesca, con le loro cupole ottocentesche: la prima fu costruita per gli ugonotti, i protestanti francesi fuggiti dalle persecuzioni e accolti a Berlino a fine Seicento. La piazza racconta una Berlino antica e tollerante, città di immigrati fin dalle origini. La sera, con le luci accese e un concerto in programma, è il salotto elegante del centro.",
+      "themes": [
+        "classici",
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Mitte",
+      "id": "checkpoint-charlie",
+      "lat": 52.5075,
+      "lng": 13.39028,
+      "look": "Guarda il ritratto sul cartello: da un lato un soldato americano, dall'altro uno sovietico, a seconda del settore.",
+      "name": "Checkpoint Charlie",
+      "priority": 4,
+      "radiusM": 90,
+      "short": "Il valico più famoso del Muro, in Friedrichstraße.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Checkpoint_Charlie",
+      "story": "Sei al Checkpoint Charlie, il valico di confine più famoso della Berlino divisa, in Friedrichstraße. Qui passavano diplomatici, militari alleati e stranieri tra il settore americano e quello sovietico. Nell'ottobre del 1961, pochi mesi dopo la costruzione del Muro, carri armati americani e sovietici si fronteggiarono a pochi metri di distanza per sedici ore: il mondo trattenne il fiato. La garitta che vedi è una replica, e il posto è diventato un'attrazione un po' kitsch, tra attori in uniforme e souvenir. Ma il luogo è vero, e le foto dei tentativi di fuga, nel museo accanto, non lasciano indifferenti.",
+      "themes": [
+        "storia",
+        "classici"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Mitte",
+      "id": "topographie-des-terrors",
+      "lat": 52.50621,
+      "lng": 13.38415,
+      "look": "Cammina lungo il tratto di Muro originale e leggi i pannelli: il contrasto tra le due dittature è tutto qui.",
+      "name": "Topografia del Terrore",
+      "priority": 4,
+      "radiusM": 100,
+      "short": "Dove c'era il quartier generale di Gestapo e SS, accanto a un tratto di Muro.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Topography_of_Terror",
+      "story": "Questo terreno lungo Niederkirchnerstraße è la Topografia del Terrore. Qui sorgevano il quartier generale della Gestapo, il comando delle SS e l'Ufficio centrale per la sicurezza del Reich: la centrale burocratica del terrore nazista. Dopo la guerra gli edifici furono demoliti e il lotto restò a lungo una terra di nessuno, proprio sul confine tra Est e Ovest: il tratto di Muro che vedi è originale. Oggi un centro di documentazione gratuito racconta, con foto e documenti, come funzionava la macchina della persecuzione. Di fronte, il Martin-Gropius-Bau ospita grandi mostre: due facce della stessa strada.",
+      "themes": [
+        "storia"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Mitte",
+      "id": "neue-synagoge",
+      "lat": 52.52498,
+      "lng": 13.39432,
+      "look": "Guarda la cupola da lontano, lungo la strada: è il punto di riferimento di tutto il quartiere.",
+      "name": "Neue Synagoge, Oranienburger Straße",
+      "priority": 3,
+      "radiusM": 90,
+      "short": "La cupola dorata della grande sinagoga del 1866, sopravvissuta alla Notte dei cristalli.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/New_Synagogue_(Berlin)",
+      "story": "La cupola dorata che spunta sopra Oranienburger Straße è la Neue Synagoge, inaugurata nel 1866: era la sinagoga principale della comunità ebraica berlinese, in stile moresco, con tremila posti. Nella Notte dei cristalli del 1938 un poliziotto, Wilhelm Krützfeld, impedì alle SA di incendiarla, citando la legge sulla tutela dei monumenti: un gesto raro e coraggioso. Bombardata durante la guerra, fu in gran parte demolita; la facciata e la cupola sono state ricostruite e riaperte nel 1995 come centro di cultura ebraica. Intorno, la Spandauer Vorstadt è il vecchio quartiere ebraico, oggi pieno di caffè e gallerie.",
+      "themes": [
+        "storia",
+        "arte",
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Mitte",
+      "id": "hackesche-hoefe",
+      "lat": 52.52417,
+      "lng": 13.40222,
+      "look": "Nel primo cortile alza lo sguardo sulle facciate piastrellate: ogni piano ha un disegno diverso.",
+      "name": "Hackesche Höfe",
+      "priority": 4,
+      "radiusM": 100,
+      "short": "Otto cortili collegati del 1906, tra Jugendstil, cinema e caffè.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hackesche_H%C3%B6fe",
+      "story": "Entra in questi portoni e scopri gli Hackesche Höfe: otto cortili collegati, costruiti nel 1906-1907 vicino alla stazione di Hackescher Markt. Il primo cortile, decorato con piastrelle Jugendstil colorate da August Endell, è il biglietto da visita; poi il complesso si fa più intimo: uffici, appartamenti, un cinema, teatri e caffè. È il modello del cortile berlinese portato a sistema, e dopo la riunificazione è diventato il simbolo della rinascita di Mitte. Attraversali tutti, fino a Sophienstraße: è una scorciatoia bellissima tra due strade.",
+      "themes": [
+        "quartieri",
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Mitte",
+      "id": "nikolaiviertel",
+      "lat": 52.51667,
+      "lng": 13.40722,
+      "look": "Cerca la statua dell'orso davanti alla Nikolaikirche: è il simbolo araldico di Berlino.",
+      "name": "Nikolaiviertel",
+      "priority": 3,
+      "radiusM": 110,
+      "short": "Il nucleo medievale di Berlino, ricostruito dalla DDR negli anni Ottanta.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nikolaiviertel",
+      "story": "Sei nel Nikolaiviertel, il quartiere di San Nicola: qui, intorno al 1200, è nata Berlino, insieme alla gemella Cölln sull'altra riva della Sprea. La Nikolaikirche, con le due guglie, è l'edificio più antico della città. Il quartiere fu quasi raso al suolo dai bombardamenti e ricostruito dalla DDR negli anni Ottanta, in vista dei 750 anni di Berlino nel 1987: vicoli, case a graticcio e locande in stile antico, ma con pannelli prefabbricati dietro le facciate. È un po' un set cinematografico, ma la passeggiata lungo la Sprea, con la cupola del duomo di fronte, vale la deviazione.",
+      "themes": [
+        "quartieri",
+        "storia"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Mitte",
+      "id": "alexanderplatz",
+      "lat": 52.5217,
+      "lng": 13.4136,
+      "look": "Mettiti sotto la sfera e guarda in su: se c'è il sole, cerca la croce di luce sull'acciaio.",
+      "name": "Alexanderplatz e Fernsehturm",
+      "priority": 5,
+      "radiusM": 150,
+      "short": "La torre della tv da 368 metri e la piazza simbolo di Berlino Est.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fernsehturm_Berlin",
+      "story": "Davanti a te, la Fernsehturm: 368 metri, l'edificio più alto di Germania, costruita dalla DDR tra il 1965 e il 1969 come simbolo della superiorità socialista. I berlinesi la chiamano Sankt Walter, dal leader Walter Ulbricht, perché quando il sole colpisce la sfera d'acciaio si forma una croce luminosa: la vendetta del papa, scherzavano. Sotto c'è Alexanderplatz, l'Alex, cuore di Berlino Est, con l'orologio mondiale del 1969 che segna l'ora in 148 città. La piazza prende il nome dallo zar Alessandro Primo, in visita nel 1805. Da qui, in ogni direzione, parte la Berlino dell'Est.",
+      "themes": [
+        "classici",
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Isola dei Musei",
+      "id": "berliner-dom",
+      "lat": 52.51917,
+      "lng": 13.40111,
+      "look": "Dal Lustgarten guarda la facciata intera: quattro torri d'angolo e la cupola centrale, tutto in stile neobarocco.",
+      "name": "Berliner Dom",
+      "priority": 5,
+      "radiusM": 110,
+      "short": "La cattedrale protestante degli Hohenzollern, sul Lustgarten.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Cathedral",
+      "story": "La grande cupola verde davanti a te è il Berliner Dom, la cattedrale protestante di Berlino, sul prato del Lustgarten. Fu costruita tra il 1894 e il 1905 per volere del Kaiser Guglielmo Secondo, che voleva una risposta protestante a San Pietro. Dentro, la cripta degli Hohenzollern custodisce quasi cento sarcofagi della dinastia che ha regnato sulla Prussia e sulla Germania. Danneggiata dai bombardamenti, la cattedrale è stata restaurata per decenni. Se sali sulla cupola, hai una delle viste più belle sull'Isola dei Musei e sui tetti di Mitte.",
+      "themes": [
+        "classici",
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Isola dei Musei",
+      "id": "humboldt-forum",
+      "lat": 52.51703,
+      "lng": 13.40123,
+      "look": "Attraversa il cortile interno e confronta i due lati: barocco ricostruito da una parte, griglia moderna dall'altra.",
+      "name": "Humboldt Forum e Castello",
+      "priority": 4,
+      "radiusM": 120,
+      "short": "Il castello ricostruito dove la DDR aveva demolito l'originale.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Humboldt_Forum",
+      "story": "Questo palazzo barocco è il castello di Berlino, ma con una storia contorta. La residenza degli Hohenzollern, danneggiata dalla guerra, fu demolita dalla DDR nel 1950; al suo posto sorse il Palast der Republik, il palazzo del parlamento socialista, a sua volta demolito dopo la riunificazione. Dal 2020 qui c'è l'Humboldt Forum: facciate barocche ricostruite verso la Sprea, un lato moderno verso est, e dentro le collezioni etnografiche e asiatiche dei musei berlinesi. I berlinesi discutono ancora se sia stato giusto ricostruirlo: intanto, i cortili interni sono aperti e gratuiti.",
+      "themes": [
+        "arte",
+        "storia",
+        "classici"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Isola dei Musei",
+      "id": "pergamonmuseum",
+      "lat": 52.521,
+      "lng": 13.396,
+      "look": "Passeggia lungo il canale Kupfergraben: è il lato più scenografico dell'Isola dei Musei.",
+      "name": "Pergamonmuseum",
+      "priority": 5,
+      "radiusM": 100,
+      "short": "L'Altare di Pergamo e la Porta di Ishtar: chiuso per restauro, riapertura dal 2027.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pergamon_Museum",
+      "story": "Sei davanti al Pergamonmuseum, il museo più visitato di Berlino, costruito tra il 1910 e il 1930 sull'Isola dei Musei. Dentro ci sono meraviglie a grandezza naturale: l'Altare di Pergamo, la Porta di Ishtar di Babilonia con le sue piastrelle blu, la porta del mercato di Mileto. Attenzione però: il museo è chiuso per un lungo restauro dall'ottobre 2023, e la riapertura dell'ala nord è prevista nel 2027. Da fuori, lungo il Kupfergraben, si intuisce la scala del progetto: tre ali che abbracciano un cortile, pensate come templi dell'antichità.",
+      "themes": [
+        "arte",
+        "classici"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Isola dei Musei",
+      "id": "neues-museum",
+      "lat": 52.52014,
+      "lng": 13.39778,
+      "look": "Osserva la facciata: le parti ricostruite si distinguono volutamente da quelle originali.",
+      "name": "Neues Museum, la Nefertiti",
+      "priority": 4,
+      "radiusM": 90,
+      "short": "Il busto di Nefertiti in un museo rinato dalle rovine, firmato Chipperfield.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Neues_Museum",
+      "story": "Questo è il Neues Museum, costruito tra il 1843 e il 1855 e rimasto una rovina per sessant'anni dopo i bombardamenti. L'architetto David Chipperfield lo ha restaurato lasciando visibili le cicatrici: pareti con gli affreschi sbiaditi, mattoni nuovi che non fingono di essere antichi. Riaprì nel 2009 ed è considerato un capolavoro del restauro contemporaneo. Dentro, la star è il busto di Nefertiti, trovato ad Amarna nel 1912: la regina egizia guarda i visitatori da una sala tutta per lei, al secondo piano. Se entri in un solo museo dell'isola, entra in questo.",
+      "themes": [
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Isola dei Musei",
+      "id": "altes-museum",
+      "lat": 52.51944,
+      "lng": 13.39833,
+      "look": "Sali la scalinata e girati: duomo, Lustgarten e Humboldt Forum in un'unica inquadratura.",
+      "name": "Altes Museum",
+      "priority": 3,
+      "radiusM": 90,
+      "short": "Il tempio neoclassico di Schinkel, primo museo pubblico di Berlino.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Altes_Museum",
+      "story": "Davanti a te, l'Altes Museum: un tempio greco lungo quasi cento metri, progettato da Karl Friedrich Schinkel e aperto nel 1830. Fu il primo museo pubblico di Berlino: l'arte antica usciva dai palazzi reali e diventava dei cittadini, un'idea rivoluzionaria per l'epoca. La scalinata monumentale porta a una rotonda ispirata al Pantheon di Roma. Oggi custodisce la collezione di antichità classiche: vasi, bronzi e sculture greche e romane. Dal portico, la vista sul Lustgarten e sul duomo è quella delle cartoline ottocentesche.",
+      "themes": [
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Isola dei Musei",
+      "id": "alte-nationalgalerie",
+      "lat": 52.52083,
+      "lng": 13.39806,
+      "look": "Guarda la scalinata doppia e il podio: il museo è pensato come un tempio, non come un palazzo.",
+      "name": "Alte Nationalgalerie",
+      "priority": 3,
+      "radiusM": 90,
+      "short": "Il tempio dell'Ottocento: Friedrich, Manet e gli impressionisti.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alte_Nationalgalerie",
+      "story": "Su questo alto podio, come un tempio, sta l'Alte Nationalgalerie, costruita tra il 1866 e il 1876 su progetto di Friedrich August Stüler. Davanti all'ingresso, la statua equestre di Federico Guglielmo Quarto guarda l'isola. Dentro c'è la pittura dell'Ottocento: Caspar David Friedrich con i suoi monaci e le sue scogliere, gli impressionisti francesi, Manet e Monet, e i berlinesi Menzel e Liebermann. L'Isola dei Musei è patrimonio UNESCO dal 1999: cinque musei in pochi isolati, un'idea nata dai re prussiani che volevano un'acropoli dell'arte sulla Sprea.",
+      "themes": [
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Quartiere del governo",
+      "id": "reichstag",
+      "lat": 52.51861,
+      "lng": 13.37611,
+      "look": "Guarda la cupola dal prato: dentro, la rampa a spirale è sempre piena di puntini in movimento, i visitatori.",
+      "name": "Reichstag e cupola di Foster",
+      "priority": 5,
+      "radiusM": 140,
+      "short": "Il parlamento tedesco: incendio del 1933, graffito sovietici e cupola di vetro.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Reichstag_building",
+      "story": "Davanti a te il Reichstag, sede del Bundestag, il parlamento tedesco. L'edificio di Paul Wallot, inaugurato nel 1894, porta sul frontone la dedica Dem Deutschen Volke, al popolo tedesco, aggiunta solo nel 1916. Nel 1933 l'incendio del Reichstag diede ai nazisti il pretesto per sospendere le libertà; nel 1945 i soldati sovietici vi lasciarono graffiti che sono stati conservati. La cupola di vetro di Norman Foster, del 1999, è il simbolo della Germania riunificata: i cittadini camminano sopra la sala del parlamento, a guardare i deputati dall'alto. La visita è gratuita, ma va prenotata.",
+      "themes": [
+        "classici",
+        "storia"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Quartiere del governo",
+      "id": "bundeskanzleramt",
+      "lat": 52.52019,
+      "lng": 13.36913,
+      "look": "Dal ponte sulla Sprea guarda la facciata: l'apertura tonda è la finestra dell'ufficio del cancelliere.",
+      "name": "Cancelleria federale",
+      "priority": 3,
+      "radiusM": 110,
+      "short": "La «lavatrice»: uno dei più grandi quartier generali di governo al mondo.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Federal_Chancellery_(Berlin)",
+      "story": "Questo grande cubo di vetro e cemento sulla Sprea è la Cancelleria federale, sede del cancelliere tedesco, inaugurata nel 2001 su progetto di Axel Schultes e Charlotte Frank. I berlinesi la chiamano la lavatrice, per la facciata con la grande apertura circolare. È uno dei più grandi edifici di governo al mondo, molto più grande della Casa Bianca. Fa parte del Band des Bundes, la striscia di edifici federali che attraversa la Sprea collegando Est e Ovest: un gesto architettonico per ricucire la città divisa, proprio dove passava il confine.",
+      "themes": [
+        "storia"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Tiergarten",
+      "id": "siegessaeule",
+      "lat": 52.51451,
+      "lng": 13.35011,
+      "look": "Dalla base guarda verso est: la strada punta dritta alla Porta di Brandeburgo, due chilometri più in là.",
+      "name": "Siegessäule, la Colonna della Vittoria",
+      "priority": 4,
+      "radiusM": 130,
+      "short": "La Goldelse dorata in mezzo al Tiergarten: 285 gradini per la vista.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Victory_Column",
+      "story": "In mezzo al Tiergarten, sulla rotonda del Großer Stern, si alza la Siegessäule, la Colonna della Vittoria: 67 metri, con in cima la dea Vittoria dorata che i berlinesi chiamano Goldelse, Elsa d'oro. Fu inaugurata nel 1873 per celebrare le vittorie prussiane contro Danimarca, Austria e Francia, e i nazisti la spostarono qui nel 1938 dalla sua sede originaria davanti al Reichstag. La strada che la attraversa è la Straße des 17. Juni, dove nel 1953 gli operai dell'Est marciarono in rivolta e dove oggi si festeggia il Capodanno. 285 gradini portano alla piattaforma panoramica.",
+      "themes": [
+        "classici",
+        "storia"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Quartiere del governo",
+      "id": "hamburger-bahnhof",
+      "lat": 52.52833,
+      "lng": 13.37222,
+      "look": "Entra nella hall centrale: le arcate di vetro e acciaio sono quelle della stazione ottocentesca.",
+      "name": "Hamburger Bahnhof",
+      "priority": 3,
+      "radiusM": 100,
+      "short": "La stazione del 1846 diventata museo di arte contemporanea.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hamburger_Bahnhof",
+      "story": "Questa facciata neoclassica con due torri è l'Hamburger Bahnhof: nel 1846 era la stazione di partenza dei treni per Amburgo, una delle prime di Berlino. Chiusa al traffico passeggeri già nel 1884, è diventata museo: dal 1996 ospita la collezione di arte contemporanea della Nationalgalerie, con opere di Beuys, Warhol, Kiefer e Rauschenberg nelle grandi sale vetrate delle ex banchine. È un bel esempio di riuso berlinese: la città è piena di stazioni, fabbriche e birrerie rinate come musei e spazi culturali.",
+      "themes": [
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Quartiere del governo",
+      "id": "naturkundemuseum",
+      "lat": 52.53,
+      "lng": 13.37944,
+      "look": "Nell'atrio, mettiti ai piedi del brachiosauro e guarda in su fino alla testa, a quattro piani di altezza.",
+      "name": "Museum für Naturkunde",
+      "priority": 3,
+      "radiusM": 100,
+      "short": "Tristan il T. rex e il dinosauro più alto del mondo, in Invalidenstraße.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Museum_f%C3%BCr_Naturkunde",
+      "story": "In Invalidenstraße c'è il Museo di Storia Naturale di Berlino. Nell'atrio ti accoglie il Giraffatitan, un brachiosauro alto oltre tredici metri: è il più alto scheletro di dinosauro montato al mondo, scavato in Tanzania un secolo fa. Accanto, Tristan, un tirannosauro originale quasi completo. Il museo conserva trenta milioni di reperti, tra cui la famosa collezione umida: migliaia di animali conservati in barattoli di vetro, in scaffali alti fino al soffitto. È il museo preferito dei bambini berlinesi, e non solo loro.",
+      "themes": [
+        "arte",
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Potsdamer Platz · Kulturforum",
+      "id": "potsdamer-platz",
+      "lat": 52.50894,
+      "lng": 13.37633,
+      "look": "Cerca nel selciato la doppia linea di pietre: è il tracciato del Muro, che tagliava la piazza in diagonale.",
+      "name": "Potsdamer Platz",
+      "priority": 4,
+      "radiusM": 130,
+      "short": "Da incrocio più trafficato d'Europa a terra di nessuno, poi rinata in vetro e acciaio.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Potsdamer_Platz",
+      "story": "Sei in Potsdamer Platz. Negli anni Venti era l'incrocio più trafficato d'Europa, con il primo semaforo del continente, installato nel 1924: una replica segna ancora il punto. Poi il Muro la tagliò in due e per trent'anni qui ci fu solo la striscia della morte, con le torrette di guardia. Dopo la riunificazione è diventata il più grande cantiere d'Europa: grattacieli di Renzo Piano e Helmut Jahn, e la cupola a tenda del Sony Center, oggi Center am Potsdamer Platz. Nel selciato, una doppia fila di pietre segna dove passava il Muro: cercala sotto i piedi.",
+      "themes": [
+        "classici",
+        "storia",
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Potsdamer Platz · Kulturforum",
+      "id": "kulturforum",
+      "lat": 52.50861,
+      "lng": 13.36472,
+      "look": "Nella hall della Gemäldegalerie guarda la fontana e le sale che si aprono ai lati, come una città della pittura.",
+      "name": "Kulturforum e Gemäldegalerie",
+      "priority": 4,
+      "radiusM": 110,
+      "short": "La risposta dell'Ovest all'Isola dei Musei: Botticelli, Rembrandt, Vermeer.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gem%C3%A4ldegalerie,_Berlin",
+      "story": "Sei al Kulturforum, il quartiere culturale che Berlino Ovest costruì quando l'Isola dei Musei restò a Est, oltre il Muro. Qui, in edifici moderni tra il Tiergarten e Potsdamer Platz, l'Ovest ricreò i suoi musei. La Gemäldegalerie, del 1998, custodisce una delle più grandi collezioni di pittura antica del mondo: Botticelli, Caravaggio, Rembrandt, Vermeer, in settantadue sale intorno a una grande hall centrale. Intorno ci sono la biblioteca statale, il museo delle arti decorative e la Philharmonie. È una zona un po' ventosa e dispersa, ma dentro questi edifici c'è mezzo Rinascimento.",
+      "themes": [
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Potsdamer Platz · Kulturforum",
+      "id": "philharmonie",
+      "lat": 52.51003,
+      "lng": 13.36969,
+      "look": "Gira intorno all'edificio: non ha una facciata principale, è una scultura da guardare da ogni lato.",
+      "name": "Philharmonie",
+      "priority": 3,
+      "radiusM": 100,
+      "short": "La tenda dorata di Scharoun, casa dei Berliner Philharmoniker dal 1963.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berliner_Philharmonie",
+      "story": "L'edificio dorato a forma di tenda è la Philharmonie, casa dei Berliner Philharmoniker, una delle orchestre più famose del mondo. L'architetto Hans Scharoun la progettò nel 1963 rivoluzionando le sale da concerto: niente palcoscenico frontale, ma terrazze a vigneto intorno all'orchestra, con il pubblico seduto tutto intorno ai musicisti. Sotto la direzione di Herbert von Karajan, la Philharmonie diventò il simbolo culturale di Berlino Ovest, proprio a ridosso del Muro. La sera dei concerti, le luci si accendono e la tenda dorata sembra galleggiare sul Tiergarten.",
+      "themes": [
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Muro nord · Bernauer Straße",
+      "id": "bernauer-strasse",
+      "lat": 52.535,
+      "lng": 13.38972,
+      "look": "Sali sulla torre del centro di documentazione: dall'alto si legge tutto il confine, Muro, fossato e recinzioni.",
+      "name": "Memoriale del Muro, Bernauer Straße",
+      "priority": 5,
+      "radiusM": 140,
+      "short": "1,4 km di confine conservato: Muro, striscia della morte e cappella della Riconciliazione.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall_Memorial",
+      "story": "Sei in Bernauer Straße, il luogo dove il Muro si capisce meglio. Qui la strada era a Ovest e le case a Est: nell'agosto del 1961 i residenti fuggirono calandosi dalle finestre, e le autorità murarono porte e finestre prima di demolire gli edifici. Oggi 1,4 chilometri di confine sono conservati come memoriale: il Muro, la striscia della morte, le torrette, e la Cappella della Riconciliazione costruita dove sorgeva la chiesa demolita dalla DDR. Dalla torre del centro di documentazione, gratuito, vedi l'intero sistema di confine dall'alto. È il posto più sobrio e più vero per capire la divisione.",
+      "themes": [
+        "storia",
+        "classici"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Prenzlauer Berg",
+      "id": "mauerpark",
+      "lat": 52.54361,
+      "lng": 13.40333,
+      "look": "Sali sulla collina: è il punto dove le guardie di confine controllavano la striscia della morte.",
+      "name": "Mauerpark",
+      "priority": 4,
+      "radiusM": 140,
+      "short": "Il parco sulla striscia della morte: mercatino domenicale e karaoke all'aperto.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mauerpark",
+      "story": "Benvenuto al Mauerpark, il parco del Muro, tra Prenzlauer Berg e Wedding. Qui correva la striscia della morte: un tratto di Muro, oggi coperto di graffiti sempre nuovi, segna il confine tra i due quartieri un tempo separati. La domenica il parco esplode: mercatino delle pulci, artisti di strada e il famoso karaoke all'aperto nell'anfiteatro, dove chiunque può cantare davanti a centinaia di persone. Dalla collina in cima, dove c'era la torre di guardia, si vede lo skyline con la Fernsehturm. È il ritratto perfetto della Berlino riunificata: memoria e festa nello stesso prato.",
+      "themes": [
+        "quartieri",
+        "storia"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Prenzlauer Berg",
+      "id": "kollwitzplatz",
+      "lat": 52.53605,
+      "lng": 13.41704,
+      "look": "Guarda le facciate intorno alla piazza: stucchi, balconi e colori pastello, il volto della Berlino del 1900.",
+      "name": "Kollwitzplatz, Prenzlauer Berg",
+      "priority": 3,
+      "radiusM": 110,
+      "short": "Il cuore borghese di Prenzlauer Berg, tra facciate Gründerzeit e mercati.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kollwitzplatz",
+      "story": "Sei in Kollwitzplatz, nel cuore di Prenzlauer Berg. La piazza è dedicata a Käthe Kollwitz, l'artista che qui visse e che è raffigurata nella statua al centro. Intorno, le facciate ottocentesche del periodo Gründerzeit, sopravvissute alla guerra perché questo era un quartiere operaio dell'Est: dopo la riunificazione, studenti e artisti lo occuparono, poi arrivarono famiglie e caffè, e oggi è uno dei quartieri più desiderati e cari di Berlino. Il sabato c'è il mercato biologico, e le strade intorno, con le loro birrerie e librerie, sono il ritratto della Berlino da cartolina contemporanea.",
+      "themes": [
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Prenzlauer Berg",
+      "id": "kulturbrauerei",
+      "lat": 52.53889,
+      "lng": 13.41361,
+      "look": "Attraversa i cortili interni: ogni passaggio rivela un altro pezzo della vecchia fabbrica di birra.",
+      "name": "Kulturbrauerei",
+      "priority": 3,
+      "radiusM": 110,
+      "short": "La birreria ottocentesca rinata come cittadella di cinema, club e teatri.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kulturbrauerei",
+      "story": "Questo complesso di mattoni rossi è la Kulturbrauerei: nasce come birreria Schultheiss nel 1842 e cresce fino a occupare 25.000 metri quadrati di cortili, cantine e sale macchine in stile industriale ottocentesco. Dopo la riunificazione, invece di demolirla, Berlino l'ha trasformata in una cittadella culturale: cinema, teatri, club, ristoranti e uffici, con le facciate protette come monumento. È il modello berlinese del riuso: la città è piena di fabbriche e birrerie diventate spazi per la cultura e la notte, senza cancellarne l'anima industriale.",
+      "themes": [
+        "quartieri",
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Friedrichshain",
+      "id": "east-side-gallery",
+      "lat": 52.50511,
+      "lng": 13.43942,
+      "look": "Cerca il bacio tra Brežnev e Honecker: è a metà galleria, impossibile non riconoscerlo.",
+      "name": "East Side Gallery",
+      "priority": 5,
+      "radiusM": 160,
+      "short": "1,3 km di Muro dipinto da 118 artisti, lungo la Sprea.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/East_Side_Gallery",
+      "story": "Cammini lungo l'East Side Gallery: 1,3 chilometri di Muro originale in Mühlenstraße, il tratto più lungo rimasto in piedi, lungo la Sprea tra Ostbahnhof e Oberbaumbrücke. Nella primavera del 1990, pochi mesi dopo la caduta, 118 artisti di 21 paesi dipinsero il lato che guardava a Est con un centinaio di opere sulla divisione e la libertà. La più famosa è il bacio tra Brežnev e Honecker, dipinto da Dmitri Vrubel con la scritta: Dio, aiutami a sopravvivere a questo amore mortale. Dietro il Muro scorre la Sprea: qui il confine era il fiume stesso.",
+      "themes": [
+        "storia",
+        "classici",
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Friedrichshain",
+      "id": "oberbaumbruecke",
+      "lat": 52.50194,
+      "lng": 13.44556,
+      "look": "Attraversa il ponte a piedi sul livello inferiore e guarda le torri da vicino, tra gli archi.",
+      "name": "Oberbaumbrücke",
+      "priority": 4,
+      "radiusM": 120,
+      "short": "Il ponte neogotico con le due torri, tra Friedrichshain e Kreuzberg.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Oberbaum_Bridge",
+      "story": "Davanti a te l'Oberbaumbrücke, il ponte più bello di Berlino: due torri neogotiche di mattoni rossi, archi a sesto acuto e, sopra, il viadotto della metropolitana gialla. Fu inaugurato nel 1896 e per quasi trent'anni fu un valico di confine tra Friedrichshain a Est e Kreuzberg a Ovest, aperto solo ai pedoni occidentali. Oggi è il collegamento più vivo tra i due quartieri della notte berlinese: sopra passano i treni della U-Bahn, sotto musicisti di strada e biciclette. Dalla Sprea, poco più in là, emergono le tre figure giganti di Molecule Man.",
+      "themes": [
+        "classici",
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Friedrichshain",
+      "id": "raw-gelaende",
+      "lat": 52.50701,
+      "lng": 13.4543,
+      "look": "Cerca la parete di arrampicata sul bunker antiaereo: è il simbolo del riuso creativo di questo posto.",
+      "name": "RAW-Gelände",
+      "priority": 3,
+      "radiusM": 120,
+      "short": "Le ex officine ferroviarie diventate capitale della notte e della street art.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/RAW-Gel%C3%A4nde",
+      "story": "Dietro questi cancelli in Revaler Straße c'è il RAW-Gelände: le ex officine di riparazione delle ferrovie del Reich, enormi capannoni industriali abbandonati dopo la riunificazione e occupati da club, atelier, skatepark e una parete di arrampicata in un bunker. È uno degli ultimi grandi spazi liberi di Berlino, nel cuore di Friedrichshain, e il suo futuro è conteso da anni tra investitori e chi lo vive. Di giorno è un museo a cielo aperto di street art; di notte, uno dei centri della club culture berlinese. Entra e gira senza meta: è così che funziona.",
+      "themes": [
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Friedrichshain",
+      "id": "karl-marx-allee",
+      "lat": 52.51769,
+      "lng": 13.43525,
+      "look": "Guarda i lampioni a candelabro e le piastrelle delle facciate: è l'architettura del potere socialista, in versione berlinese.",
+      "name": "Karl-Marx-Allee",
+      "priority": 3,
+      "radiusM": 150,
+      "short": "Il viale monumentale della DDR, le «torte nuziali» del socialismo.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karl-Marx-Allee",
+      "story": "Sei in Karl-Marx-Allee, il viale monumentale costruito dalla DDR tra il 1949 e il 1960 come vetrina del socialismo: palazzi in stile neoclassico socialista, rivestiti di piastrelle di ceramica, che i berlinesi chiamavano torte nuziali. Qui, il 16 giugno 1953, gli operai edili scesero in sciopero contro l'aumento delle norme di lavoro: il giorno dopo la protesta diventò la rivolta del 17 giugno in tutta la DDR, repressa dai carri armati sovietici. Alle estremità, le due torri gemelle di Frankfurter Tor e Strausberger Platz chiudono la prospettiva come una porta trionfale.",
+      "themes": [
+        "storia",
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Kreuzberg",
+      "id": "oranienstrasse",
+      "lat": 52.50048,
+      "lng": 13.42294,
+      "look": "Cammina verso Kottbusser Tor, il Kotti: la stazione sopraelevata è il centro nervoso del quartiere.",
+      "name": "Oranienstraße, Kreuzberg SO36",
+      "priority": 3,
+      "radiusM": 120,
+      "short": "La strada punk e turca di Kreuzberg, intorno a Kottbusser Tor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Oranienstra%C3%9Fe_(Berlin)",
+      "story": "Sei in Oranienstraße, nel cuore del Kreuzberg più ribelle, quello del codice postale SO36. Negli anni Settanta e Ottanta, circondato dal Muro su tre lati, questo era il quartiere degli occupanti, dei punk e degli immigrati turchi arrivati come lavoratori ospiti: David Bowie e Iggy Pop vivevano a pochi isolati da qui. Oggi tra kebabbari storici, bar, librerie e locali, la strada conserva la sua anima ruvida e multiculturale, anche se gli affitti salgono. Il primo maggio, qui intorno, si svolge la tradizionale festa di strada con centinaia di migliaia di persone.",
+      "themes": [
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Kreuzberg",
+      "id": "markthalle-neun",
+      "lat": 52.50217,
+      "lng": 13.43149,
+      "look": "Guarda la struttura del tetto in ferro e vetro: è quella originale del 1891.",
+      "name": "Markthalle Neun",
+      "priority": 3,
+      "radiusM": 90,
+      "short": "Il mercato coperto del 1891, tra Street Food Thursday e produttori locali.",
+      "sourceUrl": "https://de.wikipedia.org/wiki/Markthalle_Neun",
+      "story": "In Eisenbahnstraße c'è la Markthalle Neun, una delle storiche sale mercato berlinesi, aperta nel 1891. Berlino ne costruì quattordici a fine Ottocento per portare l'igiene nel commercio alimentare; questa è sopravvissuta a guerre, divisioni e supermercati. Oggi è il tempio del cibo di Kreuzberg: produttori regionali, panetterie, macellerie e, il giovedì sera, lo Street Food Thursday che riempie la sala di cucine da tutto il mondo. È il posto giusto per una pausa golosa a metà passeggiata, tra le strutture di ferro e vetro originali.",
+      "themes": [
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Kreuzberg",
+      "id": "goerlitzer-park",
+      "lat": 52.49642,
+      "lng": 13.4378,
+      "look": "Scendi nella trincea della vecchia ferrovia: è la spina dorsale del parco, con i ponti che la attraversano.",
+      "name": "Görlitzer Park",
+      "priority": 2,
+      "radiusM": 140,
+      "short": "Il Görli: il parco sulla vecchia stazione, cuore verde e ruvido di Kreuzberg.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/G%C3%B6rlitzer_Park",
+      "story": "Sei nel Görlitzer Park, il Görli per i berlinesi: 14 ettari di verde dove sorgeva la stazione per Görlitz, demolita negli anni Settanta. Il parco, aperto a fine anni Ottanta, è il giardino di Kreuzberg: prati, campi sportivi, una fattoria per bambini e il tracciato della vecchia ferrovia che lo attraversa in trincea. Ha anche un'anima ruvida, con lo spaccio che i residenti e la città cercano da anni di gestire senza chiuderlo: il dibattito sul Görli è un pezzo della politica berlinese. Di giorno, tra picnic e partite di calcio, è uno dei parchi più vissuti della città.",
+      "themes": [
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Kreuzberg",
+      "id": "admiralbruecke",
+      "lat": 52.49527,
+      "lng": 13.41514,
+      "look": "Fermati a metà ponte al tramonto: è il salotto all'aperto di Kreuzberg, gratis e senza prenotazione.",
+      "name": "Admiralbrücke e Landwehrkanal",
+      "priority": 3,
+      "radiusM": 100,
+      "short": "Il ponte del tramonto sul canale, tra musicisti e birre sul parapetto.",
+      "sourceUrl": "https://de.wikipedia.org/wiki/Admiralbr%C3%BCcke",
+      "story": "Sei sull'Admiralbrücke, il ponte sul Landwehrkanal più amato di Kreuzberg. Il canale, lungo quasi undici chilometri, attraversa i quartieri meridionali tra file di tigli e case ottocentesche. La sera, soprattutto d'estate, il ponte si riempie: musicisti di strada, gente seduta sul parapetto con una birra, biciclette che passano. Da qui la vista lungo il Paul-Lincke-Ufer, con le facciate riflesse nell'acqua, è una delle immagini più dolci di Berlino. Poco più in là, il canale passa vicino al luogo dove nel 1919 furono gettati i corpi di Rosa Luxemburg e Karl Liebknecht: anche la dolcezza, a Berlino, ha una memoria.",
+      "themes": [
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Kreuzberg",
+      "id": "bergmannstrasse",
+      "lat": 52.48942,
+      "lng": 13.39169,
+      "look": "Entra nella Marheineke Markthalle per un caffè: è il mercato di quartiere, senza la folla dei turisti.",
+      "name": "Bergmannstraße, Bergmannkiez",
+      "priority": 3,
+      "radiusM": 120,
+      "short": "Il Kreuzberg borghese: caffè, mercato coperto e strade alberate.",
+      "sourceUrl": "https://de.wikipedia.org/wiki/Bergmannstra%C3%9Fe_(Berlin-Kreuzberg)",
+      "story": "Benvenuto in Bergmannstraße, nel Bergmannkiez: è il volto borghese e tranquillo di Kreuzberg, a ovest del canale. Strade alberate, facciate ottocentesche curate, caffè con i tavolini fuori e la Marheineke Markthalle, il mercato coperto del quartiere. Qui la vita scorre più lenta che intorno a Kottbusser Tor: famiglie, librerie, negozi biologici e il vecchio cimitero di Mehringdamm dove riposano, tra gli altri, i fratelli Grimm. È la prova che Kreuzberg non è un quartiere solo, ma almeno due o tre, molto diversi tra loro.",
+      "themes": [
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Kreuzberg",
+      "id": "viktoriapark",
+      "lat": 52.48747,
+      "lng": 13.38081,
+      "look": "Dalla cima guarda verso nord: Fernsehturm e cupole di Mitte spuntano sopra i tetti di Kreuzberg.",
+      "name": "Viktoriapark e la cascata",
+      "priority": 2,
+      "radiusM": 130,
+      "short": "La collina che dà il nome a Kreuzberg, con cascata artificiale e monumento di Schinkel.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Viktoriapark,_Berlin",
+      "story": "Stai salendo il Kreuzberg vero e proprio: la collina alta 66 metri che dà il nome al quartiere. In cima, il monumento nazionale di Schinkel del 1821, una guglia neogotica che celebra le guerre di liberazione contro Napoleone e che porta la croce, Kreuz in tedesco, da cui il nome. Sul fianco scende una cascata artificiale, costruita nel 1893 a imitazione di una cascata dei Monti dei Giganti, con l'acqua pompata dal basso: d'estate i bambini ci giocano dentro. Dalla terrazza in cima, la vista su Berlino sud è una delle più belle della città, soprattutto al tramonto.",
+      "themes": [
+        "quartieri",
+        "storia"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Charlottenburg",
+      "id": "schloss-charlottenburg",
+      "lat": 52.5209,
+      "lng": 13.2957,
+      "look": "Dal cortile d'onore guarda la cupola con la statua dorata della Fortuna in cima, che gira col vento.",
+      "name": "Castello di Charlottenburg",
+      "priority": 5,
+      "radiusM": 160,
+      "short": "La reggia barocca di Sofia Carlotta, con giardini sulla Sprea.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charlottenburg_Palace",
+      "story": "Davanti a te il castello di Charlottenburg, la più grande reggia di Berlino e l'unica residenza degli Hohenzollern rimasta in città. Nacque nel 1695 come residenza estiva di Sofia Carlotta, moglie del primo re di Prussia, e crebbe con lei e i suoi successori: l'ala con la cupola dorata, il teatro, la galleria degli antenati e il famoso gabinetto delle porcellane, con migliaia di pezzi blu e bianchi. Danneggiato dai bombardamenti, fu ricostruito con cura. Dietro, i giardini barocchi scendono fino alla Sprea: nelle belle giornate è la passeggiata più elegante di Berlino ovest.",
+      "themes": [
+        "classici",
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Charlottenburg",
+      "id": "museum-berggruen",
+      "lat": 52.51917,
+      "lng": 13.29528,
+      "look": "Cerca i Picasso degli anni Trenta e Quaranta: Berggruen li collezionava quando pochi li capivano.",
+      "name": "Museum Berggruen",
+      "priority": 3,
+      "radiusM": 90,
+      "short": "Picasso, Klee, Matisse e Giacometti di fronte al castello.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berggruen_Museum",
+      "story": "Di fronte al castello, in questo palazzo neoclassico, c'è il Museum Berggruen: una delle più belle collezioni di arte moderna classica in Europa. Il mercante Heinz Berggruen, fuggito dalla Germania nazista e diventato il gallerista di Picasso a Parigi, vendette la sua raccolta a Berlino nel 1996 a un prezzo simbolico, come gesto di riconciliazione con la sua città. Dentro ci sono decine di Picasso di ogni periodo, Paul Klee, Matisse e le sculture filiformi di Giacometti. È un museo piccolo e perfetto: in un'ora vedi un secolo di arte, senza folla.",
+      "themes": [
+        "arte"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "Charlottenburg",
+      "id": "deutsche-oper",
+      "lat": 52.51278,
+      "lng": 13.30833,
+      "look": "Guarda la facciata vetrata la sera: il foyer illuminato è la lanterna di Bismarckstraße.",
+      "name": "Deutsche Oper",
+      "priority": 2,
+      "radiusM": 100,
+      "short": "Il secondo teatro d'opera più grande di Germania, in Bismarckstraße.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deutsche_Oper_Berlin",
+      "story": "In Bismarckstraße c'è la Deutsche Oper, il teatro d'opera di Berlino ovest: con i suoi quasi 1.900 posti è il secondo più grande di Germania dopo il Nationaltheater di Monaco. L'edificio attuale, del 1961, sostituì quello distrutto dalla guerra e fu la risposta occidentale alla Staatsoper rimasta a Est, su Unter den Linden: anche l'opera, a Berlino, era divisa in due. La sera delle prime, il foyer vetrato si illumina e il pubblico di Charlottenburg arriva in abito da sera: è la Berlino borghese dell'Ovest, sopravvissuta alla riunificazione.",
+      "themes": [
+        "arte",
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "City West · Kurfürstendamm",
+      "id": "savignyplatz",
+      "lat": 52.50517,
+      "lng": 13.31907,
+      "look": "Siediti a un tavolino sotto gli archi della ferrovia: sopra di te passano i treni, intorno la vita della piazza.",
+      "name": "Savignyplatz",
+      "priority": 3,
+      "radiusM": 110,
+      "short": "La piazza dei letterati, tra archi della S-Bahn, librerie e ristoranti.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Savignyplatz",
+      "story": "Sei in Savignyplatz, una delle piazze più amate di Charlottenburg. Porta il nome del giurista Friedrich Carl von Savigny e intorno, sotto gli archi del viadotto della S-Bahn, si stringono librerie, antiquari, ristoranti e bar. Negli anni Venti qui abitavano scrittori e artisti; la Kantstraße, che la attraversa, è ancora oggi la strada dei cinema d'essai e della migliore cucina asiatica di Berlino. La sera, con i treni che passano sopra gli archi illuminati, è il ritratto della City West colta e rilassata, lontana dai neon del Kurfürstendamm.",
+      "themes": [
+        "quartieri"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "City West · Kurfürstendamm",
+      "id": "gedaechtniskirche",
+      "lat": 52.505,
+      "lng": 13.335,
+      "look": "Entra nella chiesa nuova e guarda le pareti di vetro blu: dentro è sempre crepuscolo, anche a mezzogiorno.",
+      "name": "Gedächtniskirche, il dente cavo",
+      "priority": 4,
+      "radiusM": 110,
+      "short": "La torre spezzata del 1895, simbolo di Berlino ovest, con la chiesa blu di Eiermann.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kaiser_Wilhelm_Memorial_Church",
+      "story": "Davanti a te la Kaiser-Wilhelm-Gedächtniskirche, la chiesa della memoria: costruita tra il 1891 e il 1895 in onore del primo Kaiser, fu sventrata dai bombardamenti del 1943. I berlinesi la chiamano il dente cavo, e decisero di conservarla così, come monito contro la guerra. Accanto, nel 1961, Egon Eiermann costruì la nuova chiesa: un ottagono di vetro blu che di sera si illumina come una lanterna. La piazza, Breitscheidplatz, è il cuore della City West e porta anche la memoria dell'attentato del dicembre 2016 al mercatino di Natale: una crepa dorata nel selciato ricorda le vittime.",
+      "themes": [
+        "classici",
+        "storia"
+      ]
+    },
+    {
+      "city": "berlino",
+      "cluster": "City West · Kurfürstendamm",
+      "id": "kadewe",
+      "lat": 52.50167,
+      "lng": 13.34111,
+      "look": "Sali al sesto piano, il piano gastronomico: la cupola di vetro e i banchi sono lo spettacolo.",
+      "name": "KaDeWe, Tauentzienstraße",
+      "priority": 3,
+      "radiusM": 110,
+      "short": "Il grande magazzino del 1907, tempio dello shopping e del cibo all'ultimo piano.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kaufhaus_des_Westens",
+      "story": "Sei davanti al KaDeWe, il Kaufhaus des Westens, il grande magazzino dell'Ovest, aperto nel 1907 in Tauentzienstraße. Con oltre 60.000 metri quadrati di vendita è uno dei più grandi d'Europa continentale, e durante la divisione era la vetrina del benessere occidentale a pochi chilometri dal Muro: i visitatori dell'Est lo guardavano come un altro pianeta. La leggenda è il piano del cibo, il sesto: ostriche, champagne e cucine da tutto il mondo sotto la cupola di vetro. Anche senza comprare nulla, sali all'ultimo piano: è un museo della Berlino borghese.",
+      "themes": [
+        "quartieri",
+        "classici"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "hint": "Porta di Brandeburgo, Reichstag, Isola dei Musei",
+      "id": "classici",
+      "label": "I classici"
+    },
+    {
+      "hint": "Dalla Porta al Muro: il Novecento berlinese",
+      "id": "storia",
+      "label": "Storia e Muro"
+    },
+    {
+      "hint": "Nefertiti, Kulturforum e le grandi collezioni",
+      "id": "arte",
+      "label": "Arte e musei"
+    },
+    {
+      "hint": "Kreuzberg, Prenzlauer Berg, Friedrichshain e gli altri Kiez",
+      "id": "quartieri",
+      "label": "Quartieri"
+    }
+  ]
+}

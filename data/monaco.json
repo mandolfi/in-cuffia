@@ -1,0 +1,343 @@
+{
+  "center": { "lat": 48.1374, "lng": 11.5755 },
+  "city": "monaco",
+  "cityLabel": "Monaco di Baviera",
+  "heardIds": [],
+  "radiusM": 14000,
+  "themes": [
+    { "hint": "Le tappe che non puoi saltare", "id": "classici", "label": "I classici" },
+    { "hint": "Dalle porte medievali al Novecento", "id": "storia", "label": "Storia" },
+    { "hint": "Pinacoteche, barocco e musei", "id": "arte", "label": "Arte e chiese" },
+    { "hint": "Birrerie storiche e vita di quartiere", "id": "birra", "label": "Birra e quartieri" },
+    { "hint": "Giardini, fiume e surf in città", "id": "verde", "label": "Verde e Isar" }
+  ],
+  "sights": [
+    {
+      "city": "monaco", "cluster": "", "id": "marienplatz", "lat": 48.1373, "lng": 11.5755,
+      "look": "Guarda la facciata del municipio: è un libro di storia in pietra, pieno di statue di duchi e re bavaresi.",
+      "name": "Marienplatz e Neues Rathaus", "priority": 5, "radiusM": 110,
+      "short": "La piazza principale dal 1158, col municipio neogotico e il carillon.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marienplatz",
+      "story": "Sei in Marienplatz, la piazza principale di Monaco dal 1158: tutto, qui, ruota intorno a questo spazio. Il palazzo che domina il lato nord è il Neues Rathaus, il municipio nuovo, in stile neogotico: il comune ci si è trasferito nel 1874, lasciando il vecchio municipio all'altro capo della piazza. Sulla torre c'è il Glockenspiel, il famoso carillon con le figure meccaniche che si muovono a orari fissi: se vedi la gente fermarsi col naso all'insù, è il momento. Al centro della piazza sta la Mariensäule, la colonna con la statua dorata della Madonna, da cui la piazza prende il nome.",
+      "themes": ["classici", "storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "frauenkirche", "lat": 48.13861, "lng": 11.57389,
+      "look": "Allontanati di qualche passo e guarda le due cupole: sono il profilo che trovi su ogni cartolina di Monaco.",
+      "name": "Frauenkirche", "priority": 5, "radiusM": 100,
+      "short": "Il duomo con le due cupole a cipolla, simbolo della città.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frauenkirche,_Munich",
+      "story": "Davanti a te c'è la Frauenkirche, il duomo di Monaco e simbolo della città: le sue due torri con le cupole a cipolla si riconoscono da chilometri di distanza. È la più grande chiesa a sala del mondo e sede dell'arcivescovo di Monaco e Frisinga. Una curiosità che i monacensi prendono sul serio: in città vige un limite di altezza per gli edifici, così le torri del duomo restano visibili quasi ovunque. Se entri, nota quanto l'interno è spoglio e luminoso rispetto alla mole esterna: è una cattedrale gotica in mattoni, pensata per accogliere la città intera.",
+      "themes": ["classici", "arte"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "alter-peter", "lat": 48.13639, "lng": 11.57583,
+      "look": "Guarda l'orologio della torre: ha una sola lancetta, come si usava un tempo.",
+      "name": "Alter Peter (San Pietro)", "priority": 4, "radiusM": 80,
+      "short": "La chiesa più antica della città, con la torre da 91 metri.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/St._Peter%27s_Church,_Munich",
+      "story": "Questa è la chiesa di San Pietro, che i monacensi chiamano semplicemente Alter Peter, il Vecchio Pietro. La sua torre, alta 91 metri, è uno dei simboli della città. È la più antica chiesa parrocchiale documentata di Monaco e, secondo la tradizione, il punto da cui la città stessa ha avuto origine. Prima ancora che Monaco esistesse, qui c'era già un insediamento intorno alla chiesa. Se hai fiato, salire sulla torre è il modo più classico per vedere il centro dall'alto, con le cupole della Frauenkirche proprio di fronte.",
+      "themes": ["classici", "storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "viktualienmarkt", "lat": 48.13528, "lng": 11.57611,
+      "look": "Cerca il Maibaum, il palo decorato al centro del mercato: ogni figura rappresenta un mestiere tradizionale.",
+      "name": "Viktualienmarkt", "priority": 5, "radiusM": 110,
+      "short": "Il mercato alimentare dal 1807: 140 banchi e il biergarten centrale.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Viktualienmarkt",
+      "story": "Benvenuto al Viktualienmarkt, il mercato alimentare più amato di Monaco. Si tiene qui dal 1807, tutti i giorni tranne la domenica e i festivi, ed è nato come mercato contadino per poi diventare un paradiso per buongustai: circa 140 banchi e negozi tra fiori, frutta esotica, selvaggina, pollame, spezie, formaggi, pesce e succhi. Al centro trovi anche un biergarten, dove i monacensi si fermano per una birra tra una spesa e l'altra. Il palo di maggio, il Maibaum, racconta con le sue figure i mestieri e le tradizioni della città.",
+      "themes": ["classici", "birra"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "hofbraeuhaus", "lat": 48.1375, "lng": 11.57972,
+      "look": "Appena dentro, guarda il soffitto dipinto della sala principale e cerca i tavoli riservati ai clienti abituali.",
+      "name": "Hofbräuhaus am Platzl", "priority": 5, "radiusM": 90,
+      "short": "La birreria più famosa del mondo, fondata nel 1589.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hofbr%C3%A4uhaus_am_Platzl",
+      "story": "Eccola: la Hofbräuhaus am Platzl, la birreria più famosa del mondo. Fu costruita nel 1589 dal duca Massimiliano Primo come birreria di corte, e solo nel 1828 il re Ludovico Primo la aprì al pubblico. L'edificio fu rifatto nel 1897 e, dopo le distruzioni della Seconda guerra mondiale, riaperto nel 1958. Dentro, la grande sala storica chiamata Schwemme è il cuore del posto: tavoli lunghi, boccali da un litro, musica e un brusio che non si ferma mai. Anche se non bevi birra, entra per cinque minuti: è un pezzo di teatro bavarese.",
+      "themes": ["classici", "birra"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "alter-hof", "lat": 48.13806, "lng": 11.57806,
+      "look": "Cerca la torretta con la scimmia: la leggenda del piccolo Ludovico rapito da una scimmia è scolpita qui.",
+      "name": "Alter Hof", "priority": 3, "radiusM": 80,
+      "short": "L'antica residenza imperiale di Ludovico il Bavaro.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alter_Hof",
+      "story": "Sei nell'Alter Hof, la Vecchia Corte: fu la residenza imperiale di Ludovico Quarto, detto il Bavaro, imperatore del Sacro Romano Impero. Il complesso ha cinque ali, ognuna con il suo nome: Burgstock, Zwingerstock, Lorenzistock, Pfisterstock e Brunnenstock. Come gran parte del centro storico, fu distrutto nella Seconda guerra mondiale e poi ricostruito. Oggi è un cortile tranquillo a due passi da Marienplatz, uno di quei posti dove la Monaco medievale si intuisce ancora, tra passaggi voltati e una torre con l'orologio.",
+      "themes": ["storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "residenz", "lat": 48.14111, "lng": 11.57806,
+      "look": "Davanti all'ingresso, tocca il muso dei leoni di bronzo: i monacensi dicono che porti fortuna.",
+      "name": "Residenz", "priority": 5, "radiusM": 130,
+      "short": "Il più grande palazzo cittadino di Germania: 130 sale dei Wittelsbach.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Munich_Residenz",
+      "story": "Davanti a te c'è la Residenz, l'ex palazzo reale dei Wittelsbach, la dinastia che ha governato la Baviera per secoli. È il più grande palazzo cittadino della Germania: dieci cortili e 130 sale aperte ai visitatori, tra architettura, decorazioni e le collezioni reali. Le tre parti principali sono il Königsbau verso Max-Joseph-Platz, la Vecchia Residenza sulla Residenzstraße e il Festsaalbau verso l'Hofgarten, che ospita anche il teatro Cuvilliés. Se il tempo è poco, almeno attraversa uno dei cortili: capisci subito la scala del potere bavarese.",
+      "themes": ["classici", "storia", "arte"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "odeonsplatz", "lat": 48.14139, "lng": 11.57722,
+      "look": "Guarda le due statue di leoni ai lati della loggia: uno sembra guardare verso la Residenz, l'altro verso la chiesa.",
+      "name": "Odeonsplatz e Feldherrnhalle", "priority": 5, "radiusM": 120,
+      "short": "La loggia dei Feldherren e la piazza di Ludovico Primo.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Feldherrnhalle",
+      "story": "Sei a Odeonsplatz, la grande piazza sviluppata all'inizio dell'Ottocento da Leo von Klenze, all'estremità sud della Ludwigstraße. La loggia davanti a te è la Feldherrnhalle, modellata sulla Loggia dei Lanzi di Firenze e commissionata nel 1841 da re Ludovico Primo in onore dell'esercito bavarese. Ma questo è anche un luogo di memoria difficile: nel 1923 qui si concluse con uno scontro a fuoco il Putsch della birreria di Hitler. La piazza tiene insieme le due facce di Monaco: la capitale d'arte dei re e il Novecento più buio.",
+      "themes": ["classici", "storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "theatinerkirche", "lat": 48.14194, "lng": 11.57639,
+      "look": "Confronta il giallo della facciata con il grigio della Feldherrnhalle accanto: è il contrasto più fotografato di Monaco.",
+      "name": "Theatinerkirche", "priority": 4, "radiusM": 90,
+      "short": "Barocco italiano giallo ocra, voto per l'erede al trono.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Theatine_Church,_Munich",
+      "story": "La chiesa giallo ocra che domina Odeonsplatz è la Theatinerkirche, dedicata a San Gaetano e Santa Adelaide. Fu costruita tra il 1663 e il 1690 per volere dell'elettore Ferdinando Maria e di sua moglie Enrichetta Adelaide di Savoia, come ringraziamento per la nascita del tanto atteso erede al trono bavarese, il futuro Massimiliano Emanuele. È barocco italiano puro, ispirato a Sant'Andrea della Valle a Roma e progettato dall'architetto bolognese Agostino Barelli. Una principessa savoiarda ha portato l'Italia a Monaco: si vede.",
+      "themes": ["arte", "classici"]
+    }
+    ,
+    {
+      "city": "monaco", "cluster": "", "id": "hofgarten", "lat": 48.14278, "lng": 11.58,
+      "look": "Raggiungi il tempietto di Diana al centro: da lì i viali si aprono a raggiera in tutte le direzioni.",
+      "name": "Hofgarten", "priority": 4, "radiusM": 130,
+      "short": "Il giardino di corte tra Residenz ed Englischer Garten.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hofgarten_(Munich)",
+      "story": "Sei nell'Hofgarten, il giardino di corte, incastrato tra la Residenz e l'Englischer Garten. È il salotto verde del centro: prati geometrici, viali e al centro il tempietto ottagonale dedicato a Diana. I monacensi lo usano per la pausa pranzo, per giocare a bocce sui vialetti e per prendere il sole appena spunta. Da qui, in pochi minuti, si passa dal palazzo reale al grande parco cittadino: è la cerniera perfetta tra la Monaco dei re e quella della vita all'aria aperta.",
+      "themes": ["verde", "classici"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "viscardigasse", "lat": 48.14133, "lng": 11.57719,
+      "look": "Guarda a terra: segui la linea dorata tra i ciottoli, è il percorso di chi evitava il saluto.",
+      "name": "Viscardigasse, la via dei disertori", "priority": 3, "radiusM": 60,
+      "short": "Il vicolo usato per evitare il saluto nazista: una striscia d'oro lo ricorda.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dr%C3%BCckebergergasse",
+      "story": "Questo vicolo stretto, lungo poco più di cinquanta metri e pavimentato a ciottoli, si chiama ufficialmente Viscardigasse, dall'architetto Giovanni Antonio Viscardi. Ma i monacensi lo chiamano Drückebergergasse, la via degli imboscati. Negli anni Trenta, alla Feldherrnhalle qui accanto, c'era un memoriale nazista sorvegliato davanti al quale i passanti dovevano fare il saluto hitleriano. Chi non voleva, svoltava in questo vicolo e lo aggirava. Una sottile striscia di sampietrini dorati sul selciato ricorda oggi quel piccolo gesto quotidiano di resistenza.",
+      "themes": ["storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "max-joseph-platz", "lat": 48.13944, "lng": 11.57944,
+      "look": "Guarda la statua del re al centro: è seduto in trono, rivolto verso la Residenz.",
+      "name": "Max-Joseph-Platz e Nationaltheater", "priority": 3, "radiusM": 100,
+      "short": "L'opera di Stato bavarese, il teatro d'opera più grande di Germania.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/National_Theatre_(Munich)",
+      "story": "Sei in Max-Joseph-Platz, la piazza della Residenz e del Nationaltheater. Il teatro è la casa dell'Opera di Stato bavarese, dell'Orchestra di Stato e del Balletto di Stato: con i suoi 2.101 posti è il teatro d'opera più grande della Germania. La facciata con il colonnato neoclassico guarda la statua seduta di re Massimiliano Giuseppe al centro della piazza. La sera, quando il pubblico esce in abito da sera, questo è uno degli angoli più eleganti della città.",
+      "themes": ["arte", "storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "asamkirche", "lat": 48.135, "lng": 11.56944,
+      "look": "Entra e alza lo sguardo: l'affresco sul soffitto e la luce indiretta fanno sembrare lo spazio molto più grande.",
+      "name": "Asamkirche", "priority": 4, "radiusM": 70,
+      "short": "La chiesetta barocca dei fratelli Asam: un gioiello in miniatura.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Asam_Church,_Munich",
+      "story": "Fermati: tra le case della Sendlinger Straße c'è una facciata che sembra un altare all'aperto. È l'Asamkirche, la chiesa di San Giovanni Nepomuceno, costruita tra il 1733 e il 1746 dai fratelli Asam — Egid Quirin scultore, Cosmas Damian pittore — come loro chiesa privata. È considerata una delle opere più importanti del tardo barocco tedesco meridionale. Dentro, in pochissimi metri, si concentra una quantità incredibile di stucchi, dorature e affreschi: i due fratelli volevano dimostrare di cosa erano capaci, e ci sono riusciti.",
+      "themes": ["arte"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "st-michael", "lat": 48.13889, "lng": 11.57056,
+      "look": "Sulla facciata, cerca l'arcangelo Michele in bronzo sopra il portale principale.",
+      "name": "Chiesa di San Michele", "priority": 3, "radiusM": 80,
+      "short": "La più grande chiesa rinascimentale a nord delle Alpi.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/St._Michael%27s_Church,_Munich",
+      "story": "Questa è la chiesa di San Michele, la chiesa dei gesuiti di Monaco. È la più grande chiesa rinascimentale a nord delle Alpi, e il suo stile ha influenzato profondamente il primo barocco della Germania meridionale. La facciata, tra le vetrine della zona pedonale, è quasi un manifesto della Controriforma: statue dei duchi Wittelsbach e l'arcangelo Michele che sconfigge il male. Dentro, la volta a botte enorme e luminosa sorprende sempre chi si aspetta una chiesa gotica scura.",
+      "themes": ["arte", "storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "karlstor", "lat": 48.13901, "lng": 11.56677,
+      "look": "Passa sotto l'arco e nota il cambio di atmosfera: da qui inizia la Monaco pedonale delle compere.",
+      "name": "Karlstor e Stachus", "priority": 3, "radiusM": 100,
+      "short": "La porta ovest medievale e la piazza che tutti chiamano Stachus.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karlstor",
+      "story": "Davanti a te c'è la Karlstor, la porta medievale occidentale della città: era una fortificazione e un posto di controllo all'estremità della Neuhauser Straße, lungo l'antica via del sale che attraversava il centro storico da est a ovest. La piazza oltre la porta si chiama ufficialmente Karlsplatz dal 1797, ma nessun monacense la chiama così: per tutti è lo Stachus, dal nome di una vecchia osteria, Beim Stachus. Persino gli annunci della metropolitana usano il nome popolare. Attraversando la porta entri nella zona pedonale del centro.",
+      "themes": ["storia", "classici"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "sendlinger-tor", "lat": 48.13397, "lng": 11.56762,
+      "look": "Guarda le due torri rotonde ai lati: sono l'elemento più antico e riconoscibile della porta.",
+      "name": "Sendlinger Tor", "priority": 3, "radiusM": 90,
+      "short": "La porta gotica meridionale, verso l'Italia.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sendlinger_Tor",
+      "story": "Sei alla Sendlinger Tor, la porta all'estremità meridionale del centro storico. È una delle tre porte gotiche rimaste delle mura medievali, insieme alla Karlstor e alla Isartor. Da qui la strada scendeva verso Sendling e proseguiva a sud, in direzione dell'Italia: per secoli è stata la porta dei mercanti e dei viaggiatori che arrivavano da oltre le Alpi. Oggi intorno gira il traffico e la metropolitana, ma le due torri laterali raccontano ancora la Monaco fortificata.",
+      "themes": ["storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "isartor", "lat": 48.135, "lng": 11.58167,
+      "look": "Sulla facciata cerca l'affresco che racconta l'ingresso trionfale dell'imperatore Ludovico il Bavaro.",
+      "name": "Isartor", "priority": 3, "radiusM": 90,
+      "short": "La porta orientale verso il fiume Isar.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Isartor",
+      "story": "Questa è la Isartor, la più orientale delle tre porte gotiche rimaste delle mura medievali di Monaco. Prende il nome dal fiume Isar, che scorre poco più in là, e serviva da fortificazione a difesa della città. Da qui si usciva verso il ponte sul fiume e le strade per l'est. Oggi la porta ospita un piccolo museo e segna il confine tra il centro storico e i quartieri oltre il fiume: attraversala e sei sulla strada del Deutsches Museum e delle isole dell'Isar.",
+      "themes": ["storia", "classici"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "biermuseum", "lat": 48.1353, "lng": 11.5803,
+      "look": "Guarda la facciata stretta e alta: è una casa medievale sopravvissuta tra gli edifici moderni.",
+      "name": "Museo della birra e dell'Oktoberfest", "priority": 3, "radiusM": 70,
+      "short": "Storia della birra in una casa del 1327, vicino alla Isartor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Beer_and_Oktoberfest_Museum",
+      "story": "In questa stradina vicino alla Isartor c'è il Museo della birra e dell'Oktoberfest, aperto nel 2005. La sede è già un reperto: una casa cittadina del 1327, tra le più antiche rimaste nel centro storico, con una scala di quasi cinquecento anni, 43 gradini e quattro piani. Dentro si racconta la storia della birra monacense e della festa più famosa del mondo, l'Oktoberfest. È il posto giusto per capire perché a Monaco la birra non è una bevanda: è un'istituzione con tanto di legge di purezza e rituali.",
+      "themes": ["birra"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "deutsches-museum", "lat": 48.13, "lng": 11.5833,
+      "look": "Dal ponte guarda i due rami dell'Isar che abbracciano l'isola: in estate le rive si riempiono di gente.",
+      "name": "Deutsches Museum e Museumsinsel", "priority": 4, "radiusM": 140,
+      "short": "Il più grande museo di scienza e tecnologia del mondo, su un'isola dell'Isar.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deutsches_Museum",
+      "story": "Sei sulla Museumsinsel, l'isola dell'Isar che ospita il Deutsches Museum: è il più grande museo di scienza e tecnologia del mondo, con circa 125.000 oggetti esposti in cinquanta settori e un milione e mezzo di visitatori all'anno. Fu fondato nel 1903 su iniziativa dell'ingegnere Oskar von Miller. Dentro ci sono aerei, navi, una miniera ricostruita e la storia di ogni tecnologia. Anche senza entrare, il giro intorno all'isola, tra i due rami del fiume, è una delle passeggiate più belle del centro.",
+      "themes": ["classici", "storia"]
+    }
+    ,
+    {
+      "city": "monaco", "cluster": "", "id": "gaertnerplatz", "lat": 48.131, "lng": 11.57561,
+      "look": "Gira intorno alla fontana centrale: la piazza è un cerchio perfetto di facciate ottocentesche.",
+      "name": "Gärtnerplatz", "priority": 3, "radiusM": 100,
+      "short": "La piazza rotonda del teatro e dei caffè dell'Isarvorstadt.",
+      "sourceUrl": "https://de.wikipedia.org/wiki/Staatstheater_am_G%C3%A4rtnerplatz",
+      "story": "Benvenuto in Gärtnerplatz, la piazza rotonda dell'Isarvorstadt, il quartiere appena fuori dalle mura meridionali. Al centro c'è il Gärtnerplatztheater, aperto nel 1865 come teatro popolare privato e oggi uno dei teatri di Stato bavaresi, secondo palcoscenico lirico della città dopo l'Opera di Stato. Intorno alla fontana e alle aiuole, la sera si ritrovano i giovani del quartiere con una birra in mano: è uno dei salotti all'aperto più vivi di Monaco, tra caffè, bar e locali.",
+      "themes": ["birra"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "glockenbach", "lat": 48.13111, "lng": 11.56944,
+      "look": "Cerca i tratti in cui i ruscelli cittadini scorrono ancora a cielo aperto tra le strade.",
+      "name": "Glockenbachviertel", "priority": 2, "radiusM": 130,
+      "short": "Il quartiere della scena creativa, tra canali e bar.",
+      "sourceUrl": "https://de.wikipedia.org/wiki/Glockenbachviertel",
+      "story": "Sei nel Glockenbachviertel, il quartiere che prende il nome dal Glockenbach, il ruscello che un tempo scorreva scoperto tra le case. Oggi è considerato il quartiere della scena creativa di Monaco: piccole boutique, caffè, bar e una vita notturna tranquilla ma vivace. È la Monaco dei residenti più che dei turisti, a pochi minuti dal centro ma con un ritmo tutto suo. Se cerchi un posto dove fermarti per un aperitivo o una cena senza la folla di Marienplatz, sei nel posto giusto.",
+      "themes": ["birra"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "volksbad", "lat": 48.1321, "lng": 11.58833,
+      "look": "Guarda la facciata dal ponte: sembra un palazzo nobiliare, non una piscina pubblica.",
+      "name": "Müllersches Volksbad", "priority": 3, "radiusM": 100,
+      "short": "La piscina liberty del 1901, un tempo la più moderna del mondo.",
+      "sourceUrl": "https://de.wikipedia.org/wiki/M%C3%BCllersches_Volksbad",
+      "story": "Questo palazzo sul fiume è il Müllersches Volksbad, la piscina popolare donata alla città dall'ingegnere Karl Müller, con la condizione che servisse al popolo senza mezzi. Progettata da Carl Hocheder in stile liberty, quando fu completata nel 1901 era la piscina più grande e moderna del mondo, con sauna e bagni di vapore. Nuotare qui, tra volte decorate e piastrelle d'epoca, è come fare un bagno in un museo. Anche da fuori, la facciata sull'Isar merita la deviazione.",
+      "themes": ["arte", "storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "praterinsel", "lat": 48.13639, "lng": 11.59056,
+      "look": "Dal ponte verso nord si vede il Maximilianeum che chiude la prospettiva sul fiume.",
+      "name": "Praterinsel", "priority": 3, "radiusM": 130,
+      "short": "L'isola verde dell'Isar, tra ponti e prati.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Prater_Island",
+      "story": "Sei sulla Praterinsel, una delle due isole dell'Isar in centro città: l'altra è la Museumsinsel, quella del Deutsches Museum. Qui il fiume si divide e la città rallenta: prati, alberi e sentieri lungo l'acqua, a pochi minuti dal traffico. L'isola è un punto di passaggio amato da chi corre, pedala o semplicemente attraversa Monaco a piedi lungo il fiume. Fermati sul ponte e guarda l'Isar: è un fiume alpino, freddo e verdissimo, che i monacensi vivono come una spiaggia cittadina.",
+      "themes": ["verde"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "maximilianeum", "lat": 48.136, "lng": 11.594,
+      "look": "Mettiti sul ponte e guarda la facciata intera: è pensata come fondale teatrale della strada.",
+      "name": "Maximilianeum", "priority": 3, "radiusM": 130,
+      "short": "Il palazzo sul fiume, sede del parlamento bavarese dal 1949.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maximilianeum",
+      "story": "Il palazzo monumentale che domina la riva alta dell'Isar è il Maximilianeum. Nacque come sede di una fondazione per studenti particolarmente dotati, voluta da re Massimiliano Secondo, e dal 1949 ospita anche il parlamento del Land Baviera. La facciata, lunga e solenne, chiude in modo scenografico la Maximilianstraße, una delle quattro grandi vie reali di Monaco. Di sera, illuminato, è uno dei profili più belli da guardare dai ponti sul fiume.",
+      "themes": ["storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "friedensengel", "lat": 48.14139, "lng": 11.59694,
+      "look": "Dalla terrazza guarda verso ovest: la Prinzregentenstraße punta dritta verso il centro storico.",
+      "name": "Friedensengel, l'Angelo della Pace", "priority": 3, "radiusM": 110,
+      "short": "La Nike dorata alta 38 metri sopra la Prinzregentenstraße.",
+      "sourceUrl": "https://de.wikipedia.org/wiki/Friedensdenkmal_(M%C3%BCnchen)",
+      "story": "Sopra di te, sulla terrazza che domina la Prinzregentenstraße, c'è il Friedensengel, l'Angelo della Pace. Il monumento, alto complessivamente 38 metri, fu eretto tra il 1896 e il 1899 per volere del principe reggente Luitpold, a venticinque anni dalla pace di Francoforte che chiuse la guerra franco-prussiana. Una colonna corinzia sostiene una Nike dorata, dentro un tempietto greco. La terrazza è uno dei punti panoramici più belli sulla città e sul fiume, soprattutto al tramonto.",
+      "themes": ["verde", "storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "eisbachwelle", "lat": 48.14349, "lng": 11.58776,
+      "look": "Mettiti sul ponte: è il punto migliore per vedere i surfisti entrare e uscire dall'onda.",
+      "name": "Eisbachwelle, i surfisti in città", "priority": 4, "radiusM": 90,
+      "short": "L'onda artificiale sull'Eisbach dove si surfa tutto l'anno.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eisbach",
+      "story": "Senti il rumore dell'acqua? Sei alla Eisbachwelle, l'onda artificiale sull'Eisbach, il canale che attraversa l'Englischer Garten. Qui, a pochi metri dalla Prinzregentenstraße e dalla Haus der Kunst, i surfisti cavalcano un'onda stazionaria in piena città, tutto l'anno, anche in pieno inverno con la muta. È uno degli spettacoli più surreali e amati di Monaco: dal ponte e dalle rive si guarda la fila di surfisti che si danno il cambio sull'onda, uno dopo l'altro.",
+      "themes": ["verde", "classici"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "haus-der-kunst", "lat": 48.14417, "lng": 11.58583,
+      "look": "Osserva la facciata a colonnato: è l'architettura monumentale degli anni Trenta, inconfondibile.",
+      "name": "Haus der Kunst", "priority": 3, "radiusM": 110,
+      "short": "Il museo d'arte contemporanea in un edificio del 1937.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Haus_der_Kunst",
+      "story": "Questo edificio monumentale al margine sud dell'Englischer Garten è la Haus der Kunst, museo di arte moderna e contemporanea. Fu costruito tra il 1933 e il 1937 per volere di Hitler, su progetto neoclassico monumentale di Paul Troost, come casa dell'arte tedesca del regime. Oggi ospita mostre contemporanee di livello internazionale: il contrasto tra l'architettura del potere e l'arte libera che contiene è parte della sua storia, e la città non lo nasconde. Davanti, la terrazza guarda verso l'Eisbach e i surfisti.",
+      "themes": ["arte", "storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "chinesischer-turm", "lat": 48.1525, "lng": 11.5921,
+      "look": "Se c'è una banda che suona dal balcone della pagoda, fermati: è una tradizione del biergarten.",
+      "name": "Englischer Garten e Chinesischer Turm", "priority": 4, "radiusM": 160,
+      "short": "La pagoda di legno del 1790 nel cuore del grande parco.",
+      "sourceUrl": "https://de.wikipedia.org/wiki/Chinesischer_Turm_(M%C3%BCnchen)",
+      "story": "Sei nel cuore dell'Englischer Garten, uno dei più grandi parchi cittadini del mondo: 3,75 chilometri quadrati creati a partire dal 1789, tra i primi parchi continentali aperti a tutti. La torre di legno in stile pagoda davanti a te è il Chinesischer Turm, alto 25 metri, costruito nel 1789-1790 e ricostruito nel 1952 dopo l'incendio della guerra. Ai suoi piedi c'è uno dei biergarten più amati della città: nelle belle giornate, migliaia di monacensi si ritrovano qui tra i tavoli sotto gli alberi.",
+      "themes": ["verde", "birra"]
+    }
+    ,
+    {
+      "city": "monaco", "cluster": "", "id": "koenigsplatz", "lat": 48.14556, "lng": 11.56528,
+      "look": "Mettiti al centro della piazza e gira su te stesso: tre templi greci in una sola inquadratura.",
+      "name": "Königsplatz e Glyptothek", "priority": 4, "radiusM": 130,
+      "short": "La piazza neoclassica di Ludovico Primo, tra templi-museo.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/K%C3%B6nigsplatz,_Munich",
+      "story": "Benvenuto in Königsplatz, la piazza del re: è il manifesto neoclassico di Ludovico Primo, costruita nell'Ottocento in stile europeo classico. Da una parte i Propilei, il portale monumentale; ai lati, uno di fronte all'altro, la Gliptoteca con le sculture greche e romane e la Staatliche Antikensammlungen. La Gliptoteca, progettata da Leo von Klenze e costruita tra il 1816 e il 1830, custodiva la collezione di scultura antica del re. Intorno si sviluppa il Kunstareal, il quartiere dei musei di Monaco. Nei giorni di sole, i gradini e i prati della piazza diventano una spiaggia urbana.",
+      "themes": ["arte", "storia", "classici"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "alte-pinakothek", "lat": 48.14833, "lng": 11.57,
+      "look": "Guarda la lunga facciata con le grandi finestre ad arco: era pensata per dare luce naturale ai quadri.",
+      "name": "Alte Pinakothek", "priority": 4, "radiusM": 110,
+      "short": "Una delle gallerie più antiche del mondo: i grandi maestri.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alte_Pinakothek",
+      "story": "Davanti a te c'è l'Alte Pinakothek, una delle gallerie d'arte più antiche del mondo, nel quartiere museale del Kunstareal. Custodisce una collezione importantissima di pittura antica, dal Quattordicesimo al Diciottesimo secolo: il nome Alte, vecchia, si riferisce proprio al periodo delle opere. Fa parte delle Collezioni Statali di Pittura della Baviera, insieme alla Pinacoteca Nuova e a quella Moderna. Se ami la pittura, dentro ci sono alcuni dei quadri più celebri d'Europa; se hai poco tempo, anche solo l'edificio e i giardini intorno valgono la passeggiata.",
+      "themes": ["arte"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "pinakothek-moderne", "lat": 48.14694, "lng": 11.57222,
+      "look": "Entra nella rotonda centrale e guarda in alto: la cupola di vetro illumina tutto l'edificio.",
+      "name": "Pinakothek der Moderne", "priority": 3, "radiusM": 110,
+      "short": "Il museo dell'arte moderna, aperto nel 2002.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pinakothek_der_Moderne",
+      "story": "Questa è la Pinakothek der Moderne, il museo dell'arte moderna di Monaco, aperto nel 2002 nel cuore del Kunstareal. Completa il trio delle pinacoteche: antica, nuova e moderna, tre secoli di pittura in pochi isolati. L'edificio, con la sua grande rotonda centrale, ospita anche design, architettura e grafica. I prati intorno, nelle belle giornate, sono pieni di studenti e di gente che si gode il sole: il quartiere dei musei è anche un quartiere da vivere.",
+      "themes": ["arte"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "ns-doku", "lat": 48.14528, "lng": 11.5675,
+      "look": "Nota il contrasto voluto: un edificio trasparente e luminoso dove c'era la sede del partito.",
+      "name": "NS-Dokumentationszentrum", "priority": 3, "radiusM": 90,
+      "short": "Il centro di documentazione sul nazionalsocialismo, dove c'era la Braunes Haus.",
+      "sourceUrl": "https://de.wikipedia.org/wiki/NS-Dokumentationszentrum_M%C3%BCnchen",
+      "story": "Questo cubo bianco è il Centro di documentazione sul nazionalsocialismo di Monaco, luogo di apprendimento e memoria sulla storia del regime nazista. Sorge esattamente dove si trovava la Braunes Haus, la sede centrale del partito nazista: Monaco fu la capitale del movimento, e la città ha scelto di raccontarlo senza sconti, proprio nel luogo simbolo. Il centro è gestito dalla città insieme al Land Baviera e al governo federale, e si occupa della storia e delle conseguenze del regime, oltre che di educazione storico-politica. Una tappa sobria e importante.",
+      "themes": ["storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "siegestor", "lat": 48.15222, "lng": 11.58194,
+      "look": "Passa sotto l'arco e leggi le iscrizioni sui due lati: raccontano il cambio di significato del monumento.",
+      "name": "Siegestor e Ludwigstraße", "priority": 3, "radiusM": 110,
+      "short": "L'arco di trionfo diventato monumento alla pace.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Siegestor",
+      "story": "Davanti a te c'è la Siegestor, l'arco a tre fornici sormontato dalla statua della Bavaria su una quadriga trainata da leoni. Alto 21 metri, in origine era dedicato alla gloria dell'esercito bavarese; dopo la ricostruzione seguita alla Seconda guerra mondiale, è diventato un monumento alla pace, come dice l'iscrizione sul lato nord. Qui finisce la Ludwigstraße, la grandiosa via reale di Ludovico Primo, e inizia la Leopoldstraße verso Schwabing: sei sul confine tra il quartiere dei musei e quello degli studenti e dei caffè.",
+      "themes": ["storia", "arte"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "augustiner-keller", "lat": 48.14353, "lng": 11.55147,
+      "look": "Cerca il banco dove spillano dalle botti di legno: è il rito dell'Augustiner.",
+      "name": "Augustiner-Keller", "priority": 3, "radiusM": 120,
+      "short": "Uno dei biergarten più amati, con la birra Augustiner dal 1328.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Augustiner-Keller",
+      "story": "Sei all'Augustiner-Keller, in Arnulfstraße: un ristorante tradizionale con biergarten, aperto nella prima metà dell'Ottocento e tra i più amati della città. Qui si beve la birra dell'Augustiner-Bräu, fondata nel 1328: è la più antica birreria indipendente di Monaco, e molti monacensi la considerano la migliore. Sotto i grandi ippocastani, con i tavoli lunghi e la birra spillata dalle botti di legno, questo è il biergarten come lo intendono i locali, lontano dalla folla del centro.",
+      "themes": ["birra"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "heilig-geist", "lat": 48.13611, "lng": 11.57722,
+      "look": "Guarda la torre con la cupola a cipolla: si affaccia direttamente sui banchi del mercato.",
+      "name": "Heilig-Geist-Kirche", "priority": 2, "radiusM": 70,
+      "short": "La chiesa gotica dell'antico ospizio dello Spirito Santo.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Heilig-Geist-Kirche,_Munich",
+      "story": "A due passi dal Viktualienmarkt c'è la Heilig-Geist-Kirche, la chiesa dello Spirito Santo: una chiesa gotica a sala che in origine apparteneva all'ospizio dello Spirito Santo, fondato nel Quattordicesimo secolo per accogliere poveri e malati. È una delle chiese più antiche del centro, anche se l'interno è stato rimaneggiato in epoca barocca e rococò. La sua posizione, tra il mercato e la vecchia porta della città, racconta la Monaco medievale delle corporazioni e della carità organizzata.",
+      "themes": ["arte", "storia"]
+    },
+    {
+      "city": "monaco", "cluster": "", "id": "altes-rathaus", "lat": 48.1368, "lng": 11.577,
+      "look": "Attraversa il passaggio voltato sotto la torre: era una delle antiche porte orientali della città.",
+      "name": "Altes Rathaus", "priority": 3, "radiusM": 80,
+      "short": "Il vecchio municipio gotico, all'estremo est di Marienplatz.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Old_Town_Hall_(Munich)",
+      "story": "All'estremità orientale di Marienplatz c'è l'Altes Rathaus, il vecchio municipio di Monaco. Prima che il comune si trasferisse nel nuovo palazzo neogotico nel 1874, per secoli il governo della città ha sede qui, in questo edificio gotico con la torre e il passaggio voltato che un tempo era una porta della città. Oggi ospita un museo dei giocattoli nella torre. Il confronto tra i due municipi, alle due estremità della stessa piazza, è la storia di Monaco in una sola inquadratura.",
+      "themes": ["storia"]
+    }
+  ]
+}

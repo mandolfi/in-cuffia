@@ -1,0 +1,19 @@
+{
+  "name": "In cuffia — Guida audio di Monaco e Berlino",
+  "short_name": "In cuffia",
+  "description": "Guida turistica audio in auricolare: giro guidato o passeggiata libera a Monaco e Berlino.",
+  "lang": "it",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0e3a3a",
+  "theme_color": "#0e3a3a",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

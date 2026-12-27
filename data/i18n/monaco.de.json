@@ -1,0 +1,182 @@
+{
+  "marienplatz": {
+    "short": "Der Hauptplatz seit 1158, mit dem neugotischen Rathaus und dem Glockenspiel.",
+    "story": "Sie stehen auf dem Marienplatz, dem Hauptplatz Münchens seit 1158: Alles dreht sich hier um diesen Platz. Der Palast, der die Nordseite beherrscht, ist das Neue Rathaus im neugotischen Stil: Die Stadtverwaltung zog 1874 hier ein und ließ das alte Rathaus am anderen Ende des Platzes zurück. Am Turm befindet sich das Glockenspiel mit seinen mechanischen Figuren, die sich zu festen Zeiten bewegen: Wenn Sie sehen, wie die Leute stehen bleiben und nach oben schauen, ist es so weit. In der Mitte des Platzes steht die Mariensäule mit der vergoldeten Marienstatue, von der der Platz seinen Namen hat.",
+    "look": "Schauen Sie sich die Rathausfassade an: Sie ist ein Geschichtsbuch aus Stein, voller Statuen bayerischer Herzöge und Könige."
+  },
+  "frauenkirche": {
+    "short": "Der Dom mit den beiden Zwiebeltürmen, Wahrzeichen der Stadt.",
+    "story": "Vor Ihnen steht die Frauenkirche, der Münchner Dom und Wahrzeichen der Stadt: Ihre beiden Türme mit den Zwiebelhauben erkennt man aus kilometerweiter Entfernung. Sie ist die größte Hallenkirche der Welt und Sitz des Erzbischofs von München und Freising. Eine Besonderheit, die die Münchner ernst nehmen: In der Stadt gilt eine Höhenbegrenzung für Gebäude, damit die Domtürme fast von überall sichtbar bleiben. Wenn Sie hineingehen, achten Sie darauf, wie schlicht und hell das Innere im Vergleich zur äußeren Masse wirkt: Es ist eine gotische Backsteinkathedrale, gebaut, um die ganze Stadt aufzunehmen.",
+    "look": "Gehen Sie ein paar Schritte zurück und schauen Sie zu den beiden Hauben: Sie sind die Silhouette auf jeder Münchner Postkarte."
+  },
+  "alter-peter": {
+    "short": "Die älteste Kirche der Stadt, mit ihrem 91 Meter hohen Turm.",
+    "story": "Das ist die Kirche St. Peter, die die Münchner einfach Alter Peter nennen. Ihr 91 Meter hoher Turm ist eines der Wahrzeichen der Stadt. Sie ist die älteste urkundlich belegte Pfarrkirche Münchens und der Überlieferung nach der Punkt, von dem die Stadt selbst ihren Ausgang nahm. Noch bevor es München gab, bestand hier bereits eine Siedlung rund um die Kirche. Wenn Sie genug Puste haben: Der Aufstieg auf den Turm ist die klassische Art, die Altstadt von oben zu sehen, mit den Hauben der Frauenkirche direkt gegenüber.",
+    "look": "Schauen Sie auf die Turmuhr: Sie hat nur einen Zeiger, wie es früher üblich war."
+  },
+  "viktualienmarkt": {
+    "short": "Der Lebensmittelmarkt seit 1807: 140 Stände und der Biergarten in der Mitte.",
+    "story": "Willkommen auf dem Viktualienmarkt, dem beliebtesten Lebensmittelmarkt Münchens. Er findet hier seit 1807 statt, jeden Tag außer sonntags und an Feiertagen, und begann als Bauernmarkt, bevor er zu einem Paradies für Feinschmecker wurde: rund 140 Stände und Geschäfte mit Blumen, exotischen Früchten, Wild, Geflügel, Gewürzen, Käse, Fisch und Säften. In der Mitte finden Sie auch einen Biergarten, in dem die Münchner zwischen den Einkäufen auf ein Bier einkehren. Der Maibaum erzählt mit seinen Figuren von den Handwerken und Traditionen der Stadt.",
+    "look": "Suchen Sie den Maibaum, den geschmückten Stamm in der Marktmitte: Jede Figur steht für ein traditionelles Handwerk."
+  },
+  "hofbraeuhaus": {
+    "short": "Das berühmteste Brauhaus der Welt, gegründet 1589.",
+    "story": "Da ist es: das Hofbräuhaus am Platzl, das berühmteste Brauhaus der Welt. Es wurde 1589 von Herzog Maximilian I. als Hofbrauerei errichtet, und erst 1828 öffnete König Ludwig I. es für die Öffentlichkeit. Das Gebäude wurde 1897 neu gebaut und nach den Zerstörungen des Zweiten Weltkriegs 1958 wiedereröffnet. Drinnen ist die große historische Halle, die Schwemme, das Herz des Hauses: lange Tische, Maßkrüge, Musik und ein Brummen, das nie aufhört. Auch wenn Sie kein Bier trinken, gehen Sie für fünf Minuten hinein: Es ist ein Stück bayerisches Theater.",
+    "look": "Schauen Sie drinnen zur bemalten Decke der Haupthalle und suchen Sie die Tische, die für Stammgäste reserviert sind."
+  },
+  "alter-hof": {
+    "short": "Die alte Kaiserresidenz Ludwigs des Bayern.",
+    "story": "Sie stehen im Alten Hof, der alten Burg: Er war die Kaiserresidenz Ludwigs IV., genannt der Bayer, Kaiser des Heiligen Römischen Reiches. Die Anlage hat fünf Flügel, jeder mit eigenem Namen: Burgstock, Zwingerstock, Lorenzistock, Pfisterstock und Brunnenstock. Wie große Teile der Altstadt wurde er im Zweiten Weltkrieg zerstört und später wiederaufgebaut. Heute ist er ein ruhiger Hof wenige Schritte vom Marienplatz, einer jener Orte, an denen man das mittelalterliche München noch ahnen kann, zwischen gewölbten Durchgängen und einem Uhrturm.",
+    "look": "Suchen Sie das Türmchen mit dem Affen: Die Sage vom kleinen Ludwig, der von einem Affen entführt wurde, ist hier in Stein gehauen."
+  },
+  "residenz": {
+    "short": "Deutschlands größtes Stadtschloss: 130 Räume der Wittelsbacher.",
+    "story": "Vor Ihnen steht die Residenz, das ehemalige Königsschloss der Wittelsbacher, der Dynastie, die Bayern über Jahrhunderte regierte. Es ist das größte Stadtschloss Deutschlands: zehn Höfe und 130 für Besucher geöffnete Räume mit Architektur, Dekoration und den königlichen Sammlungen. Die drei Hauptteile sind der Königsbau zum Max-Joseph-Platz hin, die Alte Residenz an der Residenzstraße und der Festsaalbau zum Hofgarten hin, in dem sich auch das Cuvilliés-Theater befindet. Wenn die Zeit knapp ist, durchqueren Sie wenigstens einen der Höfe: So begreifen Sie sofort die Dimension bayerischer Macht.",
+    "look": "Berühren Sie vor dem Eingang die Schnauzen der Bronzelöwen: Die Münchner sagen, das bringe Glück."
+  },
+  "odeonsplatz": {
+    "short": "Die Feldherrnhalle und der Platz Ludwigs I.",
+    "story": "Sie stehen am Odeonsplatz, dem großen Platz, der zu Beginn des 19. Jahrhunderts von Leo von Klenze am Südende der Ludwigstraße angelegt wurde. Die Loggia vor Ihnen ist die Feldherrnhalle, nach dem Vorbild der Loggia dei Lanzi in Florenz und 1841 von König Ludwig I. zu Ehren der bayerischen Armee in Auftrag gegeben. Doch dies ist auch ein Ort schwieriger Erinnerung: 1923 endete hier der Hitlerputsch mit einem Schusswechsel. Der Platz vereint die beiden Gesichter Münchens: die Kunsthauptstadt der Könige und das dunkelste 20. Jahrhundert.",
+    "look": "Schauen Sie sich die beiden Löwenstatuen neben der Loggia an: Der eine scheint zur Residenz, der andere zur Kirche zu blicken."
+  },
+  "theatinerkirche": {
+    "short": "Ockergelber italienischer Barock, ein Gelübde für den Thronfolger.",
+    "story": "Die ockergelbe Kirche, die den Odeonsplatz beherrscht, ist die Theatinerkirche, geweiht dem heiligen Kajetan und der heiligen Adelheid. Sie wurde zwischen 1663 und 1690 auf Wunsch des Kurfürsten Ferdinand Maria und seiner Frau Henriette Adelaide von Savoyen erbaut, als Dank für die Geburt des lang ersehnten bayerischen Thronfolgers, des späteren Max Emanuel. Es ist reiner italienischer Barock, inspiriert von Sant'Andrea della Valle in Rom und entworfen vom Bologneser Architekten Agostino Barelli. Eine savoyische Prinzessin brachte Italien nach München: Man sieht es.",
+    "look": "Vergleichen Sie das Gelb der Fassade mit dem Grau der Feldherrnhalle daneben: Es ist der meistfotografierte Kontrast Münchens."
+  },
+  "hofgarten": {
+    "short": "Der Hofgarten zwischen Residenz und Englischem Garten.",
+    "story": "Sie stehen im Hofgarten, eingekeilt zwischen der Residenz und dem Englischen Garten. Er ist das grüne Wohnzimmer der Innenstadt: geometrische Rasenflächen, Alleen und in der Mitte der achteckige Dianatempel. Die Münchner nutzen ihn für die Mittagspause, zum Boulespielen auf den Wegen und zum Sonnenbaden, sobald die Sonne herauskommt. Von hier gelangt man in wenigen Minuten vom Königsschloss in den großen Stadtpark: Er ist das perfekte Scharnier zwischen dem München der Könige und dem München des Lebens im Freien.",
+    "look": "Gehen Sie zum Dianatempel in der Mitte: Von dort öffnen sich die Alleen strahlenförmig in alle Richtungen."
+  },
+  "viscardigasse": {
+    "short": "Die Gasse, mit der man den Hitlergruß umging: Ein Goldstreifen erinnert daran.",
+    "story": "Diese schmale Gasse, etwas mehr als fünfzig Meter lang und mit Kopfstein gepflastert, heißt offiziell Viscardigasse, nach dem Architekten Giovanni Antonio Viscardi. Doch die Münchner nennen sie Drückebergergasse. In den 1930er Jahren stand an der Feldherrnhalle gleich nebenan ein bewachtes NS-Mahnmal, vor dem Passanten den Hitlergruß zeigen mussten. Wer das nicht wollte, bog in diese Gasse ein und umging es. Ein schmaler Streifen goldener Pflastersteine erinnert heute an diese kleine alltägliche Geste des Widerstands.",
+    "look": "Schauen Sie zu Boden: Folgen Sie der goldenen Linie zwischen den Pflastersteinen, dem Weg derer, die den Gruß vermieden."
+  },
+  "max-joseph-platz": {
+    "short": "Die Bayerische Staatsoper, das größte Opernhaus Deutschlands.",
+    "story": "Sie stehen am Max-Joseph-Platz, dem Platz der Residenz und des Nationaltheaters. Das Theater ist die Heimat der Bayerischen Staatsoper, des Staatsorchesters und des Staatsballetts: Mit seinen 2.101 Plätzen ist es das größte Opernhaus Deutschlands. Die Fassade mit dem klassizistischen Säulengang blickt auf die sitzende Statue König Max Josephs in der Platzmitte. Am Abend, wenn das Publikum in Abendgarderobe herauskommt, ist dies einer der elegantesten Winkel der Stadt.",
+    "look": "Schauen Sie sich die Statue des Königs in der Mitte an: Er sitzt auf dem Thron, der Residenz zugewandt."
+  },
+  "asamkirche": {
+    "short": "Die barocke Kleinkirche der Brüder Asam: ein Juwel im Miniaturformat.",
+    "story": "Bleiben Sie stehen: Zwischen den Häusern der Sendlinger Straße steht eine Fassade, die wie ein Altar im Freien wirkt. Es ist die Asamkirche, die Kirche St. Johann Nepomuk, erbaut zwischen 1733 und 1746 von den Brüdern Asam — Egid Quirin der Bildhauer, Cosmas Damian der Maler — als ihre private Kirche. Sie gilt als eines der bedeutendsten Werke des süddeutschen Spätbarock. Drinnen drängt sich auf wenigen Metern eine unglaubliche Menge an Stuck, Vergoldung und Fresken: Die beiden Brüder wollten zeigen, was sie konnten, und es ist ihnen gelungen.",
+    "look": "Gehen Sie hinein und schauen Sie nach oben: Das Deckenfresko und das indirekte Licht lassen den Raum viel größer wirken."
+  },
+  "st-michael": {
+    "short": "Die größte Renaissancekirche nördlich der Alpen.",
+    "story": "Das ist die Kirche St. Michael, die Jesuitenkirche Münchens. Sie ist die größte Renaissancekirche nördlich der Alpen, und ihr Stil beeinflusste den frühen Barock Süddeutschlands tiefgreifend. Die Fassade zwischen den Schaufenstern der Fußgängerzone ist fast ein Manifest der Gegenreformation: Statuen der Wittelsbacher Herzöge und der Erzengel Michael, der das Böse besiegt. Drinnen überrascht das riesige, helle Tonnengewölbe immer wieder Besucher, die eine dunkle gotische Kirche erwarten.",
+    "look": "Suchen Sie an der Fassade den bronzenen Erzengel Michael über dem Hauptportal."
+  },
+  "karlstor": {
+    "short": "Das mittelalterliche Westtor und der Platz, den alle Stachus nennen.",
+    "story": "Vor Ihnen steht das Karlstor, das mittelalterliche Westtor der Stadt: Es war Befestigung und Kontrollpunkt am Ende der Neuhauser Straße, entlang der alten Salzstraße, die die Altstadt von Ost nach West durchquerte. Der Platz jenseits des Tores heißt offiziell seit 1797 Karlsplatz, aber kein Münchner nennt ihn so: Für alle ist er der Stachus, nach einem alten Wirtshaus, Beim Stachus. Sogar die U-Bahn-Ansagen verwenden den volkstümlichen Namen. Durch das Tor betreten Sie die Fußgängerzone der Innenstadt.",
+    "look": "Gehen Sie unter dem Bogen hindurch und achten Sie auf den Stimmungswechsel: Hier beginnt das Münchner Fußgänger- und Einkaufsviertel."
+  },
+  "sendlinger-tor": {
+    "short": "Das gotische Südtor, in Richtung Italien.",
+    "story": "Sie stehen am Sendlinger Tor, dem Tor am Südende der Altstadt. Es ist eines der drei erhaltenen gotischen Tore der mittelalterlichen Stadtmauer, zusammen mit dem Karlstor und dem Isartor. Von hier führte die Straße hinab nach Sendling und weiter nach Süden, in Richtung Italien: Jahrhundertelang war es das Tor der Kaufleute und Reisenden, die von jenseits der Alpen kamen. Heute kreisen Verkehr und U-Bahn darum, aber die beiden seitlichen Türme erzählen noch vom befestigten München.",
+    "look": "Schauen Sie sich die beiden runden Türme an den Seiten an: Sie sind das älteste und bekannteste Element des Tores."
+  },
+  "isartor": {
+    "short": "Das Osttor in Richtung Isar.",
+    "story": "Das ist das Isartor, das östlichste der drei erhaltenen gotischen Tore der mittelalterlichen Stadtmauer Münchens. Es hat seinen Namen von der Isar, die gleich dahinter fließt, und diente als Befestigung zum Schutz der Stadt. Von hier zog man hinaus zur Flussbrücke und zu den Straßen nach Osten. Heute beherbergt das Tor ein kleines Museum und markiert die Grenze zwischen Altstadt und den Vierteln jenseits des Flusses: Gehen Sie hindurch, und Sie sind auf dem Weg zum Deutschen Museum und den Isarinseln.",
+    "look": "Suchen Sie an der Fassade das Fresko, das den triumphalen Einzug Kaiser Ludwigs des Bayern zeigt."
+  },
+  "biermuseum": {
+    "short": "Biergeschichte in einem Haus von 1327, nahe dem Isartor.",
+    "story": "In dieser kleinen Straße nahe dem Isartor befindet sich das Bier- und Oktoberfestmuseum, eröffnet 2005. Das Gebäude selbst ist schon ein Ausstellungsstück: ein Bürgerhaus von 1327, eines der ältesten erhaltenen der Altstadt, mit einer fast fünfhundert Jahre alten Treppe, 43 Stufen und vier Stockwerken. Drinnen wird die Geschichte des Münchner Biers und des berühmtesten Festes der Welt erzählt, des Oktoberfestes. Es ist der richtige Ort, um zu verstehen, warum Bier in München kein Getränk ist: Es ist eine Institution, samt Reinheitsgebot und Ritualen.",
+    "look": "Schauen Sie sich die schmale, hohe Fassade an: Es ist ein mittelalterliches Haus, das zwischen modernen Gebäuden überlebt hat."
+  },
+  "deutsches-museum": {
+    "short": "Das größte Museum für Wissenschaft und Technik der Welt, auf einer Isarinsel.",
+    "story": "Sie stehen auf der Museumsinsel, der Isarinsel mit dem Deutschen Museum: Es ist das größte Museum für Wissenschaft und Technik der Welt, mit rund 125.000 Exponaten in fünfzig Bereichen und eineinhalb Millionen Besuchern im Jahr. Es wurde 1903 auf Initiative des Ingenieurs Oskar von Miller gegründet. Drinnen gibt es Flugzeuge, Schiffe, ein nachgebautes Bergwerk und die Geschichte jeder Technik. Auch ohne hineinzugehen ist der Rundweg um die Insel, zwischen den beiden Flussarmen, einer der schönsten Spaziergänge der Innenstadt.",
+    "look": "Schauen Sie von der Brücke auf die beiden Isararme, die die Insel umarmen: Im Sommer füllen sich die Ufer mit Menschen."
+  },
+  "gaertnerplatz": {
+    "short": "Der runde Platz des Theaters und der Cafés in der Isarvorstadt.",
+    "story": "Willkommen am Gärtnerplatz, dem runden Platz der Isarvorstadt, des Viertels gleich außerhalb der südlichen Mauern. In der Mitte steht das Gärtnerplatztheater, eröffnet 1865 als privates Volkstheater und heute eines der bayerischen Staatstheater, die zweite Opernbühne der Stadt nach der Staatsoper. Rund um Brunnen und Blumenbeete treffen sich abends die jungen Leute des Viertels mit einem Bier in der Hand: Es ist eines der lebendigsten Wohnzimmer unter freiem Himmel in München, zwischen Cafés, Bars und Lokalen.",
+    "look": "Gehen Sie um den Brunnen in der Mitte: Der Platz ist ein perfekter Kreis aus Fassaden des 19. Jahrhunderts."
+  },
+  "glockenbach": {
+    "short": "Das Viertel der kreativen Szene, zwischen Kanälen und Bars.",
+    "story": "Sie stehen im Glockenbachviertel, dem Viertel, das seinen Namen vom Glockenbach hat, dem Bach, der einst offen zwischen den Häusern floss. Heute gilt es als Viertel der Münchner Kreativszene: kleine Boutiquen, Cafés, Bars und ein ruhiges, aber lebendiges Nachtleben. Es ist das München der Bewohner mehr als der Touristen, wenige Minuten vom Zentrum, aber mit eigenem Rhythmus. Wenn Sie einen Ort für einen Aperitif oder ein Abendessen ohne die Menschenmengen des Marienplatzes suchen, sind Sie hier richtig.",
+    "look": "Suchen Sie die Abschnitte, an denen die Stadtbäche noch offen zwischen den Straßen fließen."
+  },
+  "volksbad": {
+    "short": "Das Jugendstilbad von 1901, einst das modernste der Welt.",
+    "story": "Dieser Palast am Fluss ist das Müllersche Volksbad, das Volksbad, das der Ingenieur Karl Müller der Stadt schenkte, unter der Bedingung, dass es den Mittellosen diene. Entworfen von Carl Hocheder im Jugendstil, war es bei seiner Fertigstellung 1901 das größte und modernste Hallenbad der Welt, mit Sauna und Dampfbädern. Hier zu schwimmen, zwischen verzierten Gewölben und Fliesen aus der Epoche, ist wie ein Bad in einem Museum. Auch von außen lohnt sich der Umweg für die Fassade an der Isar.",
+    "look": "Schauen Sie sich die Fassade von der Brücke an: Sie wirkt wie ein Adelspalast, nicht wie ein öffentliches Schwimmbad."
+  },
+  "praterinsel": {
+    "short": "Die grüne Isarinsel, zwischen Brücken und Wiesen.",
+    "story": "Sie stehen auf der Praterinsel, einer der beiden Isarinseln in der Innenstadt: Die andere ist die Museumsinsel mit dem Deutschen Museum. Hier teilt sich der Fluss und die Stadt wird langsamer: Wiesen, Bäume und Wege am Wasser, wenige Minuten vom Verkehr entfernt. Die Insel ist ein beliebter Übergang für alle, die laufen, radeln oder einfach entlang des Flusses durch München gehen. Bleiben Sie auf der Brücke stehen und schauen Sie auf die Isar: Es ist ein Alpenfluss, kalt und tiefgrün, den die Münchner wie einen Stadtstrand leben.",
+    "look": "Von der Brücke nach Norden sieht man das Maximilianeum, das die Perspektive über dem Fluss schließt."
+  },
+  "maximilianeum": {
+    "short": "Der Palast am Fluss, seit 1949 Sitz des Bayerischen Landtags.",
+    "story": "Der monumentale Palast, der das hohe Isarufer beherrscht, ist das Maximilianeum. Es entstand als Sitz einer Stiftung für besonders begabte Studenten, gewünscht von König Maximilian II., und beherbergt seit 1949 auch den Bayerischen Landtag. Die lange, feierliche Fassade schließt in szenischer Weise die Maximilianstraße, eine der vier großen königlichen Straßen Münchens. Am Abend, beleuchtet, ist es eine der schönsten Silhouetten, die man von den Flussbrücken aus betrachten kann.",
+    "look": "Stellen Sie sich auf die Brücke und betrachten Sie die ganze Fassade: Sie ist als theatralische Kulisse der Straße gedacht."
+  },
+  "friedensengel": {
+    "short": "Die goldene Nike, 38 Meter hoch, über der Prinzregentenstraße.",
+    "story": "Über Ihnen, auf der Terrasse über der Prinzregentenstraße, steht der Friedensengel. Das insgesamt 38 Meter hohe Denkmal wurde zwischen 1896 und 1899 auf Wunsch des Prinzregenten Luitpold errichtet, fünfundzwanzig Jahre nach dem Frieden von Frankfurt, der den Deutsch-Französischen Krieg beendete. Eine korinthische Säule trägt eine goldene Nike in einem griechischen Tempelchen. Die Terrasse ist einer der schönsten Aussichtspunkte über Stadt und Fluss, besonders bei Sonnenuntergang.",
+    "look": "Schauen Sie von der Terrasse nach Westen: Die Prinzregentenstraße zeigt geradeaus in die Altstadt."
+  },
+  "eisbachwelle": {
+    "short": "Die künstliche Welle am Eisbach, auf der man das ganze Jahr surft.",
+    "story": "Hören Sie das Rauschen des Wassers? Sie stehen an der Eisbachwelle, der künstlichen Welle am Eisbach, dem Kanal, der den Englischen Garten durchfließt. Hier, wenige Meter von Prinzregentenstraße und Haus der Kunst, reiten Surfer eine stehende Welle mitten in der Stadt, das ganze Jahr, selbst im tiefsten Winter im Neoprenanzug. Es ist eines der surrealsten und beliebtesten Schauspiele Münchens: Von der Brücke und den Ufern aus beobachtet man die Reihe der Surfer, die sich auf der Welle abwechseln, einer nach dem anderen.",
+    "look": "Stellen Sie sich auf die Brücke: Von dort sieht man am besten, wie die Surfer in die Welle ein- und aussteigen."
+  },
+  "haus-der-kunst": {
+    "short": "Das Museum für zeitgenössische Kunst in einem Gebäude von 1937.",
+    "story": "Dieses monumentale Gebäude am Südrand des Englischen Gartens ist das Haus der Kunst, Museum für moderne und zeitgenössische Kunst. Es wurde zwischen 1933 und 1937 auf Hitlers Wunsch nach einem monumentalen klassizistischen Entwurf von Paul Troost erbaut, als Haus der deutschen Kunst des Regimes. Heute zeigt es zeitgenössische Ausstellungen von internationalem Rang: Der Kontrast zwischen der Architektur der Macht und der freien Kunst darin ist Teil seiner Geschichte, und die Stadt verbirgt ihn nicht. Davor blickt die Terrasse zum Eisbach und den Surfern.",
+    "look": "Beobachten Sie die Säulenfassade: Es ist die unverwechselbare monumentale Architektur der 1930er Jahre."
+  },
+  "chinesischer-turm": {
+    "short": "Die Holzpagode von 1790 im Herzen des großen Parks.",
+    "story": "Sie stehen im Herzen des Englischen Gartens, eines der größten Stadtparks der Welt: 3,75 Quadratkilometer, angelegt ab 1789, unter den ersten kontinentalen Parks, die für alle offen waren. Der hölzerne Turm im Pagodenstil vor Ihnen ist der Chinesische Turm, 25 Meter hoch, erbaut 1789-1790 und 1952 nach dem Brand im Krieg wiederaufgebaut. Zu seinen Füßen liegt einer der beliebtesten Biergärten der Stadt: An schönen Tagen versammeln sich hier Tausende Münchner an den Tischen unter den Bäumen.",
+    "look": "Wenn eine Kapelle vom Pagodenbalkon spielt, bleiben Sie stehen: Es ist eine Biergartentradition."
+  },
+  "koenigsplatz": {
+    "short": "Der klassizistische Platz Ludwigs I., zwischen Tempel-Museen.",
+    "story": "Willkommen am Königsplatz: Er ist das klassizistische Manifest Ludwigs I., erbaut im 19. Jahrhundert im europäischen Klassizismus. Auf der einen Seite stehen die Propyläen, das monumentale Tor; an den Seiten, einander gegenüber, die Glyptothek mit den griechischen und römischen Skulpturen und die Staatlichen Antikensammlungen. Die Glyptothek, entworfen von Leo von Klenze und erbaut zwischen 1816 und 1830, beherbergte die Sammlung antiker Skulptur des Königs. Ringsum erstreckt sich das Kunstareal, das Museumsviertel Münchens. An sonnigen Tagen werden Stufen und Rasen des Platzes zu einem Stadtstrand.",
+    "look": "Stellen Sie sich in die Mitte des Platzes und drehen Sie sich um: drei griechische Tempel in einem einzigen Bild."
+  },
+  "alte-pinakothek": {
+    "short": "Eine der ältesten Galerien der Welt: die großen Meister.",
+    "story": "Vor Ihnen steht die Alte Pinakothek, eine der ältesten Kunstgalerien der Welt, im Museumsviertel Kunstareal. Sie bewahrt eine bedeutende Sammlung alter Malerei, vom 14. bis zum 18. Jahrhundert: Der Name Alte bezieht sich genau auf die Epoche der Werke. Sie gehört zu den Bayerischen Staatsgemäldesammlungen, zusammen mit der Neuen Pinakothek und der Pinakothek der Moderne. Wenn Sie Malerei lieben, finden Sie drinnen einige der berühmtesten Bilder Europas; wenn die Zeit knapp ist, lohnen sich schon das Gebäude und die Gärten ringsum für den Spaziergang.",
+    "look": "Schauen Sie sich die lange Fassade mit den großen Bogenfenstern an: Sie sollte den Bildern natürliches Licht geben."
+  },
+  "pinakothek-moderne": {
+    "short": "Das Museum der modernen Kunst, eröffnet 2002.",
+    "story": "Das ist die Pinakothek der Moderne, Münchens Museum für moderne Kunst, eröffnet 2002 im Herzen des Kunstareals. Sie vervollständigt das Trio der Pinakotheken: alt, neu und modern, drei Jahrhunderte Malerei in wenigen Häuserblocks. Das Gebäude mit seiner großen zentralen Rotunde beherbergt auch Design, Architektur und Grafik. Die Rasenflächen ringsum sind an schönen Tagen voller Studenten und Menschen, die die Sonne genießen: Das Museumsviertel ist auch ein Viertel zum Leben.",
+    "look": "Gehen Sie in die zentrale Rotunde und schauen Sie nach oben: Die Glaskuppel erhellt das ganze Gebäude."
+  },
+  "ns-doku": {
+    "short": "Das Dokumentationszentrum zum Nationalsozialismus, wo das Braune Haus stand.",
+    "story": "Dieser weiße Kubus ist das NS-Dokumentationszentrum München, ein Ort des Lernens und Erinnerns an die Geschichte des NS-Regimes. Er steht genau dort, wo sich das Braune Haus befand, die Parteizentrale der NSDAP: München war die Hauptstadt der Bewegung, und die Stadt hat sich entschieden, das ohne Abstriche zu erzählen, genau am symbolischen Ort. Das Zentrum wird von der Stadt zusammen mit dem Freistaat Bayern und der Bundesregierung getragen und beschäftigt sich mit Geschichte und Folgen des Regimes sowie mit historisch-politischer Bildung. Eine nüchterne und wichtige Station.",
+    "look": "Achten Sie auf den gewollten Kontrast: ein transparentes, helles Gebäude dort, wo die Parteizentrale stand."
+  },
+  "siegestor": {
+    "short": "Der Triumphbogen, der zum Friedensdenkmal wurde.",
+    "story": "Vor Ihnen steht das Siegestor, der dreibogige Torbogen, gekrönt von der Statue der Bavaria auf einer von Löwen gezogenen Quadriga. 21 Meter hoch, war es ursprünglich dem Ruhm der bayerischen Armee gewidmet; nach dem Wiederaufbau nach dem Zweiten Weltkrieg wurde es zu einem Friedensdenkmal, wie die Inschrift auf der Nordseite sagt. Hier endet die Ludwigstraße, die große königliche Straße Ludwigs I., und beginnt die Leopoldstraße Richtung Schwabing: Sie stehen an der Grenze zwischen Museumsviertel und dem Viertel der Studenten und Cafés.",
+    "look": "Gehen Sie unter dem Bogen hindurch und lesen Sie die Inschriften auf beiden Seiten: Sie erzählen vom Bedeutungswandel des Denkmals."
+  },
+  "augustiner-keller": {
+    "short": "Einer der beliebtesten Biergärten, mit Augustiner-Bier seit 1328.",
+    "story": "Sie stehen im Augustiner-Keller in der Arnulfstraße: ein traditionelles Restaurant mit Biergarten, eröffnet in der ersten Hälfte des 19. Jahrhunderts und einer der beliebtesten der Stadt. Hier trinkt man das Bier der Augustiner-Bräu, gegründet 1328: Es ist die älteste unabhängige Brauerei Münchens, und viele Münchner halten es für das beste. Unter den großen Kastanien, mit langen Tischen und Bier aus Holzfässern, ist dies der Biergarten, wie ihn die Einheimischen verstehen, fern der Menschenmengen der Innenstadt.",
+    "look": "Suchen Sie die Theke, an der aus Holzfässern gezapft wird: Es ist das Ritual des Augustiner."
+  },
+  "heilig-geist": {
+    "short": "Die gotische Kirche des alten Heilig-Geist-Spitals.",
+    "story": "Wenige Schritte vom Viktualienmarkt steht die Heilig-Geist-Kirche: eine gotische Hallenkirche, die ursprünglich zum Heilig-Geist-Spital gehörte, gegründet im 14. Jahrhundert zur Aufnahme von Armen und Kranken. Sie ist eine der ältesten Kirchen der Innenstadt, auch wenn das Innere in Barock und Rokoko umgestaltet wurde. Ihre Lage zwischen Markt und altem Stadttor erzählt vom mittelalterlichen München der Zünfte und der organisierten Nächstenliebe.",
+    "look": "Schauen Sie sich den Turm mit der Zwiebelhaube an: Er blickt direkt auf die Marktstände."
+  },
+  "altes-rathaus": {
+    "short": "Das alte gotische Rathaus, am Ostende des Marienplatzes.",
+    "story": "Am Ostende des Marienplatzes steht das Alte Rathaus Münchens. Bevor die Stadtverwaltung 1874 in den neuen neugotischen Palast zog, hatte die Stadtregierung jahrhundertelang hier ihren Sitz, in diesem gotischen Gebäude mit Turm und gewölbtem Durchgang, der einst ein Stadttor war. Heute beherbergt es ein Spielzeugmuseum im Turm. Der Gegensatz zwischen den beiden Rathäusern an den beiden Enden desselben Platzes ist die Geschichte Münchens in einem einzigen Bild.",
+    "look": "Gehen Sie durch den gewölbten Durchgang unter dem Turm: Er war eines der alten Osttore der Stadt."
+  }
+}
