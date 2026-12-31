@@ -14,6 +14,7 @@ import { browserSpeaker } from "@/lib/speech";
 import type { Speaker } from "@/lib/speaker";
 import DebugView from "./DebugView";
 import KidsCard, { AudienceToggle } from "./KidsCard";
+import { spokenText } from "@/lib/voice-lines";
 import { AmbientMusic, DEFAULT_MUSIC, loadMusicPrefs, saveMusicPrefs, type MusicPrefs } from "@/lib/ambient";
 import {
   DEFAULT_PREFS, PROVIDERS, curatedNarration, generateNarration, loadKey, loadPrefs,
@@ -260,8 +261,7 @@ export default function GuideApp() {
         return next;
       });
       const kid = audience === "bambini" ? kidsFor(city, sight.id, lang) : undefined;
-      const quiz = kid ? ` ${t(lang, "kids.quiz")}: ${kid.quiz.q} ${kid.quiz.options.join(". ")}.` : "";
-      speaker.say(`${narration.text} ${narration.look}${quiz}`, { lang: narration.lang, rate: voiceRate });
+      speaker.say(spokenText(narration, kid), { lang: narration.lang, rate: voiceRate });
     },
     [cityName, city, prefs, voiceRate, lang, getSpeaker],
   );

@@ -1,12 +1,16 @@
 import { Speaker } from "./speaker";
+import { RecordedSynth, browserPlayer } from "./voice";
 import type { Lang } from "./types";
 
 const LOCALE: Record<Lang, string> = { it: "it-IT", en: "en-GB", de: "de-DE" };
 
-/** Voce del telefono (speechSynthesis) con coda; vedi speaker.ts. */
+/** Voce registrata con ripiego sulla voce del telefono, con coda; vedi voice.ts e speaker.ts. */
 export function browserSpeaker(): Speaker {
-  const synth = typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis : null;
+  const inBrowser = typeof window !== "undefined";
+  const device = inBrowser && "speechSynthesis" in window ? window.speechSynthesis : null;
+  const synth = inBrowser ? new RecordedSynth(device, browserPlayer()) : null;
   return new Speaker(synth, (text, opts) => {
+    if (!device) return { text, lang: LOCALE[opts.lang], rate: opts.rate } as SpeechSynthesisUtterance;
     const u = new SpeechSynthesisUtterance(text);
     u.lang = LOCALE[opts.lang];
     u.rate = opts.rate;
@@ -26,18 +30,19 @@ function pickVoice(lang: Lang): SpeechSynthesisVoice | null {
 }
 
 export function splitSentences(text: string): string[] {
-  const parts = text.match(/[^.!?]+[.!?]+["»)]?\s*/g);
-  if (!parts) return [text];
+  // si taglia solo dove dopo la punteggiatura c'è uno spazio: "3.5" resta intero
+  const parts = text.trim().split(/(?<=[.!?]["»”“)]?)\s+/);
   const out: string[] = [];
   let buf = "";
   for (const p of parts) {
-    if ((buf + p).length > 220 && buf) {
-      out.push(buf.trim());
+    const joined = buf ? `${buf} ${p}` : p;
+    if (joined.length > 220 && buf) {
+      out.push(buf);
       buf = p;
     } else {
-      buf += p;
+      buf = joined;
     }
   }
-  if (buf.trim()) out.push(buf.trim());
-  return out.length ? out : [text];
+  out.push(buf);
+  return out;
 }

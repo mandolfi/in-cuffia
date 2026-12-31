@@ -66,3 +66,9 @@ stay in their browsers.
 
 Deploy checklist for the morning session: `docs/DEPLOY_TOMORROW.md`.
 Product spec: `docs/PRD.md`.
+
+## Voce
+
+I racconti curati sono registrati in `public/voce/` con Supertonic 3, voce 0 (la stessa di Asteria; codice MIT, modello OpenRAIL-M). Quando un testo non è registrato (racconti AI, indicazioni di svolta) si usa la voce del telefono.
+
+Dopo aver cambiato un testo: `python3 scripts/voce.py CARTELLA_DEL_MODELLO` (istruzioni in testa al file). Un test fallisce se manca una frase. In `?debug=1` si confrontano le 10 voci.
