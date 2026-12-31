@@ -1,0 +1,194 @@
+[
+ {
+  "id": "drago",
+  "sight": "marienplatz",
+  "it": {
+   "title": "Il drago del municipio",
+   "text": "Vai in Marienplatz e fotografa il drago appeso al municipio nuovo. Indizio: guarda l'angolo con la Weinstraße, è un po' nascosto da una rete."
+  },
+  "en": {
+   "title": "The town hall dragon",
+   "text": "Go to Marienplatz and photograph the dragon hanging on the New Town Hall. Hint: look at the corner with Weinstraße, a net hides it a little."
+  },
+  "de": {
+   "title": "Der Rathausdrache",
+   "text": "Geh zum Marienplatz und fotografiere den Drachen am Neuen Rathaus. Tipp: Schau an die Ecke zur Weinstraße, ein Netz versteckt ihn ein bisschen."
+  }
+ },
+ {
+  "id": "oro",
+  "sight": "marienplatz",
+  "it": {
+   "title": "La statua che brilla",
+   "text": "In mezzo a Marienplatz c'è una colonna. Fotografa la statua dorata che sta in cima."
+  },
+  "en": {
+   "title": "The shining statue",
+   "text": "There is a column in the middle of Marienplatz. Photograph the golden statue on top of it."
+  },
+  "de": {
+   "title": "Die glänzende Figur",
+   "text": "Mitten auf dem Marienplatz steht eine Säule. Fotografiere die goldene Figur ganz oben."
+  }
+ },
+ {
+  "id": "cipolle",
+  "sight": "frauenkirche",
+  "it": {
+   "title": "Le torri a cipolla",
+   "text": "Trova il duomo e fotografa tutte e due le torri con il cappello a cipolla nella stessa foto."
+  },
+  "en": {
+   "title": "The onion towers",
+   "text": "Find the cathedral and get both onion-shaped tower tops into one photo."
+  },
+  "de": {
+   "title": "Die Zwiebeltürme",
+   "text": "Finde den Dom und bring beide Zwiebelhauben auf ein einziges Foto."
+  }
+ },
+ {
+  "id": "scimmia",
+  "sight": "alter-hof",
+  "it": {
+   "title": "La scimmia rapitrice",
+   "text": "Nel vecchio cortile del castello c'è la torretta della scimmia. Trovala e fotografala."
+  },
+  "en": {
+   "title": "The kidnapping monkey",
+   "text": "In the old castle courtyard there is the monkey's turret. Find it and photograph it."
+  },
+  "de": {
+   "title": "Der Affe, der ein Kind entführte",
+   "text": "Im alten Hof steht der Affenturm. Finde ihn und fotografiere ihn."
+  }
+ },
+ {
+  "id": "leoni",
+  "sight": "residenz",
+  "it": {
+   "title": "Il muso fortunato",
+   "text": "Davanti alla Residenz ci sono dei leoni di bronzo. Fatti fotografare mentre tocchi il muso di uno."
+  },
+  "en": {
+   "title": "The lucky nose",
+   "text": "There are bronze lions in front of the Residenz. Get a photo of you touching one on the nose."
+  },
+  "de": {
+   "title": "Die Glücksschnauze",
+   "text": "Vor der Residenz stehen Löwen aus Bronze. Lass dich fotografieren, während du einem an die Schnauze fasst."
+  }
+ },
+ {
+  "id": "linea",
+  "sight": "viscardigasse",
+  "it": {
+   "title": "La linea segreta",
+   "text": "In un vicolo dietro Odeonsplatz c'è una linea dorata tra i sassi. Trovala e fotografala."
+  },
+  "en": {
+   "title": "The secret line",
+   "text": "In a lane behind Odeonsplatz a golden line runs between the cobbles. Find it and photograph it."
+  },
+  "de": {
+   "title": "Die geheime Linie",
+   "text": "In einer Gasse hinter dem Odeonsplatz läuft eine goldene Spur durch das Pflaster. Finde und fotografiere sie."
+  }
+ },
+ {
+  "id": "palo",
+  "sight": "viktualienmarkt",
+  "it": {
+   "title": "Il palo dei mestieri",
+   "text": "Al mercato cerca il palo altissimo pieno di figure. Fotografa la figura che ti piace di più."
+  },
+  "en": {
+   "title": "The pole of trades",
+   "text": "At the market, look for the very tall pole full of figures. Photograph the one you like best."
+  },
+  "de": {
+   "title": "Der Maibaum",
+   "text": "Such auf dem Markt den hohen Baum voller Figuren. Fotografiere die, die dir am besten gefällt."
+  }
+ },
+ {
+  "id": "michele",
+  "sight": "st-michael",
+  "it": {
+   "title": "Il guerriero con le ali",
+   "text": "Sulla facciata della chiesa di San Michele c'è un arcangelo che combatte. Fotografalo."
+  },
+  "en": {
+   "title": "The winged warrior",
+   "text": "On the front of St Michael's church an archangel is fighting. Photograph him."
+  },
+  "de": {
+   "title": "Der Krieger mit Flügeln",
+   "text": "An der Fassade von Sankt Michael kämpft ein Erzengel. Fotografiere ihn."
+  }
+ },
+ {
+  "id": "surfisti",
+  "sight": "eisbachwelle",
+  "it": {
+   "title": "Surf in città",
+   "text": "Vai all'onda dell'Eisbach e fotografa un surfista in piedi sulla tavola. Resta sul ponte, lontano dall'acqua."
+  },
+  "en": {
+   "title": "Surfing in town",
+   "text": "Go to the Eisbach wave and photograph a surfer standing on the board. Stay on the bridge, away from the water."
+  },
+  "de": {
+   "title": "Surfen in der Stadt",
+   "text": "Geh zur Eisbachwelle und fotografiere jemanden, der auf dem Brett steht. Bleib auf der Brücke, weg vom Wasser."
+  }
+ },
+ {
+  "id": "pagoda",
+  "sight": "chinesischer-turm",
+  "it": {
+   "title": "La torre cinese",
+   "text": "Nel grande parco c'è una torre che sembra arrivata dalla Cina. Fotografala tutta, dalla base alla punta."
+  },
+  "en": {
+   "title": "The Chinese tower",
+   "text": "In the big park stands a tower that looks as if it came from China. Get all of it in, bottom to top."
+  },
+  "de": {
+   "title": "Der Chinesische Turm",
+   "text": "Im großen Park steht ein Turm wie aus China. Fotografiere ihn ganz, von unten bis zur Spitze."
+  }
+ },
+ {
+  "id": "angelo",
+  "sight": "friedensengel",
+  "it": {
+   "title": "Fai l'angelo",
+   "text": "Trova l'angelo dorato della pace e fatti fotografare nella sua stessa posa."
+  },
+  "en": {
+   "title": "Be the angel",
+   "text": "Find the golden angel of peace and get a photo of you striking the same pose."
+  },
+  "de": {
+   "title": "Mach den Engel",
+   "text": "Finde den goldenen Friedensengel und lass dich in derselben Pose fotografieren."
+  }
+ },
+ {
+  "id": "carro",
+  "sight": "siegestor",
+  "it": {
+   "title": "Chi tira il carro?",
+   "text": "Guarda in cima all'arco della vittoria e fotografa gli animali che tirano il carro. Quali sono?"
+  },
+  "en": {
+   "title": "Who pulls the chariot?",
+   "text": "Look at the top of the victory arch and photograph the animals pulling the chariot. What are they?"
+  },
+  "de": {
+   "title": "Wer zieht den Wagen?",
+   "text": "Schau oben auf das Siegestor und fotografiere die Tiere vor dem Wagen. Welche sind es?"
+  }
+ }
+]

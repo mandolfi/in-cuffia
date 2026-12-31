@@ -228,3 +228,11 @@ details.how p, details.how li { line-height: 1.6; color: #33413c; font-size: 15p
   .topbar .chip { padding: 5px 9px !important; font-size: 13px; }
   .topbar .btn.small { padding: 8px 11px; font-size: 13px; }
 }
+
+/* ---------- missioni ---------- */
+.score { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
+.score strong { margin-left: auto; }
+.input { flex: 1; min-width: 0; padding: 9px 12px; font-size: 16px; border: 2px solid #e9e2cf; border-radius: 12px; }
+.mission-head { display: flex; flex-direction: column; gap: 2px; width: 100%; padding: 0; text-align: left; background: none; border: 0; color: inherit; font: inherit; cursor: pointer; }
+.mission-head span { font-size: 13px; opacity: 0.7; }
+.mission-photo { display: block; width: 100%; max-height: 320px; object-fit: cover; border-radius: 12px; margin: 12px 0; }

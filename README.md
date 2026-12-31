@@ -72,3 +72,7 @@ Product spec: `docs/PRD.md`.
 I racconti curati sono registrati in `public/voce/` con Supertonic 3, voce 0 (la stessa di Asteria; codice MIT, modello OpenRAIL-M). Quando un testo non è registrato (racconti AI, indicazioni di svolta) si usa la voce del telefono.
 
 Dopo aver cambiato un testo: `python3 scripts/voce.py CARTELLA_DEL_MODELLO` (istruzioni in testa al file). Un test fallisce se manca una frase. In `?debug=1` si confrontano le 10 voci.
+
+## Missioni
+
+In modalità bambini, scheda "Missioni": caccia fotografica a Monaco con un telefono solo (10 punti al primo, 5 agli altri, conferma del genitore). Le foto restano in IndexedDB sul telefono. Testi in `data/missions/monaco.json`; dopo una modifica rifare la voce.

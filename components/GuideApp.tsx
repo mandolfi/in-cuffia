@@ -13,6 +13,7 @@ import { walkingRoute } from "@/lib/routing";
 import { browserSpeaker } from "@/lib/speech";
 import type { Speaker } from "@/lib/speaker";
 import DebugView from "./DebugView";
+import MissionsView from "./MissionsView";
 import KidsCard, { AudienceToggle } from "./KidsCard";
 import { spokenText } from "@/lib/voice-lines";
 import { AmbientMusic, DEFAULT_MUSIC, loadMusicPrefs, saveMusicPrefs, type MusicPrefs } from "@/lib/ambient";
@@ -24,7 +25,7 @@ import type { AiPrefs, CityId, Lang, LatLng, Narration, Sight, TourPlan, Walking
 
 const MapView = dynamic(() => import("./MapView"), { ssr: false });
 
-type View = "home" | "setup" | "preview" | "tour" | "free" | "settings" | "catalog" | "debug";
+type View = "home" | "setup" | "preview" | "tour" | "free" | "settings" | "catalog" | "debug" | "missions";
 type Session = "tour" | "free" | null;
 // oltre questa incertezza del GPS (metri) i racconti non partono da soli
 const MAX_ACCURACY_M = 75;
@@ -537,6 +538,14 @@ export default function GuideApp() {
       {view === "home" && (
         <AudienceToggle lang={lang} audience={prefs.audience} onChange={(audience) => updatePrefs({ ...prefs, audience })} />
       )}
+      {view === "home" && prefs.audience === "bambini" && (
+        <div className="btn-row">
+          <button className="btn amber" onClick={() => setView("missions")}>🎯 {t(lang, "missions.title")}</button>
+        </div>
+      )}
+
+      {view === "missions" && <MissionsView lang={lang} city={city} catalog={catalog} userPos={session ? pos : null} />}
+
       {view === "home" && debug && (
         <div className="btn-row">
           <button className="btn soft small" onClick={() => setView("debug")}>{t(lang, "debug.title")}</button>
@@ -848,9 +857,15 @@ export default function GuideApp() {
         <button aria-current={view === "catalog" ? "page" : undefined} onClick={() => setView("catalog")}>
           <span className="nav-icon">📍</span>{t(lang, "nav.places")}
         </button>
-        <button aria-current={view === "settings" ? "page" : undefined} onClick={() => setView("settings")}>
-          <span className="nav-icon">🤖</span>{t(lang, "nav.ai")}
-        </button>
+        {prefs.audience === "bambini" ? (
+          <button aria-current={view === "missions" ? "page" : undefined} onClick={() => setView("missions")}>
+            <span className="nav-icon">🎯</span>{t(lang, "missions.title")}
+          </button>
+        ) : (
+          <button aria-current={view === "settings" ? "page" : undefined} onClick={() => setView("settings")}>
+            <span className="nav-icon">🤖</span>{t(lang, "nav.ai")}
+          </button>
+        )}
       </nav>
     </div>
   );
