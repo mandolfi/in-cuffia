@@ -5,10 +5,15 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CATALOGS, localizedCatalog } from "@/lib/catalog";
 import { LANGS, cityLabel, loadLang, saveLang, t, themeLabel } from "@/lib/i18n";
 import { bearingDeg, distanceM, formatDistance, pathLengthM, pointAlongPath, relativeDirection } from "@/lib/geo";
-import { nearbySuggestions, planTour } from "@/lib/planner";
+import { RouteFollower } from "@/lib/follow";
+import { kidsFor } from "@/lib/kids";
+import { nearbySuggestions, planTour, planWithinTime } from "@/lib/planner";
 import { loadHeard, resetHeard, saveHeard } from "@/lib/progress";
 import { walkingRoute } from "@/lib/routing";
-import { pauseSpeaking, resumeSpeaking, speak, stopSpeaking } from "@/lib/speech";
+import { browserSpeaker } from "@/lib/speech";
+import type { Speaker } from "@/lib/speaker";
+import DebugView from "./DebugView";
+import KidsCard, { AudienceToggle } from "./KidsCard";
 import { AmbientMusic, DEFAULT_MUSIC, loadMusicPrefs, saveMusicPrefs, type MusicPrefs } from "@/lib/ambient";
 import {
   DEFAULT_PREFS, PROVIDERS, curatedNarration, generateNarration, loadKey, loadPrefs,
@@ -18,7 +23,10 @@ import type { AiPrefs, CityId, Lang, LatLng, Narration, Sight, TourPlan, Walking
 
 const MapView = dynamic(() => import("./MapView"), { ssr: false });
 
-type View = "home" | "setup" | "preview" | "tour" | "free" | "settings" | "catalog";
+type View = "home" | "setup" | "preview" | "tour" | "free" | "settings" | "catalog" | "debug";
+type Session = "tour" | "free" | null;
+// oltre questa incertezza del GPS (metri) i racconti non partono da soli
+const MAX_ACCURACY_M = 75;
 type Source = "demo" | "gps";
 
 const DURATIONS = [45, 60, 90, 120, 180, 240];
@@ -48,6 +56,14 @@ export default function GuideApp() {
   const [demoSpeed, setDemoSpeed] = useState(10);
   const [demoRunning, setDemoRunning] = useState(false);
   const [current, setCurrent] = useState<{ sight: Sight; narration: Narration } | null>(null);
+  const [session, setSessionState] = useState<Session>(null);
+  const sessionRef = useRef<Session>(null);
+  const setSession = useCallback((next: Session) => { sessionRef.current = next; setSessionState(next); }, []);
+  const [paused, setPaused] = useState(false);
+  const [weakGps, setWeakGps] = useState(false);
+  const [nextTurn, setNextTurn] = useState<{ turn: WalkingRoute["turns"][number]; d: number } | null>(null);
+  const [sweets, setSweets] = useState(0);
+  const [debug, setDebug] = useState(false);
   const [speaking, setSpeaking] = useState(false);
   const [pocket, setPocket] = useState(false);
   const [guidance, setGuidance] = useState<{ target: Sight; route: WalkingRoute } | null>(null);
@@ -59,25 +75,46 @@ export default function GuideApp() {
     if (!musicRef.current) musicRef.current = new AmbientMusic();
     return musicRef.current;
   }, []);
+  const cityRef = useRef(city);
+  const langRef = useRef(lang);
+  useEffect(() => { cityRef.current = city; langRef.current = lang; }, [city, lang]);
+  const speakerRef = useRef<Speaker | null>(null);
+  const getSpeaker = useCallback(() => {
+    if (!speakerRef.current) {
+      const speaker = browserSpeaker();
+      speaker.onChange = () => {
+        const active = speaker.busy && !speaker.paused;
+        setSpeaking(active);
+        setPaused(speaker.paused);
+        if (active) getMusic().duck();
+        else getMusic().unduck();
+      };
+      speakerRef.current = speaker;
+    }
+    return speakerRef.current;
+  }, [getMusic]);
   const updateMusic = useCallback((next: MusicPrefs) => {
     setMusic(next);
     saveMusicPrefs(localStorage, next);
     musicRef.current?.setPrefs(next);
-    if (!next.enabled) musicRef.current?.pause();
-  }, []);
+    if (next.enabled && sessionRef.current && !getMusic().running) getMusic().start(cityRef.current, next);
+  }, [getMusic]);
 
   // AI / BYOK
   const [prefs, setPrefs] = useState<AiPrefs>(DEFAULT_PREFS);
   const [keyMasked, setKeyMasked] = useState<string | null>(null);
   const [usage, setUsage] = useState({ count: 0, tokens: 0, costUsd: 0 });
 
+  const reqRef = useRef(0); // richiesta di racconto più recente
+  const generatingRef = useRef(0); // richiesta AI in corso
+  const runRef = useRef(0); // cambia a ogni inizio/fine sessione
+  const accuracyRef = useRef(0);
+  const gpsWarnRef = useRef<string | null>(null);
   const traveledRef = useRef(0);
   const demoPathRef = useRef<LatLng[]>([]);
   const narratedRef = useRef<Set<string>>(new Set());
-  const announcedTurnsRef = useRef<Set<number>>(new Set());
   const watchIdRef = useRef<number | null>(null);
   const wakeLockRef = useRef<{ release: () => Promise<void> } | null>(null);
-  const busyRef = useRef(false);
 
   const startOptions = useMemo(
     () => [...catalog.sights].sort((a, b) => b.priority - a.priority).slice(0, 8),
@@ -106,6 +143,10 @@ export default function GuideApp() {
       setPrefs({ ...p, lang: savedLang });
       refreshKeyStatus(p.provider);
       setUsage(loadUsage(localStorage));
+      if (new URLSearchParams(window.location.search).get("debug") === "1") {
+        setDebug(true);
+        setView("debug");
+      }
       if ("serviceWorker" in navigator) {
         navigator.serviceWorker.register("/sw.js").catch(() => undefined);
       }
@@ -151,10 +192,12 @@ export default function GuideApp() {
   const acquireWakeLock = useCallback(async () => {
     try {
       const nav = navigator as Navigator & {
-        wakeLock?: { request: (t: string) => Promise<{ release: () => Promise<void> }> };
+        wakeLock?: { request: (t: string) => Promise<{ release: () => Promise<void>; addEventListener?: (e: string, f: () => void) => void }> };
       };
       if (nav.wakeLock && !wakeLockRef.current) {
-        wakeLockRef.current = await nav.wakeLock.request("screen");
+        const lock = await nav.wakeLock.request("screen");
+        lock.addEventListener?.("release", () => { if (wakeLockRef.current === lock) wakeLockRef.current = null; });
+        wakeLockRef.current = lock;
       }
     } catch { /* non supportato: lo dichiariamo in UI */ }
   }, []);
@@ -164,26 +207,47 @@ export default function GuideApp() {
     wakeLockRef.current = null;
   }, []);
 
+  // il browser rilascia il blocco schermo quando si cambia app: va richiesto di nuovo
+  useEffect(() => {
+    const onVisible = () => {
+      if (document.visibilityState !== "visible" || !sessionRef.current) return;
+      wakeLockRef.current = null;
+      void acquireWakeLock();
+    };
+    document.addEventListener("visibilitychange", onVisible);
+    return () => document.removeEventListener("visibilitychange", onVisible);
+  }, [acquireWakeLock]);
+
   // ---------- narrazione ----------
   const narrate = useCallback(
-    async (sight: Sight, deeper = false) => {
-      if (busyRef.current && !deeper) return;
-      busyRef.current = true;
+    async (sight: Sight, { deeper = false, manual = false } = {}) => {
+      const speaker = getSpeaker();
+      if (manual) {
+        speaker.stop();
+        speaker.unlock();
+      } else if (speaker.busy || generatingRef.current) return;
+      const req = ++reqRef.current;
+      const audience = prefs.audience;
       let narration: Narration;
       const apiKey = loadKey(localStorage, sessionStorage, prefs.provider);
       if (prefs.enabled && apiKey) {
+        generatingRef.current = req;
         try {
           const res = await generateNarration({
             sight, cityLabel: cityName, prefs, apiKey, store: localStorage, deeper,
           });
           narration = res.narration;
-          setUsage(loadUsage(localStorage));
         } catch (e) {
-          narration = curatedNarration(sight, lang);
-          setNotice(e instanceof Error ? e.message : "AI non disponibile: racconto curato.");
+          narration = curatedNarration(sight, lang, audience);
+          if (req === reqRef.current) setNotice(e instanceof Error ? e.message : "AI");
         }
+        setUsage(loadUsage(localStorage));
+        if (generatingRef.current === req) generatingRef.current = 0;
+        // nel frattempo: sessione chiusa o un altro racconto chiesto
+        if (req !== reqRef.current) return;
       } else {
-        narration = curatedNarration(sight, lang);
+        generatingRef.current = 0;
+        narration = curatedNarration(sight, lang, audience);
         if (deeper) setNotice(t(lang, "ai.moreNeedsKey"));
       }
       setCurrent({ sight, narration });
@@ -195,47 +259,40 @@ export default function GuideApp() {
         saveHeard(city, next);
         return next;
       });
-      setSpeaking(true);
-      getMusic().duck();
-      const ok = speak(`${narration.text} ${narration.look}`, {
-        lang: narration.lang,
-        rate: voiceRate,
-        onEnd: () => { setSpeaking(false); busyRef.current = false; getMusic().unduck(); },
-      });
-      if (!ok) { setSpeaking(false); busyRef.current = false; getMusic().unduck(); }
-      // se la voce non chiama onEnd (alcuni browser), sblocca comunque
-      setTimeout(() => { busyRef.current = false; }, 90000);
+      const kid = audience === "bambini" ? kidsFor(city, sight.id, lang) : undefined;
+      const quiz = kid ? ` ${t(lang, "kids.quiz")}: ${kid.quiz.q} ${kid.quiz.options.join(". ")}.` : "";
+      speaker.say(`${narration.text} ${narration.look}${quiz}`, { lang: narration.lang, rate: voiceRate });
     },
-    [cityName, city, prefs, voiceRate, lang, getMusic],
+    [cityName, city, prefs, voiceRate, lang, getSpeaker],
   );
 
   // trigger automatico quando si entra nel raggio di un luogo
   useEffect(() => {
-    if (!pos || (view !== "tour" && view !== "free")) return;
-    const pool = view === "tour" && plan ? plan.stops : catalog.sights;
+    if (!pos || !session || weakGps) return;
+    const pool = session === "tour" && plan ? plan.stops : catalog.sights;
     const hit = pool
       .filter((s) => !narratedIds.has(s.id))
       .map((s) => ({ s, d: distanceM(pos, s) }))
       .filter((x) => x.d <= x.s.radiusM)
       .sort((a, b) => a.d - b.d)[0];
-    if (hit) {
-      const target = hit.s;
-      void (async () => { await Promise.resolve(); await narrate(target); })();
-    }
+    if (hit) void Promise.resolve().then(() => narrate(hit.s));
+    // `speaking` e `paused` tra le dipendenze: finita una voce si ricontrolla anche da fermi
+  }, [pos, session, weakGps, plan, catalog.sights, narrate, narratedIds, speaking, paused]);
 
-    // svolte guidata / portami lì: annuncio con preavviso
-    const activeRoute = guidance?.route ?? route;
-    if (activeRoute && !busyRef.current) {
-      activeRoute.turns.forEach((turn, i) => {
-        const d = distanceM(pos, turn);
-        if (d <= 55 && !announcedTurnsRef.current.has(i)) {
-          announcedTurnsRef.current.add(i);
-          getMusic().duck();
-          speak(turn.text, { lang, rate: voiceRate, onEnd: () => getMusic().unduck() });
-        }
-      });
-    }
-  }, [pos, view, plan, catalog.sights, narrate, guidance, route, voiceRate, lang, narratedIds, getMusic]);
+  // svolte: giro guidato o "Portami lì"; il percorso guidato non vale nella passeggiata libera
+  const activeRoute = guidance?.route ?? (session === "tour" ? route : null);
+  const follower = useMemo(() => (activeRoute ? new RouteFollower(activeRoute) : null), [activeRoute]);
+  useEffect(() => {
+    let cancelled = false;
+    const state = follower && pos && session && !weakGps ? follower.update(pos) : null;
+    state?.announce.forEach((turn) => getSpeaker().announce(turn.text, { lang, rate: voiceRate }));
+    void Promise.resolve().then(() => {
+      if (cancelled) return;
+      setNextTurn(state?.next ?? null);
+      if (guidance && pos && distanceM(pos, guidance.target) <= guidance.target.radiusM) setGuidance(null);
+    });
+    return () => { cancelled = true; };
+  }, [pos, follower, session, weakGps, guidance, lang, voiceRate, getSpeaker]);
 
   // ---------- demo engine ----------
   useEffect(() => {
@@ -260,91 +317,106 @@ export default function GuideApp() {
   // ---------- GPS ----------
   const startGps = useCallback(() => {
     if (!("geolocation" in navigator)) {
-      setNotice(t(lang, "gps.unavailable"));
+      setNotice(t(langRef.current, "gps.unavailable"));
       return;
     }
     if (watchIdRef.current !== null) navigator.geolocation.clearWatch(watchIdRef.current);
+    const warn = (text: string) => { gpsWarnRef.current = text; setNotice(text); };
     watchIdRef.current = navigator.geolocation.watchPosition(
       (p) => {
+        const l = langRef.current;
+        const current = cityRef.current;
         const next = { lat: p.coords.latitude, lng: p.coords.longitude };
+        accuracyRef.current = p.coords.accuracy ?? 0;
+        const weak = accuracyRef.current > MAX_ACCURACY_M;
+        setWeakGps(weak);
         setPos(next);
         if (p.coords.heading !== null && !Number.isNaN(p.coords.heading)) setHeading(p.coords.heading);
-        const dCenter = distanceM(next, catalog.center);
-        if (dCenter > catalog.radiusM) {
-          const other: CityId = city === "monaco" ? "berlino" : "monaco";
+        if (weak) return warn(t(l, "gps.weak"));
+        if (gpsWarnRef.current) {
+          const old = gpsWarnRef.current;
+          gpsWarnRef.current = null;
+          setNotice((n) => (n === old ? null : n));
+        }
+        const dCenter = distanceM(next, CATALOGS[current].center);
+        if (dCenter > CATALOGS[current].radiusM) {
+          const other: CityId = current === "monaco" ? "berlino" : "monaco";
           if (distanceM(next, CATALOGS[other].center) <= CATALOGS[other].radiusM) {
-            setNotice(t(lang, "gps.switch", { city: cityLabel(lang, other) }));
+            setNotice(t(l, "gps.switch", { city: cityLabel(l, other) }));
+            cityRef.current = other;
             setCity(other);
           } else {
-            setNotice(t(lang, "gps.outside", { dist: formatDistance(dCenter), city: cityName }));
+            warn(t(l, "gps.outside", { dist: formatDistance(dCenter), city: cityLabel(l, current) }));
           }
         }
       },
-      () => setNotice(t(lang, "gps.denied")),
+      (e) => warn(t(langRef.current, e.code === 1 ? "gps.denied" : "gps.weak")),
       { enableHighAccuracy: true, maximumAge: 5000, timeout: 15000 },
     );
-  }, [catalog, city, lang, cityName]);
+  }, []);
 
-  const stopSession = useCallback(() => {
+  const clearSession = useCallback(() => {
+    runRef.current += 1;
+    reqRef.current += 1;
+    generatingRef.current = 0;
     setDemoRunning(false);
-    stopSpeaking();
-    setSpeaking(false);
-    busyRef.current = false;
+    speakerRef.current?.stop();
     if (watchIdRef.current !== null) {
       navigator.geolocation?.clearWatch(watchIdRef.current);
       watchIdRef.current = null;
     }
+    setPos(null);
+    setHeading(null);
+    setWeakGps(false);
+    setNextTurn(null);
+    setGuidance(null);
+    setCurrent(null);
+  }, []);
+
+  const stopSession = useCallback(() => {
+    clearSession();
+    setSession(null);
     releaseWakeLock();
     setPocket(false);
     musicRef.current?.stop();
-  }, [releaseWakeLock]);
+  }, [clearSession, releaseWakeLock, setSession]);
 
   const beginSession = useCallback(
-    (src: Source, path: LatLng[]) => {
+    (kind: "tour" | "free", src: Source, path: LatLng[]) => {
+      clearSession();
+      setSession(kind);
       narratedRef.current = new Set();
       setNarratedIds(new Set());
-      announcedTurnsRef.current = new Set();
       traveledRef.current = 0;
-      setCurrent(null);
-      setGuidance(null);
       setNotice(null);
       setSource(src);
       void acquireWakeLock();
+      getSpeaker().unlock();
       getMusic().start(city, loadMusicPrefs(localStorage));
       if (src === "demo") {
         demoPathRef.current = path;
         if (path.length) setPos(path[0]);
         setDemoRunning(true);
       } else {
-        setDemoRunning(false);
         startGps();
       }
     },
-    [acquireWakeLock, startGps, city, getMusic],
+    [clearSession, setSession, acquireWakeLock, startGps, city, getMusic, getSpeaker],
   );
 
   // ---------- azioni ----------
   const prepareTour = async () => {
     setPreparing(true);
     setNotice(null);
-    const p = planTour(catalog, {
+    const { plan: p, route: r } = await planWithinTime(catalog, {
       theme,
       durationMin: duration,
       start: { lat: startSight.lat, lng: startSight.lng },
       startLabel: startSight.name,
       loop,
-    });
-    const points = [
-      { lat: startSight.lat, lng: startSight.lng },
-      ...p.stops.map((s) => ({ lat: s.lat, lng: s.lng })),
-      ...(loop ? [{ lat: startSight.lat, lng: startSight.lng }] : []),
-    ];
-    const r = await walkingRoute(points, lang);
-    setPlan({
-      ...p,
-      walkKm: Math.round((r.distanceM / 1000) * 10) / 10,
-      totalMin: r.durationMin + p.stops.length * 2,
-    });
+    }, (points) => walkingRoute(points, lang));
+    if (sessionRef.current) stopSession();
+    setPlan(p);
     setRoute(r);
     setPreparing(false);
     setView("preview");
@@ -353,39 +425,45 @@ export default function GuideApp() {
   const startGuided = (src: Source) => {
     if (!plan || !route) return;
     setView("tour");
-    beginSession(src, route.geometry);
+    beginSession("tour", src, route.geometry);
   };
 
   const startFree = async (src: Source) => {
     setView("free");
     if (src === "demo") {
+      stopSession();
+      getSpeaker().unlock();
+      const run = runRef.current;
       const p = planTour(catalog, {
         theme: catalog.themes[0].id, durationMin: 120,
         start: catalog.center, startLabel: "Centro", loop: false,
       });
       const r = await walkingRoute([catalog.center, ...p.stops.map((s) => ({ lat: s.lat, lng: s.lng }))], lang);
-      beginSession("demo", r.geometry);
+      if (run !== runRef.current) return; // nel frattempo annullato
+      beginSession("free", "demo", r.geometry);
     } else {
-      beginSession("gps", []);
+      beginSession("free", "gps", []);
     }
+  };
+
+  // la scheda in basso usa il GPS vero; se la passeggiata è già in corso la riapre
+  const openFree = () => {
+    if (sessionRef.current === "free") setView("free");
+    else void startFree("gps");
   };
 
   const bringMeThere = async (sight: Sight) => {
     if (!pos) return;
+    const run = runRef.current;
     const r = await walkingRoute([pos, { lat: sight.lat, lng: sight.lng }], lang);
+    if (run !== runRef.current) return;
     setGuidance({ target: sight, route: r });
-    announcedTurnsRef.current = new Set();
     if (source === "demo") {
       demoPathRef.current = r.geometry;
       traveledRef.current = 0;
       setDemoRunning(true);
     }
-    const first = r.turns[0];
-    getMusic().duck();
-    speak(
-      `${t(lang, "free.announce", { name: sight.name, dist: formatDistance(r.distanceM) })}${first ? ` ${first.text}.` : ""}`,
-      { lang, rate: voiceRate, onEnd: () => getMusic().unduck() },
-    );
+    getSpeaker().announce(t(lang, "free.announce", { name: sight.name, dist: formatDistance(r.distanceM) }), { lang, rate: voiceRate });
   };
 
   const detectCity = () => {
@@ -411,16 +489,6 @@ export default function GuideApp() {
     if (!pos || view !== "free") return [];
     return nearbySuggestions(catalog, pos, new Set([...heard, ...narratedIds]), 3);
   }, [pos, view, catalog, heard, narratedIds]);
-
-  const nextTurn = useMemo(() => {
-    const activeRoute = guidance?.route ?? route;
-    if (!pos || !activeRoute) return null;
-    const upcoming = activeRoute.turns
-      .map((t) => ({ t, d: distanceM(pos, t) }))
-      .filter((x) => x.d > 12)
-      .sort((a, b) => a.d - b.d)[0];
-    return upcoming ?? null;
-  }, [pos, guidance, route]);
 
   const heardCount = heard.size;
 
@@ -448,15 +516,38 @@ export default function GuideApp() {
         </div>
       </header>
 
+      {session && view !== "tour" && view !== "free" && (
+        <div className="card">
+          <strong>{t(lang, "walk.running")}</strong>
+          <div className="btn-row">
+            <button className="btn small" onClick={() => setView(session)}>{t(lang, "walk.back")}</button>
+            <button className="btn danger small" onClick={stopSession}>{t(lang, "common.end")}</button>
+          </div>
+        </div>
+      )}
+
       {notice && view !== "tour" && view !== "free" && (
         <div className="warn" role="status" style={{ marginTop: 12 }}>{notice}</div>
+      )}
+
+      {view === "debug" && (
+        <DebugView lang={lang} city={city} setCity={setCity} catalog={catalog} />
+      )}
+
+      {view === "home" && (
+        <AudienceToggle lang={lang} audience={prefs.audience} onChange={(audience) => updatePrefs({ ...prefs, audience })} />
+      )}
+      {view === "home" && debug && (
+        <div className="btn-row">
+          <button className="btn soft small" onClick={() => setView("debug")}>{t(lang, "debug.title")}</button>
+        </div>
       )}
 
       {view === "home" && (
         <Home
           lang={lang}
           city={city} setCity={setCity} catalog={catalog} heardCount={heardCount}
-          onGuided={() => setView("setup")}
+          onGuided={() => setView(session === "tour" ? "tour" : "setup")}
           onFreeDemo={() => void startFree("demo")}
           onFreeGps={() => void startFree("gps")}
           onDetect={detectCity}
@@ -562,11 +653,13 @@ export default function GuideApp() {
             extraPins={view === "free" ? suggestions.map((x) => x.sight) : []} label={t(lang, "map.label")}
           />
 
+          <AudienceToggle lang={lang} audience={prefs.audience} onChange={(audience) => updatePrefs({ ...prefs, audience })} />
+
           {nextTurn && (
             <div className="turn-banner">
-              <div className="turn-arrow" aria-hidden>{turnArrow(nextTurn.t.maneuver)}</div>
+              <div className="turn-arrow" aria-hidden>{turnArrow(nextTurn.turn.maneuver)}</div>
               <div>
-                <strong>{nextTurn.t.text}</strong>
+                <strong>{nextTurn.turn.text}</strong>
                 <span>{t(lang, "tour.turnIn", { dist: formatDistance(nextTurn.d) })}{guidance ? ` · ${t(lang, "tour.towards", { name: guidance.target.name })}` : ""}</span>
               </div>
             </div>
@@ -580,14 +673,18 @@ export default function GuideApp() {
               <h3>{current.sight.name}</h3>
               <p className="story">{current.narration.text}</p>
               {current.narration.look && <p className="look">👀 {current.narration.look}</p>}
+              {prefs.audience === "bambini" && (
+                <KidsCard key={`${current.sight.id}.${lang}`} lang={lang} city={city} id={current.sight.id} sweets={sweets} onSweet={() => setSweets((n) => n + 1)} />
+              )}
               <div className="btn-row">
-                {speaking ? (
-                  <button className="btn soft small" onClick={() => { pauseSpeaking(); setSpeaking(false); }}>{t(lang, "now.pause")}</button>
-                ) : (
-                  <button className="btn soft small" onClick={() => { resumeSpeaking(); setSpeaking(true); }}>{t(lang, "now.resume")}</button>
+                {speaking && (
+                  <button className="btn soft small" onClick={() => getSpeaker().pause()}>{t(lang, "now.pause")}</button>
                 )}
-                <button className="btn soft small" onClick={() => void narrate(current.sight)}>{t(lang, "now.replay")}</button>
-                <button className="btn soft small" onClick={() => void narrate(current.sight, true)}>{t(lang, "now.more")}</button>
+                {paused && (
+                  <button className="btn soft small" onClick={() => getSpeaker().resume()}>{t(lang, "now.resume")}</button>
+                )}
+                <button className="btn soft small" onClick={() => void narrate(current.sight, { manual: true })}>{t(lang, "now.replay")}</button>
+                <button className="btn soft small" onClick={() => void narrate(current.sight, { deeper: true, manual: true })}>{t(lang, "now.more")}</button>
                 <a className="btn soft small" href={current.sight.sourceUrl} target="_blank" rel="noreferrer" style={{ textDecoration: "none" }}>{t(lang, "now.source")}</a>
               </div>
             </div>
@@ -686,7 +783,7 @@ export default function GuideApp() {
                     <h4>{s.name} {s.cluster && <span className="badge zone">{s.cluster}</span>}</h4>
                     <p>{s.short}</p>
                   </div>
-                  <button className="btn soft small" onClick={() => void narrate(s)}>▶</button>
+                  <button className="btn soft small" onClick={() => void narrate(s, { manual: true })}>▶</button>
                 </li>
               ))}
             </ol>
@@ -696,9 +793,12 @@ export default function GuideApp() {
                 <h3>{current.sight.name}</h3>
                 <p className="story">{current.narration.text}</p>
                 {current.narration.look && <p className="look">👀 {current.narration.look}</p>}
+                {prefs.audience === "bambini" && (
+                  <KidsCard key={`${current.sight.id}.${lang}`} lang={lang} city={city} id={current.sight.id} sweets={sweets} onSweet={() => setSweets((n) => n + 1)} />
+                )}
                 <div className="btn-row">
-                  <button className="btn soft small" onClick={() => stopSpeaking()}>{t(lang, "catalog.stopVoice")}</button>
-                  <button className="btn soft small" onClick={() => void narrate(current.sight, true)}>{t(lang, "now.more")}</button>
+                  <button className="btn soft small" onClick={() => { reqRef.current += 1; getSpeaker().stop(); }}>{t(lang, "catalog.stopVoice")}</button>
+                  <button className="btn soft small" onClick={() => void narrate(current.sight, { deeper: true, manual: true })}>{t(lang, "now.more")}</button>
                 </div>
               </div>
             )}
@@ -725,7 +825,9 @@ export default function GuideApp() {
         <div className="pocket" role="dialog" aria-label={t(lang, "pocket.btn")}>
           <div className="pocket-title">{current ? current.sight.name : t(lang, "pocket.title.walking")}</div>
           <div>{t(lang, "pocket.body")}</div>
-          <button onClick={() => { pauseSpeaking(); getMusic().unduck(); }}>{t(lang, "pocket.pause")}</button>
+          <button onClick={() => (paused ? getSpeaker().resume() : getSpeaker().pause())}>
+            {t(lang, paused ? "now.resume" : "pocket.pause")}
+          </button>
           <button onClick={() => updateMusic({ ...music, enabled: !music.enabled })}>
             {t(lang, music.enabled ? "music.mute" : "music.unmute")}
           </button>
@@ -737,10 +839,10 @@ export default function GuideApp() {
         <button aria-current={view === "home" ? "page" : undefined} onClick={() => setView("home")}>
           <span className="nav-icon">🏠</span>{t(lang, "nav.home")}
         </button>
-        <button aria-current={view === "setup" || view === "preview" || view === "tour" ? "page" : undefined} onClick={() => setView("setup")}>
+        <button aria-current={view === "setup" || view === "preview" || view === "tour" ? "page" : undefined} onClick={() => setView(session === "tour" ? "tour" : "setup")}>
           <span className="nav-icon">🧭</span>{t(lang, "nav.guided")}
         </button>
-        <button aria-current={view === "free" ? "page" : undefined} onClick={() => void startFree(source)}>
+        <button aria-current={view === "free" ? "page" : undefined} onClick={openFree}>
           <span className="nav-icon">🚶</span>{t(lang, "nav.free")}
         </button>
         <button aria-current={view === "catalog" ? "page" : undefined} onClick={() => setView("catalog")}>
@@ -882,7 +984,7 @@ function Settings(props: {
     if (!key) { setMsg({ kind: "warn", text: t(lang, "settings.pasteFirst") }); return; }
     setTesting(true);
     try {
-      await testKey(prefs.provider, key);
+      await testKey(prefs.provider, key, fetch, lang);
       saveKey(localStorage, sessionStorage, prefs.provider, key, remember);
       setKeyInput("");
       props.refreshKeyStatus(prefs.provider);

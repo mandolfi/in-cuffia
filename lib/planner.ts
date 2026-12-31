@@ -1,8 +1,9 @@
 import { distanceM } from "./geo";
-import type { Catalog, LatLng, Sight, TourPlan } from "./types";
+import type { Catalog, LatLng, Sight, TourPlan, WalkingRoute } from "./types";
 
 export const WALK_M_PER_MIN = 75; // 4.5 km/h
 export const STOP_MIN = 2; // racconto ~45-60s + pausa per guardare
+const ROAD_FACTOR = 1.3; // le strade allungano la linea d'aria
 
 export interface PlanOptions {
   theme: string;
@@ -36,7 +37,7 @@ export function planTour(catalog: Catalog, opts: PlanOptions): TourPlan {
   const budgetOk = (extraWalkM: number, extraStops: number, from: LatLng) => {
     const back = loop ? distanceM(from, start) : 0;
     const total =
-      (walkM + extraWalkM + back) / WALK_M_PER_MIN + (stops.length + extraStops) * STOP_MIN;
+      ((walkM + extraWalkM + back) * ROAD_FACTOR) / WALK_M_PER_MIN + (stops.length + extraStops) * STOP_MIN;
     return total <= durationMin;
   };
 
@@ -68,7 +69,7 @@ export function planTour(catalog: Catalog, opts: PlanOptions): TourPlan {
   }
 
   const backM = loop && stops.length ? distanceM(pos, start) : 0;
-  const totalWalkM = walkM + backM;
+  const totalWalkM = (walkM + backM) * ROAD_FACTOR;
   return {
     city: catalog.city,
     theme,
@@ -108,4 +109,27 @@ export function nearbySuggestions(
     .filter((x) => x.distanceM <= 2500)
     .sort((a, b) => b.sight.priority * 450 - b.distanceM - (a.sight.priority * 450 - a.distanceM))
     .slice(0, limit);
+}
+
+/** Pianifica, chiede il percorso vero e toglie tappe finché sta (circa) nel tempo scelto. */
+export async function planWithinTime(
+  catalog: Catalog,
+  opts: PlanOptions,
+  router: (points: LatLng[]) => Promise<WalkingRoute>,
+): Promise<{ plan: TourPlan; route: WalkingRoute }> {
+  let budget = opts.durationMin;
+  for (let attempt = 0; ; attempt++) {
+    const plan = planTour(catalog, { ...opts, durationMin: budget });
+    const points = [opts.start, ...plan.stops, ...(opts.loop ? [opts.start] : [])]
+      .map((p) => ({ lat: p.lat, lng: p.lng }));
+    const route = await router(points);
+    const totalMin = route.durationMin + plan.stops.length * STOP_MIN;
+    if (totalMin <= opts.durationMin * 1.1 || plan.stops.length <= 1 || attempt >= 7) {
+      return {
+        plan: { ...plan, durationMin: opts.durationMin, walkKm: Math.round(route.distanceM / 100) / 10, totalMin },
+        route,
+      };
+    }
+    budget = Math.floor(budget * Math.min(0.92, opts.durationMin / totalMin));
+  }
 }

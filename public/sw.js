@@ -1,6 +1,6 @@
 // Service worker prudente: cache solo dell'app shell statico.
 // Mai intercettare: chiamate AI dei provider (chiave utente), OSRM, tile mappa, GPS.
-const CACHE = "in-cuffia-v1";
+const CACHE = "in-cuffia-v2";
 const SHELL = ["/", "/manifest.webmanifest", "/icons/icon.svg"];
 
 self.addEventListener("install", (event) => {
@@ -15,17 +15,27 @@ self.addEventListener("activate", (event) => {
   );
 });
 
+function fetchAndStore(request, key) {
+  return fetch(request).then((res) => {
+    if (res.ok) {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(key, copy));
+    }
+    return res;
+  });
+}
+
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
-  // Solo same-origin GET statici: tutto il resto passa dritto in rete.
+  // Solo same-origin GET: tutto il resto passa dritto in rete.
   if (event.request.method !== "GET" || url.origin !== self.location.origin) return;
-  if (url.pathname.startsWith("/_next/static/") || SHELL.includes(url.pathname)) {
+  if (url.pathname.startsWith("/_next/static/")) {
+    // file con hash nel nome: non cambiano mai
+    event.respondWith(caches.match(event.request).then((hit) => hit || fetchAndStore(event.request, event.request)));
+  } else if (SHELL.includes(url.pathname)) {
+    // prima la rete, così un nuovo deploy arriva subito; la cache serve solo senza rete
     event.respondWith(
-      caches.match(event.request).then((hit) => hit || fetch(event.request).then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(event.request, copy));
-        return res;
-      })),
+      fetchAndStore(event.request, url.pathname).catch(() => caches.match(url.pathname)),
     );
   }
 });

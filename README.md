@@ -12,6 +12,10 @@ turn instructions and voice follow the chosen language.
 - **Cities**: Munich (36 curated places) and Berlin (44, in walkable clusters).
   City picker + GPS detection, simulated demo walk for both, pocket mode
   (almost-black screen + wake lock), map with numbered stops, per-city progress.
+- **Family mode**: switch between Adults and Kids. Kids get their own story,
+  a treasure hunt and a quiz (Munich only, `data/kids/`), no AI key needed.
+- **Test mode**: open `/?debug=1`, click the map and read what would play
+  there, with no voice and no GPS.
 - **AI on the fly, BYOK**: each user brings **their own AI key** and pays their
   own provider (OpenRouter, OpenAI, Anthropic, Google Gemini — all verified to
   work directly from the browser, see `docs/research-byok-providers.md`).

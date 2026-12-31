@@ -1,4 +1,5 @@
-import type { AiPrefs, Lang, Narration, Sight } from "./types";
+import { kidsFor } from "./kids";
+import type { AiPrefs, Audience, Lang, Narration, Sight } from "./types";
 
 /**
  * BYOK: ogni utente usa la SUA chiave AI e paga il suo provider.
@@ -242,6 +243,7 @@ export function putCached(store: KVStore, key: string, narration: Narration) {
 // ---------- Chiamate provider (browser -> provider, chiave dell'utente) ----------
 
 export type FetchFn = typeof fetch;
+const TIMEOUT_MS = 20000;
 
 interface ProviderReply { text: string; tokens: number; costUsd: number }
 
@@ -264,11 +266,12 @@ async function callProvider(
           { role: "system", content: system },
           { role: "user", content: user },
         ],
-        max_tokens: 900,
-        temperature: 0.7,
+        // i modelli OpenAI recenti rifiutano max_tokens e temperature
+        ...(prefs.provider === "openai" ? { max_completion_tokens: 2000 } : { max_tokens: 900, temperature: 0.7 }),
       }),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
     });
-    const json = await readJson(res);
+    const json = await readJson(res, prefs.lang);
     return {
       text: json?.choices?.[0]?.message?.content ?? "",
       tokens: json?.usage?.total_tokens ?? 0,
@@ -290,8 +293,9 @@ async function callProvider(
         system,
         messages: [{ role: "user", content: user }],
       }),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
     });
-    const json = await readJson(res);
+    const json = await readJson(res, prefs.lang);
     const text = Array.isArray(json?.content)
       ? json.content.filter((b: { type: string }) => b.type === "text").map((b: { text: string }) => b.text).join("")
       : "";
@@ -312,9 +316,10 @@ async function callProvider(
           contents: [{ role: "user", parts: [{ text: user }] }],
           generationConfig: { maxOutputTokens: 900, temperature: 0.7 },
         }),
+        signal: AbortSignal.timeout(TIMEOUT_MS),
       },
     );
-    const json = await readJson(res);
+    const json = await readJson(res, prefs.lang);
     const parts = json?.candidates?.[0]?.content?.parts ?? [];
     const text = parts.filter((p: { text?: string }) => p.text).map((p: { text: string }) => p.text).join("");
     return { text, tokens: json?.usageMetadata?.totalTokenCount ?? 0, costUsd: 0 };
@@ -322,26 +327,49 @@ async function callProvider(
   throw new Error(`Provider non supportato: ${prefs.provider}`);
 }
 
-async function readJson(res: Response): Promise<any> {
+async function readJson(res: Response, lang: Lang): Promise<any> {
   const json = await res.json().catch(() => null);
   if (!res.ok) {
-    const msg =
-      json?.error?.message ?? json?.error?.status ?? `Errore provider (${res.status})`;
-    throw new Error(providerErrorMessage(res.status, String(msg)));
+    const msg = json?.error?.message ?? json?.error?.status ?? String(res.status);
+    throw new ProviderError(providerErrorMessage(res.status, String(msg), lang));
   }
   return json;
 }
 
-export function providerErrorMessage(status: number, raw: string): string {
-  if (status === 401 || status === 403) return `Chiave non valida o senza permessi (${status}). Controllala nelle impostazioni.`;
-  if (status === 402) return "Crediti esauriti sul tuo account provider (402).";
-  if (status === 429) return "Limite di richieste/quota raggiunto sul tuo provider (429). Riprova più tardi.";
-  if (status === 404) return `Modello non trovato (404): controlla il nome del modello. ${raw}`;
+class ProviderError extends Error {}
+
+const STATUS_ERRORS: Record<Lang, { key: string; credit: string; limit: string; model: string }> = {
+  it: {
+    key: "Chiave non valida o senza permessi ({s}). Controllala nelle impostazioni.",
+    credit: "Crediti esauriti sul tuo account provider (402).",
+    limit: "Limite di richieste/quota raggiunto sul tuo provider (429). Riprova più tardi.",
+    model: "Modello non trovato (404): controlla il nome del modello.",
+  },
+  en: {
+    key: "Invalid key or missing permissions ({s}). Check it in settings.",
+    credit: "No credit left on your provider account (402).",
+    limit: "Limit of requests or quota reached at your provider (429). Try again later.",
+    model: "Model not found (404): check the model name.",
+  },
+  de: {
+    key: "Schlüssel ungültig oder ohne Berechtigung ({s}). Prüfe ihn in den Einstellungen.",
+    credit: "Kein Guthaben mehr beim Anbieter (402).",
+    limit: "Limit für Anfragen oder Kontingent erreicht (429). Versuch es später noch einmal.",
+    model: "Modell nicht gefunden (404): Prüfe den Modellnamen.",
+  },
+};
+
+export function providerErrorMessage(status: number, raw: string, lang: Lang = "en"): string {
+  const e = STATUS_ERRORS[lang];
+  if (status === 401 || status === 403) return e.key.replace("{s}", String(status));
+  if (status === 402) return e.credit;
+  if (status === 429) return e.limit;
+  if (status === 404) return `${e.model} ${raw}`;
   return raw;
 }
 
 /** Test chiave senza generare testo (endpoint modelli/account, costo zero). */
-export async function testKey(provider: string, apiKey: string, fetchFn: FetchFn = fetch): Promise<void> {
+export async function testKey(provider: string, apiKey: string, fetchFn: FetchFn = fetch, lang: Lang = "en"): Promise<void> {
   const urls: Record<string, { url: string; headers: Record<string, string> }> = {
     openai: { url: "https://api.openai.com/v1/models", headers: { Authorization: `Bearer ${apiKey}` } },
     openrouter: { url: "https://openrouter.ai/api/v1/auth/key", headers: { Authorization: `Bearer ${apiKey}` } },
@@ -360,10 +388,10 @@ export async function testKey(provider: string, apiKey: string, fetchFn: FetchFn
   };
   const cfg = urls[provider];
   if (!cfg) throw new Error(`Provider non supportato: ${provider}`);
-  const res = await fetchFn(cfg.url, { headers: cfg.headers });
+  const res = await fetchFn(cfg.url, { headers: cfg.headers, signal: AbortSignal.timeout(TIMEOUT_MS) });
   if (!res.ok) {
     const json = await res.json().catch(() => null);
-    throw new Error(providerErrorMessage(res.status, String(json?.error?.message ?? res.status)));
+    throw new Error(providerErrorMessage(res.status, String(json?.error?.message ?? res.status), lang));
   }
 }
 
@@ -373,20 +401,23 @@ export interface GenerateResult {
   tokens: number;
 }
 
-const AI_ERRORS: Record<Lang, { disabled: string; noKey: string; cap: string; invalid: string }> = {
+const AI_ERRORS: Record<Lang, { unreachable: string; disabled: string; noKey: string; cap: string; invalid: string }> = {
   it: {
+    unreachable: "Il provider AI non risponde: uso il racconto curato.",
     disabled: "AI disattivata nelle impostazioni.",
     noKey: "Nessuna chiave AI: aggiungi la tua nelle impostazioni, oppure ascolta il racconto curato.",
     cap: "Tetto giornaliero raggiunto ({cap} generazioni). Puoi alzarlo nelle impostazioni AI.",
     invalid: "Il provider ha restituito un racconto non valido: uso quello curato.",
   },
   en: {
+    unreachable: "The AI provider is not responding: using the curated story.",
     disabled: "AI is off in settings.",
     noKey: "No AI key: add yours in settings, or listen to the curated story.",
     cap: "Daily cap reached ({cap} generations). You can raise it in AI settings.",
     invalid: "The provider returned an invalid story: using the curated one.",
   },
   de: {
+    unreachable: "Der KI-Anbieter antwortet nicht: Ich nutze die kuratierte Geschichte.",
     disabled: "KI ist in den Einstellungen aus.",
     noKey: "Kein KI-Schlüssel: Füge deinen in den Einstellungen hinzu oder höre die kuratierte Geschichte.",
     cap: "Tageslimit erreicht ({cap} Erzeugungen). Du kannst es in den KI-Einstellungen erhöhen.",
@@ -422,7 +453,15 @@ export async function generateNarration(args: {
     throw new Error(err.cap.replace("{cap}", String(prefs.dailyCap)));
   }
   const { system, user } = buildPrompt(sight, cityLabel, prefs, deeper);
-  const reply = await callProvider(prefs, apiKey, system, user, args.fetchFn ?? fetch);
+  let reply: ProviderReply;
+  try {
+    reply = await callProvider(prefs, apiKey, system, user, args.fetchFn ?? fetch);
+  } catch (e) {
+    if (e instanceof ProviderError) throw e;
+    throw new Error(err.unreachable);
+  }
+  // si paga anche una risposta poi scartata: conta nel tetto
+  recordUsage(store, reply.tokens, reply.costUsd);
   const parsed = parseNarration(reply.text);
   if (!parsed || !validateNarration(parsed.narration, sight)) {
     throw new Error(err.invalid);
@@ -434,10 +473,10 @@ export async function generateNarration(args: {
     lang: prefs.lang,
   };
   putCached(store, key, narration);
-  recordUsage(store, reply.tokens, reply.costUsd);
   return { narration, fromCache: false, tokens: reply.tokens };
 }
 
-export function curatedNarration(sight: Sight, lang: Lang = "en"): Narration {
-  return { text: sight.story, look: sight.look, origin: "curato", lang };
+export function curatedNarration(sight: Sight, lang: Lang = "en", audience: Audience = "adulto"): Narration {
+  const kid = audience === "bambini" ? kidsFor(sight.city, sight.id, lang) : undefined;
+  return { text: kid?.story ?? sight.story, look: kid?.find ?? sight.look, origin: "curato", lang };
 }

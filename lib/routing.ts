@@ -27,7 +27,7 @@ export async function walkingRoute(points: LatLng[], lang: Lang = "en"): Promise
   try {
     const coords = points.map((p) => `${p.lng},${p.lat}`).join(";");
     const url = `${OSRM_BASE}/${coords}?overview=full&geometries=geojson&steps=true`;
-    const res = await fetch(url);
+    const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
     if (!res.ok) throw new Error(`OSRM ${res.status}`);
     const json = (await res.json()) as { routes?: OsrmRoute[] };
     const route = json.routes?.[0];

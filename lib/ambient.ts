@@ -135,9 +135,16 @@ export class AmbientMusic {
   }
 
   setPrefs(prefs: MusicPrefs) {
+    const wasOff = !this.prefs.enabled;
     this.prefs = prefs;
     if (!prefs.enabled) {
       this.ramp(0.4);
+      return;
+    }
+    if (wasOff && this.ctx && !this.running) {
+      const ducked = this.ducked;
+      this.start(this.city, prefs);
+      if (ducked) this.duck();
       return;
     }
     if (this.running) this.ramp(0.6);
